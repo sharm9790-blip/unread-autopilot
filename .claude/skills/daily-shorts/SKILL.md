@@ -99,6 +99,12 @@ into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
 - Cost ~$0.75 per 2D Short (5-6 animations at ~$0.124 + pictures). Daily fal cap $0.90; if it runs out, the last
   pictures fall back to free 2.5D moves automatically. `check_day.py` enforces all of this.
 
+## The question (comments)
+- Every `day.ep(..., question=...)` is shown big in yellow on the end card ("COMMENT BELOW ▼") and the channel posts it
+  as the first comment when the Short goes public. 0 comments on 40+ Shorts until Nov 29 - this is the fix.
+- Make it a quick either/or choice about the twist, 4-8 words, ending with "?": "Would you open the door?",
+  "Which mom would you trust?", "Answer the call or hang up?". Not "What do you think?". Vary it every day.
+
 ## First 3 seconds (decide whether YouTube keeps pushing the Short)
 - Frame 1 (footage Shorts) = **real moving footage** (first entry in `clips=[...]` is a Pixabay query or pinned id, never `photo:` or AI;
   `check_day.py` enforces it), the on-screen hook card, and a `("sting", <first hook word>, 0)` so it starts loud.

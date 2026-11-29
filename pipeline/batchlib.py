@@ -106,7 +106,7 @@ class Day:
                  "sfx": [dict(type=t, at=a, **({"delay": dl} if dl else {})) for t, a, dl in sfx]
                         + [{"type": "buzz", "at": "subscribe", "delay": 1.6}],
                  "subscribe": {"at": "subscribe", "text": end_text},
-                 "scenes": scenes, "thumbnail": thumb,
+                 "scenes": scenes, "thumbnail": thumb, "question": question,  # shown on the end card + seeded as first comment
                  "hook": {"lines": thumb["lines"], "until": 2.8},  # on-screen hook at frame 1 (most viewers start muted)
                  "beat_zoom": 3.5,  # footage punches in/out every 3.5 s so the picture never sits still
                  "upload": {"title": f"{title} #creepy #horror"[:100], "playlist": "scary",

@@ -15,6 +15,7 @@ on:
     - cron: "30 6,10,14,18 * * *"   # 12:00 / 16:00 / 20:00 / 00:00 IST live pulse
     - cron: "45 23 * * *"           # 05:15 IST: cross-post yesterday's YouTube Shorts to Instagram
     - cron: "30 4 * * 0"            # Sunday 10:00 IST: weekly long compilation of the best Shorts (public 20:30 IST)
+    - cron: "5 7,12,14 * * *"       # 12:35 / 17:35 / 19:35 IST: channel posts the question as the first comment
 
 concurrency: { group: produce, cancel-in-progress: false }
 permissions: { contents: write }
@@ -139,6 +140,24 @@ jobs:
       - uses: actions/cache/save@v4
         if: always()
         with: { path: ~/.cache/unread-pulse.json, key: "pulse-${{ github.run_id }}" }
+
+  comments:
+    if: github.event.schedule == '5 7,12,14 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/daily-shorts }
+      - name: Seed the first comment on Shorts that just went public
+        env:
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: |
+          pip install -q google-api-python-client google-auth-oauthlib
+          mkdir -p ~/.config/scary-short && umask 077
+          printf '%s' "$YT_CLIENT_SECRET_JSON" > ~/.config/scary-short/client_secret.json
+          printf '%s' "$YT_TOKEN_JSON" > ~/.config/scary-short/youtube_token.json
+          python3 pipeline/seed_comment.py
 
   instagram:
     if: github.event.schedule == '45 23 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.day == 'instagram')

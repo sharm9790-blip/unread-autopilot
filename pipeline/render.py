@@ -1673,7 +1673,7 @@ def subscribe_card(img, t):
     k = prog(t, t0, 0.4)
     u = min(W, H) / 1080  # scale: 1.0 for vertical 1080x1920 and landscape 1920x1080
     Y = (lambda y: int(y / 1920 * H)) if not LAND else (lambda y: int((y - 520) / 1920 * H * 1.25 + 0.08 * H))
-    a = np.asarray(img).astype(np.float32) * (1 - 0.93 * k)  # dark enough that titles underneath don't show through
+    a = np.asarray(img).astype(np.float32) * (1 - (0.985 if end_question() else 0.93) * k)  # titles underneath must not show through
     img = Image.fromarray(a.astype(np.uint8))
     d = ImageDraw.Draw(img)
     line = cfg.get("text", "NEW SCARY STORY EVERY NIGHT")
@@ -1701,11 +1701,43 @@ def subscribe_card(img, t):
         if not tapped and t >= t0 + 1.0:  # finger tap circle
             r = int(40 + 30 * prog(t, t0 + 1.0, 0.6))
             d.ellipse((W // 2 + 170 - r, by + bh // 2 - r, W // 2 + 170 + r, by + bh // 2 + r), outline=(255, 255, 255), width=6)
-    sub = cfg.get("sub", "so you never miss the next one")
-    if tapped and sub:
-        fs = font(F_BOLD, int(42 * u))
-        d.text(((W - d.textlength(sub, font=fs)) / 2, Y(1080)), sub, font=fs, fill=(205, 205, 210))
+    q = end_question()
+    if tapped and q:  # the comment prompt: big yellow question + "COMMENT BELOW" and a bouncing arrow
+        kq = prog(t, t0 + 1.7, 0.35)
+        fq = font(F_CAP, int(66 * u))
+        words, rows, cur = q.upper().split(), [], ""
+        for w_ in words:
+            if cur and d.textlength(cur + " " + w_, font=fq) > W * 0.86:
+                rows.append(cur); cur = w_
+            else:
+                cur = (cur + " " + w_).strip()
+        rows.append(cur)
+        y = Y(1090)
+        cq = (int(255 * kq), int(214 * kq), int(60 * kq))
+        for r_ in rows[:3]:
+            d.text(((W - d.textlength(r_, font=fq)) / 2, y), r_, font=fq, fill=cq, stroke_width=6, stroke_fill=(0, 0, 0))
+            y += int(80 * u)
+        fs = font(F_BOLD, int(44 * u))
+        lab = "COMMENT BELOW"
+        cc = int(235 * kq)
+        d.text(((W - d.textlength(lab, font=fs)) / 2, y + int(20 * u)), lab, font=fs, fill=(cc, cc, cc))
+        ay = y + int(90 * u) + int(14 * u * abs(np.sin((t - t0) * 5)))
+        d.polygon([(W / 2 - 34 * u, ay), (W / 2 + 34 * u, ay), (W / 2, ay + 40 * u)], fill=cq)
+    else:
+        sub = cfg.get("sub", "so you never miss the next one")
+        if tapped and sub:
+            fs = font(F_BOLD, int(42 * u))
+            d.text(((W - d.textlength(sub, font=fs)) / 2, Y(1080)), sub, font=fs, fill=(205, 205, 210))
     return img
+
+
+def end_question():
+    """The Short's comment question: story "question", else the 3rd description line ("<q> Tell me in the comments")."""
+    q = STORY.get("question")
+    if q is None:
+        lines = STORY.get("upload", {}).get("description", "").split("\n")
+        q = lines[2].split(" Tell me")[0].strip() if len(lines) > 2 else ""
+    return q if q and q.endswith("?") and not LAND else ""
 
 
 def beat_zoom(img, t, s):
