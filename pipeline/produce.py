@@ -140,7 +140,8 @@ def fetch_photo(spec, dest, i, log=None):
 def parallax(img, dest, i, spec, log=None):
     cmd = ["python3", os.path.join(HERE, "parallax.py"), img, dest,
            "--move", spec.get("move", PHOTO_MOVES[i % len(PHOTO_MOVES)]), "--dur", str(spec.get("dur", 10)),
-           "--strength", str(spec.get("strength", 0.07)), "--fog", str(spec.get("fog", 0.2)), "--dust", str(spec.get("dust", 40))]
+           "--strength", str(spec.get("strength", 0.07)), "--fog", str(spec.get("fog", 0.12)), "--dust", str(spec.get("dust", 40)),
+           "--grain", "0", "--vignette", "0"]  # render.py adds grain + vignette once
     run(cmd, log) if log else subprocess.run(cmd, check=True, capture_output=True)
 
 

@@ -148,10 +148,11 @@ def caption_at(t):
 
 # ---------- reusable layers ----------
 rng = np.random.default_rng(7)
-GRAIN = [rng.normal(0, 14, (H // 2, W // 2)).astype(np.float32) for _ in range(8)]
+# fine full-resolution grain (was sigma 14 in 2x2 blocks: it buried detail and made the encoder smear the picture)
+GRAIN = [rng.normal(0, float(STORY.get("grain", 5)), (H, W)).astype(np.float32) for _ in range(6)]
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 rr = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
-VIGNETTE = np.clip(1.15 - float(STORY.get("vignette", 0.75)) * rr ** 1.6, 0.0, 1.0)[..., None]
+VIGNETTE = np.clip(1.12 - float(STORY.get("vignette", 0.40)) * rr ** 1.6, 0.0, 1.0)[..., None]  # was 0.75: black corners
 
 
 def wallpaper():
@@ -1268,6 +1269,22 @@ def unmark(im):
     return im
 
 
+def grade_arr(a, g, default_dim):
+    """Night grade that keeps the picture readable: 'dim' darkens the mid-tones with a gamma curve (highlights and
+    blacks stay put) instead of multiplying everything down; the tint is applied at 40% strength."""
+    if g.get("desat"):
+        a = a + (a.mean(axis=2, keepdims=True) - a) * float(g["desat"])
+    if g.get("contrast"):
+        a = (a - 128) * float(g["contrast"]) + 128
+    dim = float(g.get("dim", default_dim))
+    if dim < 1.0:
+        a = 255.0 * (np.clip(a, 0, 255) / 255.0) ** (1.0 + (1.0 - dim) * 0.8)
+    else:
+        a = a * dim
+    tint = 1.0 + (np.array(g.get("tint", [1, 1, 1]), np.float32) - 1.0) * 0.4
+    return a * tint
+
+
 def stage_bg(path, grade):
     key = (path, json.dumps(grade, sort_keys=True))
     if key not in _IMG:
@@ -1275,9 +1292,7 @@ def stage_bg(path, grade):
         sc = H / im.height
         im = im.resize((max(W, int(im.width * sc)), H), Image.LANCZOS)
         a = np.asarray(im).astype(np.float32)
-        a = a * float(grade.get("dim", 1.0)) * np.array(grade.get("tint", [1, 1, 1]), np.float32)
-        if grade.get("contrast"):
-            a = (a - 128) * float(grade["contrast"]) + 128
+        a = grade_arr(a, grade, 1.0)
         _IMG[key] = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     return _IMG[key]
 
@@ -1428,8 +1443,9 @@ def s_clip(s, t):
         st["proc"] = subprocess.Popen([
             "ffmpeg", "-v", "error", *(["-stream_loop", "-1"] if s.get("loop") else []),  # loop: repeat short clips instead of freezing
             "-ss", f"{t0:.3f}", "-i", os.path.join(EP, s["file"]),
-            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,"
-                   f"crop={W}:{H}:(iw-ow)*{float(s.get('focus_x', 0.5))}:(ih-oh)*{float(s.get('focus_y', 0.5))},fps={FPS}",
+            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                   f"crop={W}:{H}:(iw-ow)*{float(s.get('focus_x', 0.5))}:(ih-oh)*{float(s.get('focus_y', 0.5))},"
+                   f"unsharp=5:5:0.5,fps={FPS}",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         st["idx"], st["base"] = want - 1, want
     while st["idx"] < want:
@@ -1440,12 +1456,7 @@ def s_clip(s, t):
     if st["frame"] is None:
         return Image.new("RGB", (W, H))
     a = np.frombuffer(st["frame"], np.uint8).reshape(H, W, 3).astype(np.float32)
-    g = s.get("grade", {})
-    if g.get("desat"):
-        a = a + (a.mean(axis=2, keepdims=True) - a) * float(g["desat"])
-    if g.get("contrast"):
-        a = (a - 128) * float(g["contrast"]) + 128
-    a = a * float(g.get("dim", 0.8)) * np.array(g.get("tint", [1, 1, 1]), np.float32)
+    a = grade_arr(a, s.get("grade", {}), 0.8)
     img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     if s.get("figure_at") and t >= at(s["figure_at"], s["_t"]):
         al = prog(t, at(s["figure_at"], s["_t"]), 1.2) * float(s.get("figure_alpha", 0.85))
@@ -1539,7 +1550,7 @@ def post(img, t, i, s=None):
         al = 0.85 * (1 - (t - s["_t"]) / 0.22)
         nz = np.repeat(np.repeat(STATIC_FR[i % 4], 4, 0), 4, 1)[..., None].astype(np.float32)
         a = a * (1 - al) + nz * al
-    g = np.repeat(np.repeat(GRAIN[i % len(GRAIN)], 2, 0), 2, 1)[..., None]
+    g = GRAIN[i % len(GRAIN)][..., None]
     flicker = 1.0 - 0.06 * (np.sin(t * 23.0) * np.sin(t * 7.3) > 0.85)
     return np.clip((a + g) * VIGNETTE * flicker, 0, 255).astype(np.uint8)
 
@@ -1794,7 +1805,7 @@ def main():
         f"[1:a]atempo={SPEED},volume=1.6[v];[2:a]volume=0.9[s];"
         "[v][s]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]",
         "-map", "0:v", "-map", "[a]",
-        "-c:v", "libx264", "-preset", "slow", "-crf", "26", "-tune", "grain", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-tune", "grain", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-t", f"{DUR:.2f}", "-movflags", "+faststart", out,
     ], stdin=subprocess.PIPE)
     cover = load_cover()
