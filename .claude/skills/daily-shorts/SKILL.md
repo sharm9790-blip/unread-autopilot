@@ -62,7 +62,7 @@ You need no API keys. Never upload, never touch secrets.
 
 ## The 12:30 standalone is a fully AI-animated 2D Short (from 2026-11-30)
 Why: the 2D Shorts hold viewers longest (58-68% watched vs ~48% for footage). Since Nov 30 every picture is turned
-into a real 6 s AI animation (Hailuo), not a 2.5D camera move.
+into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
 - Pass `look="2d"` and `characters="..."` to its `day.ep(...)`. The two evening series Shorts stay on footage as above.
 - **Exactly 5-6 clips, every one an AI picture with `"motion"`** (one ~5-6 s shot per clip, each on the line it shows):
   `{"ai": "<what this picture shows>", "motion": "<what moves: who does what, slowly>", "move": "dolly-in", "fallback": "<2-4 pixabay words>"}`.
@@ -96,7 +96,7 @@ into a real 6 s AI animation (Hailuo), not a 2.5D camera move.
               "motion": "Mom's head tilts slowly to one side as her smile widens", "move": "rise", "fallback": "dark figure hallway"}],
       look="2d", characters="Mom: Indian woman, 35, long black braid, green cotton saree. Riya: girl, 8, two short braids, yellow nightdress.")
   ```
-- Cost ~$0.60 per 2D Short (5-6 animations at $0.10 + pictures). Daily fal cap $0.90; if it runs out, the last
+- Cost ~$0.75 per 2D Short (5-6 animations at ~$0.124 + pictures). Daily fal cap $0.90; if it runs out, the last
   pictures fall back to free 2.5D moves automatically. `check_day.py` enforces all of this.
 
 ## First 3 seconds (decide whether YouTube keeps pushing the Short)
@@ -157,7 +157,7 @@ into a real 6 s AI animation (Hailuo), not a 2.5D camera move.
   A video query with no usable hit falls back to a photo clip automatically.
 - **AI clips (paid, fal.ai, ~$0.40/day budget):** story-specific shots that stock footage can't give. Per episode use
   **exactly 2 AI entries**: one hero clip on the scare beat and one AI still; any other clip stays a free Pixabay query.
-  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated (Hailuo, 6 s) into a
+  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated (Seedance, 6 s) into a
     6 s AI video. Motion must be small and slow: "the figure's head turns toward camera", "the door opens an inch",
     "the monitor screen flickers and a face appears". No fast action, no talking, no text on screen.
   - Still: `{"ai": "<shot>", "fallback": "<words>", "move": "dolly-in"}` → AI still with the free parallax camera move.
