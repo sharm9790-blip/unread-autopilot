@@ -397,8 +397,12 @@ def report(results, series_ok, stats):
         import falgen
         lines += ["━━━━━━━━━━━━━━━", f"🎨 AI visuals: <b>{ai}</b> · fal spend <b>${usd:.2f}</b> "
                   f"(today ${falgen.spent_today():.2f} of ${falgen.cap():.2f} cap)"]
-        if fb:
-            lines.append(f"<i>↩️ {len(fb)} fell back to free footage: {html.escape(fb[0][:90])}</i>")
+        broken = [f for f in fb if "cap" not in f.lower() and "daily" not in f.lower()]
+        if broken:  # a model error (not the daily cap): e.g. Boreal vanished on Nov 25 and nobody noticed for 5 days
+            lines.append(f"⚠️ <b>{len(broken)} AI clip(s) failed</b> (not the cap - check the fal model): "
+                         f"<i>{html.escape(broken[0][:110])}</i>")
+        elif fb:
+            lines.append(f"<i>↩️ {len(fb)} fell back to free footage (daily cap): {html.escape(fb[0][:90])}</i>")
     ig = sum(1 for r in results if r.get("ig"))
     ige = [r["ig_error"] for r in results if r.get("ig_error")]
     if ig or ige:
