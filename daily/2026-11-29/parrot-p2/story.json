@@ -1,0 +1,247 @@
+{
+ "title": "Parrot Warning · Pt 2: The Parrot Went Quiet. My Wife Rang the Bell",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "rang"
+ ],
+ "glitch": [
+  "whispered",
+  "finally"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "rang"
+  },
+  {
+   "type": "sting",
+   "at": "humming"
+  },
+  {
+   "type": "sting",
+   "at": "finally"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "rang-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.2"
+  },
+  {
+   "type": "title",
+   "start": "here-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE WANTED",
+     "at": "here-0.1",
+     "delay": 0
+    },
+    {
+     "text": "BOTH OF",
+     "at": "here-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "THEM HOME.",
+     "at": "here-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "THE PARROT",
+   "WENT QUIET"
+  ],
+  "sub": "then the bell rang"
+ },
+ "hook": {
+  "lines": [
+   "THE PARROT",
+   "WENT QUIET"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Parrot Warning · Pt 2: The Parrot Went Quiet. My Wife Rang the Bell #creepy #horror",
+  "playlist": "scary",
+  "description": "The parrot went quiet when my real wife rang the bell. Behind me, the thing by the cradle whispered: now she's here too.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "तोता · भाग 2: तोता चुप हो गया। पत्नी ने घंटी बजाई #creepy #horror",
+    "description": "पत्नी के घंटी बजाते ही तोता चुप हो गया। झूले के पास कुछ मुस्कुराया।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கிளி · பகுதி 2: கிளி அமைதியானது. மனைவி மணி அடித்தாள் #creepy #horror",
+    "description": "மனைவி மணி அடித்ததும் கிளி அமைதியானது. தொட்டிலருகே ஏதோ சிரித்தது.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "చిలుక · భాగం 2: చిలుక మౌనమైంది. భార్య బెల్ కొట్టింది #creepy #horror",
+    "description": "భార్య బెల్ కొట్టగానే చిలుక మౌనమైంది. ఊయల దగ్గర ఏదో నవ్వింది.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "টিয়া · পর্ব ২: টিয়া চুপ করল। স্ত্রী বেল বাজাল #creepy #horror",
+    "description": "স্ত্রী বেল বাজাতেই টিয়া চুপ করল। দোলনার পাশে কিছু হাসল।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पोपट · भाग २: पोपट गप्प झाला. बायकोने बेल वाजवली #creepy #horror",
+    "description": "बायकोने बेल वाजवताच पोपट गप्प झाला. पाळण्याजवळ काहीतरी हसलं.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "طوطا · حصہ 2: طوطا چپ ہو گیا۔ بیوی نے گھنٹی بجائی #creepy #horror",
+    "description": "بیوی کے گھنٹی بجاتے ہی طوطا چپ ہو گیا۔ جھولے کے پاس کچھ مسکرایا۔\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Loro · Part 2: Natahimik ang loro. Nag-doorbell ang asawa ko #creepy #horror",
+    "description": "Natahimik ang loro nang mag-doorbell ang asawa ko. May ngumiti sa tabi ng duyan.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Burung Beo · Bag 2: Beo Diam. Istriku Membunyikan Bel #creepy #horror",
+    "description": "Beo mendadak diam saat istriku membunyikan bel. Sesuatu tersenyum di dekat boks bayi.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Burung Kakak Tua · Bhg 2: Ia Diam. Isteri Saya Tekan Loceng #creepy #horror",
+    "description": "Burung itu diam bila isteri saya tekan loceng. Sesuatu tersenyum di tepi buaian.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကြက်တူရွေး · အပိုင်း ၂: ငြိမ်သွားတယ်။ ဇနီးခေါင်းလောင်းနှိပ် #creepy #horror",
+    "description": "ဇနီးခေါင်းလောင်းနှိပ်တော့ ကြက်တူရွေးငြိမ်သွားတယ်။ ပုခက်ဘေးမှာ တစ်ခုခု ပြုံးတယ်။\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "นกแก้ว · ตอน 2: นกแก้วเงียบ ภรรยากดกริ่ง #creepy #horror",
+    "description": "พอภรรยากดกริ่ง นกแก้วก็เงียบ มีบางอย่างยิ้มอยู่ข้างเปล\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Vẹt · Phần 2: Vẹt Im Bặt. Vợ Tôi Bấm Chuông #creepy #horror",
+    "description": "Vợ tôi bấm chuông thì con vẹt im bặt. Có thứ gì đó mỉm cười bên nôi.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Loro · Parte 2: El Loro Calló. Mi Esposa Tocó el Timbre #creepy #horror",
+    "description": "El loro calló cuando mi esposa tocó el timbre. Algo sonrió junto a la cuna.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Papagaio · Parte 2: O Papagaio Calou. Minha Esposa Tocou #creepy #horror",
+    "description": "O papagaio calou quando minha esposa tocou a campainha. Algo sorriu perto do berço.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Perroquet · Partie 2: Il S'Est Tu. Ma Femme A Sonné #creepy #horror",
+    "description": "Le perroquet s'est tu quand ma femme a sonné. Quelque chose a souri près du berceau.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Papagei · Teil 2: Der Papagei Schwieg. Meine Frau Klingelte #creepy #horror",
+    "description": "Der Papagei schwieg, als meine Frau klingelte. Etwas lächelte an der Wiege.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Pappagallo · Parte 2: Ha Taciuto. Mia Moglie Ha Suonato #creepy #horror",
+    "description": "Il pappagallo ha taciuto quando mia moglie ha suonato. Qualcosa ha sorriso vicino alla culla.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Papegaai · Deel 2: De Papegaai Zweeg. Mijn Vrouw Belde Aan #creepy #horror",
+    "description": "De papegaai zweeg toen mijn vrouw aanbelde. Iets glimlachte bij de wieg.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Papegoja · Del 2: Papegojan Tystnade. Min Fru Ringde på #creepy #horror",
+    "description": "Papegojan tystnade när min fru ringde på. Något log vid vaggan.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Papuga · Część 2: Papuga Zamilkła. Żona Zadzwoniła #creepy #horror",
+    "description": "Papuga zamilkła, gdy żona zadzwoniła do drzwi. Coś uśmiechnęło się przy kołysce.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Попугай · Часть 2: Попугай Замолчал. Жена Позвонила #creepy #horror",
+    "description": "Попугай замолчал, когда жена позвонила в дверь. Что-то улыбнулось у колыбели.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Papağan · Bölüm 2: Papağan Sustu. Karım Zili Çaldı #creepy #horror",
+    "description": "Karım zili çalınca papağan sustu. Beşiğin yanında bir şey gülümsedi.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "الببغاء · الجزء 2: صمت الببغاء. زوجتي رنّت الجرس #creepy #horror",
+    "description": "صمت الببغاء حين رنّت زوجتي الجرس. شيء ابتسم قرب المهد.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "オウム パート2: オウムが黙った。妻がチャイムを鳴らした #creepy #horror",
+    "description": "妻がチャイムを鳴らすとオウムは黙った。ゆりかごの横で何かが笑った。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "앵무새 2부: 앵무새가 조용해졌다. 아내가 벨을 눌렀다 #creepy #horror",
+    "description": "아내가 벨을 누르자 앵무새가 조용해졌다. 요람 옆에서 무언가 웃었다.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "鹦鹉 第2集:鹦鹉安静了。老婆按响了门铃 #creepy #horror",
+    "description": "老婆按门铃时鹦鹉安静了。摇篮边有什么东西笑了。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who is home alone with a baby 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Parrot Warning",
+  "part": 2,
+  "of": 2,
+  "episode": "The Parrot Went Quiet. My Wife Rang the Bell"
+ }
+}

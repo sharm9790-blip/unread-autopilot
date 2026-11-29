@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-29",
+ "order": [
+  "husband-train",
+  "parrot-p1",
+  "parrot-p2"
+ ],
+ "schedule": {
+  "husband-train": "2026-11-29T12:30:00+05:30",
+  "parrot-p1": "2026-11-29T18:00:00+05:30",
+  "parrot-p2": "2026-11-29T19:30:00+05:30"
+ },
+ "clips": {
+  "husband-train": [
+   {
+    "ai": "A dark railway platform at night, an empty bench and a lit train timetable board, a phone glowing on the bench",
+    "key": true,
+    "move": "dolly-in",
+    "fallback": "empty railway platform night"
+   },
+   {
+    "ai": "A small boy under a blanket in a dim bedroom, laughing, a tall shadow of a hand tucking the blanket on the wall",
+    "move": "pan-left",
+    "fallback": "child bedroom night"
+   },
+   {
+    "ai": "Mum standing frozen at a half-open bedroom door in a dark hallway, back to camera, night lamp glow",
+    "move": "rise",
+    "fallback": "dark hallway door"
+   },
+   {
+    "ai": "A phone screen glowing in a dark hand, a message bubble visible but unreadable, hallway behind",
+    "move": "dolly-out",
+    "fallback": "phone dark screen"
+   },
+   {
+    "ai": "A doorway to a child's bedroom seen through a small gap, a tall dark figure bent over the bed, blue night light",
+    "move": "orbit",
+    "fallback": "dark figure bedroom"
+   },
+   {
+    "ai": "A tall man silhouette standing at the foot of a child's bed with his head turned toward the doorway, face in shadow, smile faintly visible",
+    "key": true,
+    "move": "fall",
+    "fallback": "dark figure doorway"
+   }
+  ],
+  "parrot-p1": [
+   "parrot cage night",
+   {
+    "ai": "A green parrot in a cage in a dark living room, feathers puffed, beak open mid-scream, a woman's silhouette in the doorway behind",
+    "move": "dolly-in",
+    "fallback": "green parrot cage"
+   },
+   {
+    "ai": "A cradle in a dim bedroom with a woman silhouette leaning over it, her face hidden, a small lamp glow",
+    "motion": "the woman slowly turns her head toward camera",
+    "fallback": "baby cradle dark room"
+   }
+  ],
+  "parrot-p2": [
+   "front door night",
+   {
+    "ai": "A front door with a doorbell glowing at night, a woman's shadow under the door, a green parrot cage in the foreground silent and still",
+    "move": "dolly-in",
+    "fallback": "photo: front door night"
+   },
+   {
+    "ai": "A dark bedroom with a cradle and a pale woman figure beside it smiling directly at the camera, lamp light flickering",
+    "motion": "the figure slowly smiles wider and tilts her head",
+    "fallback": "dark figure bedroom"
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "humming"
+ ],
+ "glitch": [
+  "clinic",
+  "humming"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "our"
+  },
+  {
+   "type": "heartbeat",
+   "at": "walked"
+  },
+  {
+   "type": "buzz",
+   "at": "buzzed"
+  },
+  {
+   "type": "sting",
+   "at": "humming"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "walked-0.2"
+  },
+  {
+   "type": "card",
+   "start": "clinic-0.3",
+   "avatar": "!",
+   "title": "Message · Wife",
+   "lines": [
+    "Stuck at the clinic.",
+    "Don't let her near the baby."
+   ]
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "humming-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Parrot Warning continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "PARROT SCREAMS",
+   "NOT MAMA"
+  ],
+  "sub": "at my wife. every night"
+ },
+ "hook": {
+  "lines": [
+   "PARROT SCREAMS",
+   "NOT MAMA"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife #creepy #horror",
+  "playlist": "scary",
+  "description": "Our parrot screams Not Mama at my wife. Tonight my real wife texted me from the clinic. The one in our house was humming by the cradle.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "तोता · भाग 1: हमारा तोता पत्नी पर चीखा: माँ नहीं #creepy #horror",
+    "description": "हमारा तोता मेरी पत्नी पर चीखता है: माँ नहीं! आज असली पत्नी ने मैसेज किया।\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கிளி · பகுதி 1: கிளி மனைவியைப் பார்த்து கத்தியது #creepy #horror",
+    "description": "எங்கள் கிளி என் மனைவியைப் பார்த்து 'அம்மா இல்லை' என்று கத்துகிறது. உண்மையான மனைவி மெசேஜ் செய்தாள்.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "చిలుక · భాగం 1: చిలుక నా భార్యపై అరిచింది #creepy #horror",
+    "description": "మా చిలుక నా భార్యపై 'అమ్మ కాదు' అని అరుస్తుంది. నిజమైన భార్య మెసేజ్ చేసింది.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "টিয়া · পর্ব ১: টিয়া আমার স্ত্রীকে দেখে চিৎকার করল #creepy #horror",
+    "description": "আমাদের টিয়া স্ত্রীকে দেখে চিৎকার করে: মা না! আসল স্ত্রী মেসেজ করেছে।\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पोपट · भाग १: पोपट बायकोवर ओरडला: आई नाही #creepy #horror",
+    "description": "आमचा पोपट माझ्या बायकोवर ओरडतो: आई नाही! खऱ्या बायकोचा मेसेज आला.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "طوطا · حصہ 1: ہمارا طوطا بیوی پر چیخا: ماما نہیں #creepy #horror",
+    "description": "ہمارا طوطا میری بیوی پر چیختا ہے: ماما نہیں! اصل بیوی کا میسج آیا۔\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Loro · Part 1: Sinigawan ng loro namin ang asawa ko #creepy #horror",
+    "description": "Sinisigawan ng loro ang asawa ko: Hindi Mama! Nag-text ang tunay kong asawa.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Burung Beo · Bag 1: Beo Kami Menjerit pada Istriku #creepy #horror",
+    "description": "Beo kami menjerit pada istriku: Bukan Mama! Istri asliku mengirim pesan.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Burung Kakak Tua · Bhg 1: Ia Menjerit pada Isteri Saya #creepy #horror",
+    "description": "Burung kami menjerit pada isteri saya: Bukan Mama! Isteri sebenar menghantar mesej.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကြက်တူရွေး · အပိုင်း ၁: ဇနီးကို အော်လိုက်တယ် #creepy #horror",
+    "description": "ကျွန်တော်တို့ ကြက်တူရွေးက ဇနီးကို မာမာမဟုတ်ဘူးလို့ အော်တယ်။ ဇနီးအစစ်က မက်ဆေ့ချ်ပို့တယ်။\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "นกแก้ว · ตอน 1: นกแก้วกรีดร้องใส่ภรรยาฉัน #creepy #horror",
+    "description": "นกแก้วของเรากรีดร้องใส่ภรรยาว่า ไม่ใช่แม่! ภรรยาตัวจริงส่งข้อความมา\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Vẹt · Phần 1: Con Vẹt Hét Vào Mặt Vợ Tôi #creepy #horror",
+    "description": "Con vẹt hét vào mặt vợ tôi: Không phải Mẹ! Vợ thật vừa nhắn tin cho tôi.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Loro · Parte 1: Nuestro Loro Le Grita a Mi Esposa #creepy #horror",
+    "description": "Nuestro loro le grita a mi esposa: ¡No es Mamá! Mi esposa de verdad me escribió.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Papagaio · Parte 1: Nosso Papagaio Grita com Minha Esposa #creepy #horror",
+    "description": "Nosso papagaio grita com minha esposa: Não é a Mamãe! Minha esposa de verdade mandou mensagem.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Perroquet · Partie 1: Il Crie Sur Ma Femme: Pas Maman #creepy #horror",
+    "description": "Notre perroquet crie sur ma femme : Pas Maman ! Ma vraie femme m'a écrit.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Papagei · Teil 1: Unser Papagei Schreit Meine Frau An #creepy #horror",
+    "description": "Unser Papagei schreit meine Frau an: Nicht Mama! Meine echte Frau hat geschrieben.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Pappagallo · Parte 1: Urla Contro Mia Moglie: Non Mamma #creepy #horror",
+    "description": "Il nostro pappagallo urla a mia moglie: Non è Mamma! La mia vera moglie mi ha scritto.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Papegaai · Deel 1: Onze Papegaai Schreeuwt Tegen Mijn Vrouw #creepy #horror",
+    "description": "Onze papegaai schreeuwt tegen mijn vrouw: Niet Mama! Mijn echte vrouw appte me.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Papegoja · Del 1: Vår Papegoja Skriker åt Min Fru #creepy #horror",
+    "description": "Vår papegoja skriker åt min fru: Inte Mamma! Min riktiga fru skickade ett sms.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Papuga · Część 1: Nasza Papuga Krzyczy na Moją Żonę #creepy #horror",
+    "description": "Nasza papuga krzyczy na moją żonę: To nie Mama! Prawdziwa żona napisała do mnie.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Попугай · Часть 1: Наш Попугай Кричит на Мою Жену #creepy #horror",
+    "description": "Наш попугай кричит на мою жену: Не Мама! Настоящая жена написала мне.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Papağan · Bölüm 1: Papağanımız Karıma Bağırıyor #creepy #horror",
+    "description": "Papağanımız karıma bağırıyor: Anne Değil! Gerçek karım mesaj attı.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "الببغاء · الجزء 1: ببغاؤنا يصرخ على زوجتي #creepy #horror",
+    "description": "ببغاؤنا يصرخ على زوجتي: ليست ماما! زوجتي الحقيقية أرسلت لي رسالة.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "オウム パート1: うちのオウムが妻に叫ぶ「ママじゃない」 #creepy #horror",
+    "description": "うちのオウムは妻に「ママじゃない!」と叫ぶ。本物の妻からメッセージが来た。\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "앵무새 1부: 우리 앵무새가 아내에게 소리쳤다 #creepy #horror",
+    "description": "우리 앵무새가 아내에게 소리친다: 엄마 아니야! 진짜 아내가 문자를 보냈다.\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "鹦鹉 第1集:我们的鹦鹉对着我老婆尖叫 #creepy #horror",
+    "description": "我们的鹦鹉对着我老婆尖叫:不是妈妈!真正的老婆发来了信息。\n\nWould you grab the baby? Tell me in the comments 👇\n📤 Send this to the friend who keeps a pet bird 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Parrot Warning",
+  "part": 1,
+  "of": 2,
+  "episode": "Our Parrot Screams 'Not Mama' at My Wife"
+ }
+}
