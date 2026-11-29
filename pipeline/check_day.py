@@ -110,15 +110,15 @@ def check(day_dir):
         if is_2d:  # 2D illustrated + 2.5D parallax Short (the 12:30 standalone)
             if not str(st.get("characters", "")).strip():
                 p("2D Short needs characters='...' (one fixed description of each character, reused in every picture)")
-            if len(ai) != len(clips_l) or not 6 <= len(ai) <= 8:
-                p(f"2D Short needs 6-8 clips and every one an AI picture {{'ai': ..., 'move': ...}}, has {len(ai)}/{len(clips_l)}")
+            if len(ai) != len(clips_l) or not 5 <= len(ai) <= 6:
+                p(f"2D Short needs 5-6 clips and every one an AI picture with 'motion' (a ~6 s AI video each), has {len(ai)}/{len(clips_l)}")
             keys = sum(1 for q in ai if q.get("key"))
             if keys != 2:
                 p(f"2D Short needs exactly 2 'key': True pictures (the hook = first clip, and the twist), has {keys}")
             if ai and not ai[0].get("key"):
-                p("2D Short: the first picture is the hook, mark it 'key': True (best model, fast push-in)")
-            if any(q.get("motion") for q in ai):
-                p("2D Short: no 'motion' (AI video) entries - motion comes from the free 2.5D camera moves")
+                p("2D Short: the first picture is the hook, mark it 'key': True (best model)")
+            if not all(str(q.get("motion", "")).strip() for q in ai):
+                p("2D Short: every picture needs 'motion' (what moves) - each one becomes a 6 s AI animation")
             if len(n_files) < len(ai):
                 p(f"2D Short: {len(ai)} pictures but only {len(n_files)} clip scenes - give every picture its own clip() scene")
         else:

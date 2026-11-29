@@ -1,0 +1,21 @@
+name: fal-test
+# Manual check that the fal image + video models work (one FLUX.2 picture + one 6 s Hailuo clip, ~$0.14).
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prices + test generation
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          FAL_DAILY_CAP: "0.90"
+        run: |
+          python3 pipeline/falgen.py --prices
+          python3 pipeline/falgen.py --test "Dark 2D storybook illustration: a young Indian mother in a green saree standing in a dim hallway at night, facing a half-open bedroom door, amber lamp light"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fal-test
+          path: fal_test_*
