@@ -60,34 +60,44 @@ You need no API keys. Never upload, never touch secrets.
 - Translate the *meaning* naturally, the way a native speaker would title it (keep the threat and the contradiction);
   under 70 characters; keep names, numbers and "Pt 1"/"Pt 2". Don't add hashtags (they're appended automatically).
 
-## The 12:30 standalone is a 2D + 2.5D animated Short (test from 2026-11-16)
+## The 12:30 standalone is a fully AI-animated 2D Short (from 2026-11-30)
+Why: the 2D Shorts hold viewers longest (58-68% watched vs ~48% for footage). Since Nov 30 every picture is turned
+into a real 6 s AI animation (Hailuo), not a 2.5D camera move.
 - Pass `look="2d"` and `characters="..."` to its `day.ep(...)`. The two evening series Shorts stay on footage as above.
-- **Every clip is an AI picture** (6-8 of them, a new picture every ~3.5-4 s, each on the line it shows):
-  `{"ai": "<what this picture shows>", "move": "dolly-in", "fallback": "<2-4 pixabay words>"}`. No real footage, no
-  `"motion"` (the free 2.5D camera move, fog and dust animate it). The art style is added automatically (dark 2D
-  storybook illustration, navy/teal/amber), so describe only the content: who, where, what, framing, light.
-- **`"key": True` on exactly 2 pictures: the first one (the hook) and the twist.** They use the best model; the
+- **Exactly 5-6 clips, every one an AI picture with `"motion"`** (one ~5-6 s shot per clip, each on the line it shows):
+  `{"ai": "<what this picture shows>", "motion": "<what moves: who does what, slowly>", "move": "dolly-in", "fallback": "<2-4 pixabay words>"}`.
+  No real footage. `motion` = one simple action that fits 6 s ("Mom slowly turns her head toward the camera",
+  "the door creaks open a few centimetres", "the child pulls the blanket over her face"). The art style is added
+  automatically (dark 2D storybook illustration, navy/teal/amber), so describe only the content: who, where, what, framing, light.
+  `move` is only the free fallback if the animation can't be paid for.
+- **`"key": True` on exactly 2 pictures: the first one (the hook) and the twist.** They use the best image model; the
   others use a cheaper one, so put the important detail in the key pictures.
 - `characters="..."`: one fixed line per character, reused in every picture so they look the same, e.g.
   `"Mom: Indian woman, 35, long black braid, green cotton saree. Riya: girl, 8, two short braids, yellow nightdress."`
   In each picture just name them ("Mom stands in the doorway..."). Keep faces in shadow, mid-shot or from behind.
-- Give every picture its own `clip(start, file="clipN.mp4")` scene; first scene has no start. Hook picture = a
-  `dolly-in`; vary the rest (pan-left, rise, dolly-out, orbit, fall).
+- Give every picture its own `clip(start, file="clipN.mp4")` scene; first scene has no start. Spread the starts so
+  each scene is ~5-6 s (an animation is 6 s; a longer scene holds its last frame).
+- **Pick the topic from a rising search** in `state/vidiq_research.md` / `state/viral.json` when one fits (Nov 22
+  "Mom Said Goodnight Twice" = rising search -> 1,330 views, the best Short of the month).
 - Example:
   ```python
   day.ep("cat-door", "rules", narration, [
       clip(),                                   # clip.mp4  - hook picture
-      clip("every-0.2", file="clip2.mp4"), clip("tonight-0.2", file="clip3.mp4"),
-      clip("door-0.2", file="clip4.mp4"), clip("mom-0.2", file="clip5.mp4"),
-      clip("behind-0.2", file="clip6.mp4"),     # clip6.mp4 - the twist
+      clip("tonight-0.2", file="clip2.mp4"), clip("door-0.2", file="clip3.mp4"),
+      clip("mom-0.2", file="clip4.mp4"),
+      clip("behind-0.2", file="clip5.mp4"),     # clip5.mp4 - the twist
       title3("smiled-0.3", "SHE", "WASN'T", "MOM.", "Would you open it?", ("open", 0.4))], ...,
-      clips=[{"ai": "A black cat frozen in a dark hallway, fur on end, staring at a closed front door", "key": True, "move": "dolly-in", "fallback": "black cat dark"},
-             {"ai": "Riya in bed hugging a pillow, door slightly open, hallway light", "move": "pan-left", "fallback": "child bedroom night"},
+      clips=[{"ai": "A black cat frozen in a dark hallway, fur on end, staring at a closed front door", "key": True,
+              "motion": "the cat's fur rises and it slowly backs away from the door", "move": "dolly-in", "fallback": "black cat dark"},
+             {"ai": "Riya in bed hugging a pillow, door slightly open, hallway light", "motion": "Riya pulls the blanket up to her eyes",
+              "move": "pan-left", "fallback": "child bedroom night"},
              ...,
-             {"ai": "Mom standing behind Riya in the dark, smiling too wide, her eyes reflecting light", "key": True, "move": "rise", "fallback": "dark figure hallway"}],
+             {"ai": "Mom standing behind Riya in the dark, smiling too wide, her eyes reflecting light", "key": True,
+              "motion": "Mom's head tilts slowly to one side as her smile widens", "move": "rise", "fallback": "dark figure hallway"}],
       look="2d", characters="Mom: Indian woman, 35, long black braid, green cotton saree. Riya: girl, 8, two short braids, yellow nightdress.")
   ```
-- Cost ~$0.12 per 2D Short (2 key pictures $0.045 each + ~5 cheap ones). `check_day.py` enforces all of this.
+- Cost ~$0.60 per 2D Short (5-6 animations at $0.10 + pictures). Daily fal cap $0.90; if it runs out, the last
+  pictures fall back to free 2.5D moves automatically. `check_day.py` enforces all of this.
 
 ## First 3 seconds (decide whether YouTube keeps pushing the Short)
 - Frame 1 (footage Shorts) = **real moving footage** (first entry in `clips=[...]` is a Pixabay query or pinned id, never `photo:` or AI;
@@ -147,7 +157,7 @@ You need no API keys. Never upload, never touch secrets.
   A video query with no usable hit falls back to a photo clip automatically.
 - **AI clips (paid, fal.ai, ~$0.40/day budget):** story-specific shots that stock footage can't give. Per episode use
   **exactly 2 AI entries**: one hero clip on the scare beat and one AI still; any other clip stays a free Pixabay query.
-  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated into a
+  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated (Hailuo, 6 s) into a
     6 s AI video. Motion must be small and slow: "the figure's head turns toward camera", "the door opens an inch",
     "the monitor screen flickers and a face appears". No fast action, no talking, no text on screen.
   - Still: `{"ai": "<shot>", "fallback": "<words>", "move": "dolly-in"}` → AI still with the free parallax camera move.
