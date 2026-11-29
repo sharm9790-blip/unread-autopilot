@@ -2,7 +2,7 @@
 """Paid AI visuals through fal.ai, with a hard daily spending cap.
 
     image(prompt, out_jpg)                    FLUX.2 dev still, 1080x1920, house horror style added
-    video(image_url, motion, out_mp4, dur=6)  Hailuo-02 Fast 6 s clip animated from that still
+    video(image_url, motion, out_mp4, dur=6)  Seedance Pro Fast 720p clip animated from that still
 
 Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 0.90).
 Every charge is logged in state/fal_spend.json (committed by the workflow), so the cap holds across runs.
@@ -25,11 +25,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "..", "state", "fal_spend.json")
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 IMAGE_MODEL = os.environ.get("FAL_IMAGE_MODEL", "fal-ai/flux-2")
-VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/minimax/hailuo-02-fast/image-to-video")  # Boreal was removed from fal (404) on 2026-11-25
+VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video")  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
 # fallback prices if the pricing API is unreachable (USD); deliberately on the high side
 FAST_IMAGE_MODEL = os.environ.get("FAL_FAST_IMAGE_MODEL", "fal-ai/flux/schnell")  # cheap in-between 2D pictures
 FALLBACK = {"fal-ai/flux-2": ("megapixels", 0.015), "creatify/boreal": ("seconds", 0.012),
             "fal-ai/minimax/hailuo-02-fast/image-to-video": ("seconds", 0.017),
+            "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video": ("seconds", 0.022),  # billed in tokens: 720p 6 s ~ $0.124
             "fal-ai/flux/schnell": ("megapixels", 0.003)}
 STYLE = ("Realistic cinematic horror film still, vertical 9:16 frame, dark low-key lighting, deep shadows, "
          "muted desaturated colors, subtle 35mm film grain, shallow depth of field, photographic, eerie and quiet. "
@@ -198,17 +199,20 @@ def image(prompt, out, w=1088, h=1920, style=True, look="cinematic", fast=False)
 
 
 def video(image_url, motion, out, dur=6.0, look="cinematic"):
-    """Hailuo-02 Fast clip (6 or 10 s, 9:16 like the picture) that starts on image_url. motion = what moves."""
-    secs = "10" if float(dur) > 8 else "6"
+    """AI clip (Seedance Pro Fast 720p by default; Hailuo still supported) that starts on image_url. motion = what moves."""
+    seedance = "seedance" in VIDEO_MODEL
+    secs = str(max(3, min(10, round(float(dur))))) if seedance else ("10" if float(dur) > 8 else "6")
     usd = cost(VIDEO_MODEL, seconds=int(secs))
     _reserve(usd, f"video {VIDEO_MODEL.split('/')[1]} {secs}s")
     style = ("Keep the exact 2D hand-painted illustration style, colours and characters of the first frame; "
              "animate it like a dark storybook animation." if look == "2d" else
              "Slow, subtle, realistic motion; keep the scene, lighting and composition of the first frame.")
+    prompt = (f"{motion.strip()}. {style} Keep the lighting exactly as dark as the first frame - do not brighten "
+              f"the room or change colours. The camera moves slowly. Dark, quiet horror mood.")
+    payload = {"prompt": prompt, "image_url": image_url, "duration": secs}
+    payload.update({"resolution": "720p", "aspect_ratio": "9:16"} if seedance else {"prompt_optimizer": False})
     try:
-        r = _run(VIDEO_MODEL, {
-            "prompt": f"{motion.strip()}. {style} The camera moves slowly. Dark, quiet horror mood.",
-            "image_url": image_url, "duration": secs, "prompt_optimizer": False})
+        r = _run(VIDEO_MODEL, payload)
         _download(r["video"]["url"], out)
     except Exception as e:
         _refund(usd, "video")

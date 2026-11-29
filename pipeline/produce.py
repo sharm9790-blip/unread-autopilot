@@ -148,7 +148,7 @@ def parallax(img, dest, i, spec, log=None):
 def fetch_ai(spec, dest, i, log=None, story=None):
     """{"ai": "<shot description>", "motion": "<what moves>"?, "fallback": "<pixabay words>"?, "move": ...}
     ai only      -> FLUX.2 still (story-specific, native 1080x1920) -> free parallax clip
-    ai + motion  -> FLUX.2 still -> Hailuo AI video clip (hero shot; every clip of a 2D Short); parallax if the clip can't be paid for
+    ai + motion  -> FLUX.2 still -> Seedance AI video clip (hero shot; every clip of a 2D Short); parallax if the clip can't be paid for
     No key / daily cap reached / fal error -> the fallback words as a free Pixabay photo-parallax clip."""
     import falgen
     img = os.path.splitext(dest)[0] + "_ai.jpg"
