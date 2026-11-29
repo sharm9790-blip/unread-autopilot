@@ -1,0 +1,190 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip_ai.jpg daily/2026-11-29/husband-train/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_ai.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip2_ai.jpg daily/2026-11-29/husband-train/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_ai.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip3_ai.jpg daily/2026-11-29/husband-train/clip3.mp4 --move rise --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_ai.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip4_ai.jpg daily/2026-11-29/husband-train/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip5_ai.jpg daily/2026-11-29/husband-train/clip5.mp4 --move orbit --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_ai.depth.png); move orbit, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-11-29/husband-train/clip6_ai.jpg daily/2026-11-29/husband-train/clip6.mp4 --move fall --dur 10 --strength 0.07 --fog 0.2 --dust 40
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip6_ai.depth.png); move fall, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-11-29/husband-train/clip6.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-11-29/husband-train --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=44  spoken=28.1s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-11-29/husband-train
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5a7c9e2251c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a7c9e217880] Error muxing a packet
+[out#0/rawvideo @ 0x5a7c9e217880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a7c9e217880] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a7c9e217880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5a7c9e217880] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-11-29/husband-train
+done daily/2026-11-29/husband-train/short.mp4  29.5s  88 MB
+
+[vost#0:0/rawvideo @ 0x5a88947171c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a8894709880] Error muxing a packet
+[out#0/rawvideo @ 0x5a8894709880] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5de497beb9c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5de497beb640] [vost#0:0/rawvideo @ 0x600c5d882980] Error muxing a packet
+Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5de497beb640] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x653000249940]     Last message repeated 1 times
+Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x600c5d882600] Error muxing a packet
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x600c5d882600] [out#0/rawvideo @ 0x6530002495c0] Task finished with error code: -32 (Broken pipe)
+Error muxing a packet
+[out#0/rawvideo @ 0x6530002495c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a8894709880] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6530002495c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5de497beb640] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x600c5d882600] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58ce37205980] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58ce37205600] Error muxing a packet
+[out#0/rawvideo @ 0x58ce37205600] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58ce37205600] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x61555fb869c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x61555fb86640] Error muxing a packet
+[out#0/rawvideo @ 0x61555fb86640] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x61555fb86640] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x58ce37205600] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x58ce37205600] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6530002495c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6530002495c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5de497beb640] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5de497beb640] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x600c5d882600] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x600c5d882600] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5a8894709880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5a8894709880] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x61555fb86640] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x61555fb86640] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-11-29/husband-train --publish-at 2026-12-04T12:30:00+05:30
+uploading 9%
+uploading 19%
+uploading 28%
+uploading 38%
+uploading 47%
+uploading 57%
+uploading 67%
+uploading 76%
+uploading 86%
+uploading 95%
+{
+ "id": "Au9IzGtGiWg",
+ "url": "https://youtube.com/shorts/Au9IzGtGiWg",
+ "privacy": "private",
+ "title": "My Husband's Train Hasn't Arrived. He's Tucking in Our Son. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

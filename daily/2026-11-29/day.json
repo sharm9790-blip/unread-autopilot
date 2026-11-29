@@ -1,14 +1,14 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-04",
  "order": [
   "husband-train",
   "parrot-p1",
   "parrot-p2"
  ],
  "schedule": {
-  "husband-train": "2026-11-29T12:30:00+05:30",
-  "parrot-p1": "2026-11-29T18:00:00+05:30",
-  "parrot-p2": "2026-11-29T19:30:00+05:30"
+  "husband-train": "2026-12-04T12:30:00+05:30",
+  "parrot-p1": "2026-12-04T18:00:00+05:30",
+  "parrot-p2": "2026-12-04T19:30:00+05:30"
  },
  "clips": {
   "husband-train": [
@@ -71,5 +71,6 @@
     "fallback": "dark figure bedroom"
    }
   ]
- }
+ },
+ "moved_from": "2026-11-29"
 }

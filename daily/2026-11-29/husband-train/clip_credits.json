@@ -1,0 +1,38 @@
+{
+ "clip.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A dark railway platform at night, an empty bench and a lit train timetable board, a phone glowing on the bench",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A small boy under a blanket in a dim bedroom, laughing, a tall shadow of a hand tucking the blanket on the wall",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009
+ },
+ "clip3.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Mum standing frozen at a half-open bedroom door in a dark hallway, back to camera, night lamp glow",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A phone screen glowing in a dark hand, a message bubble visible but unreadable, hallway behind",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A doorway to a child's bedroom seen through a small gap, a tall dark figure bent over the bed, blue night light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009
+ },
+ "clip6.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A tall man silhouette standing at the foot of a child's bed with his head turned toward the doorway, face in shadow, smile faintly visible",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ }
+}

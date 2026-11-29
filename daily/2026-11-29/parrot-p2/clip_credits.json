@@ -1,0 +1,21 @@
+{
+ "clip.mp4": {
+  "id": 364287,
+  "user": "flutie8211",
+  "query": "front door night",
+  "tags": "ai generated, man, human, male, person, young, house, home, building, property, front door, entrance, portal, smiling, entering, doorway, marketing, advertising"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A front door with a doorbell glowing at night, a woman's shadow under the door, a green parrot cage in the foreground silent and still",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A dark bedroom with a cradle and a pale woman figure beside it smiling directly at the camera, lamp light flickering",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036,
+  "fallback": "clip: fal HTTP 404 on https://queue.fal.run/creatify/boreal: {\"detail\":\"Application \\\"boreal\\\" not found\"}"
+ }
+}

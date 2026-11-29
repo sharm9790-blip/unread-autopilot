@@ -1,0 +1,21 @@
+{
+ "clip.mp4": {
+  "id": 143273,
+  "user": "DesignScape",
+  "query": "parrot cage night",
+  "tags": "blue, parrot, in, cage"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A green parrot in a cage in a dark living room, feathers puffed, beak open mid-scream, a woman's silhouette in the doorway behind",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A cradle in a dim bedroom with a woman silhouette leaning over it, her face hidden, a small lamp glow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036,
+  "fallback": "clip: fal HTTP 404 on https://queue.fal.run/creatify/boreal: {\"detail\":\"Application \\\"boreal\\\" not found\"}"
+ }
+}
