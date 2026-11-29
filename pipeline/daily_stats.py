@@ -259,6 +259,28 @@ def weekly_detail():
     non = [x["views"] for x in sh if not re.search(r"Pt\.? ?\d", x["title"])]
     if ser and non:
         L.append(f"Series vs single: <b>{k(int(st.median(ser)))}</b> vs <b>{k(int(st.median(non)))}</b> median")
+    look = {}  # AI-animated (2D) vs footage Shorts, from the story files in this checkout
+    import glob
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "daily", "*", "*", "uploaded.json")):
+        try:
+            look[json.load(open(f))["id"]] = json.load(open(f.replace("uploaded.json", "story.json"))).get("look") or "footage"
+        except Exception:
+            pass
+    an = [x for x in sh if look.get(x["video"]) == "2d"]
+    fo = [x for x in sh if look.get(x["video"]) == "footage"]
+    if an and fo:
+        f2 = lambda xs: (f"<b>{k(int(st.median(x['views'] for x in xs)))}</b> views · "
+                         f"<b>{st.mean(x['averageViewPercentage'] for x in xs):.0f}%</b> watched · "
+                         f"{1000 * sum(x['subscribersGained'] for x in xs) / max(1, sum(x['views'] for x in xs)):.1f} subs/1K")
+        L += ["━━━━━━━━━━━━━━━", "🎨 <b>AI-animated vs footage</b> (median)",
+              f"Animated ({len(an)}): {f2(an)}", f"Footage ({len(fo)}): {f2(fo)}"]
+    try:
+        ids = [x["video"] for x in sorted(sh, key=lambda x: -x["views"])[:50]]
+        cm = sum(int(v["statistics"].get("commentCount", 0))
+                 for v in yt.videos().list(part="statistics", id=",".join(ids)).execute()["items"])
+        L.append(f"💬 Comments on these Shorts: <b>{cm}</b> (incl. the channel's own question)")
+    except Exception:
+        pass
     L += ["━━━━━━━━━━━━━━━", "🏆 <b>Top outliers</b> (views ÷ median)"]
     for x in sorted(sh, key=lambda x: -x["views"])[:3]:
         L.append(f"{x['views'] / med:.1f}× · {k(x['views'])} · {html.escape(x['title'][:42])}")
