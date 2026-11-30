@@ -1,0 +1,45 @@
+[
+ {
+  "slug": "mom-hand",
+  "title": "My Daughter Held Mom's Hand All Day. Mom Was at Work.",
+  "usd": 0.468,
+  "ai": 5,
+  "fallbacks": [
+   "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)",
+   "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)",
+   "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)"
+  ],
+  "speed": 1.0,
+  "seconds": 28.6,
+  "at": "2026-12-05T12:30:00+05:30",
+  "url": "https://youtube.com/shorts/wIMHcdM8kN4",
+  "ok": true,
+  "ig": true
+ },
+ {
+  "slug": "above-p1",
+  "title": "Above the Bed · Pt 1: My Son Says Someone Sleeps Above Him",
+  "usd": 0.204,
+  "ai": 2,
+  "fallbacks": [],
+  "speed": 1.029,
+  "seconds": 29.5,
+  "at": "2026-12-05T18:00:00+05:30",
+  "url": "https://youtube.com/shorts/2qF_BYdYH-E",
+  "ok": true,
+  "ig": true
+ },
+ {
+  "slug": "above-p2",
+  "title": "Above the Bed · Pt 2: Cold Fingers Lifted Me. I Was Below.",
+  "usd": 0.204,
+  "ai": 2,
+  "fallbacks": [],
+  "speed": 1.017,
+  "seconds": 29.5,
+  "at": "2026-12-05T19:30:00+05:30",
+  "url": "https://youtube.com/shorts/u1MnpLg4gns",
+  "ok": true,
+  "ig": true
+ }
+]

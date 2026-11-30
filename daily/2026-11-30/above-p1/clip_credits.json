@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 46637,
+  "user": "thuanvo",
+  "query": "child bedroom night",
+  "tags": "alone, person, man, people, guitar, sing, lonely, child, love, guy, happy, young, river, life, freedom, streets, night, light, sky, outdoor"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A small child's bed in a dark room, the blanket lifted in the air by something unseen above it, ceiling fan still, blue night light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A father's hand lifted toward a dark ceiling above a child's bed, pale cold light on his fingers, from behind",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the father's open hand slowly rises higher",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small girl's hand held up in a dark hallway, fingers curled around nothing, a pale cold light on her palm",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the girl's fingers slowly close around empty air",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Riya sitting at a dining table swinging her legs, one hand stretched to the side as if held, warm lamp light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Riya swings her legs and looks up at someone unseen",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Riya whispering in her dad's ear in a dim living room, Papa listening with wide eyes, from the side",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Riya leans closer and whispers",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A phone ringing on a table showing Mom's photo, dark living room, teal glow",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Riya standing in the hallway facing an empty doorway, smiling, her small hand lifted, back partly to camera",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 2304469,
+  "user": "SuperHerftigGeneral",
+  "query": "dark figure doorway",
+  "tags": "ghost, gruesome, halloween, spooky, scary, ghosts, horror, happy halloween, mood, mystical, figure, haunt, to haunt, darkness, the shade, halloween ghost, ghostly, night, ghost, ghost, ghost, ghost, ghost, ghosts",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/ghost-gruesome-halloween-spooky-2304469/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

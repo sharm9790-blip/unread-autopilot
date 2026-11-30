@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 260397,
+  "user": "adege",
+  "query": "bedroom ceiling night",
+  "tags": "fog, sun, fog ceiling, sunshine, mist, ripe, hoarfrost, winter's day, winter morning, sunrise, sunlight, sunbeams, sea of fog, nature, landscape"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A dark bedroom ceiling seen from below with long pale fingers reaching down from the shadows toward a child's bed",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A woman in a doorway looking up in horror at the ceiling of a dark bedroom, father and son asleep in the bed below, teal night light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the woman slowly raises her hand to her mouth",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}
