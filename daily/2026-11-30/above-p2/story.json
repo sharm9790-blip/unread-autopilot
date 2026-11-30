@@ -1,0 +1,248 @@
+{
+ "title": "Above the Bed · Pt 2: Cold Fingers Lifted Me. I Was Below.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "gripped"
+ ],
+ "glitch": [
+  "gasped",
+  "below"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "cold"
+  },
+  {
+   "type": "sting",
+   "at": "gasped"
+  },
+  {
+   "type": "sting",
+   "at": "below"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "cold-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "gasped-0.2"
+  },
+  {
+   "type": "title",
+   "start": "below-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "I WAS UP",
+     "at": "below-0.1",
+     "delay": 0
+    },
+    {
+     "text": "THERE. HE",
+     "at": "below-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "WAS BELOW.",
+     "at": "below-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER GIVE",
+   "YOUR HAND UP"
+  ],
+  "sub": "the ceiling was waiting"
+ },
+ "question": "Would you look down?",
+ "hook": {
+  "lines": [
+   "NEVER GIVE",
+   "YOUR HAND UP"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Above the Bed · Pt 2: Cold Fingers Lifted Me. I Was Below. #creepy #horror",
+  "playlist": "scary",
+  "description": "Cold fingers gripped my hand from the ceiling. My wife asked why I was up there. Below, my body slept beside our son.\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "छत के नीचे · भाग 2: ठंडी उँगलियों ने मुझे उठाया #creepy #horror",
+    "description": "छत से ठंडी उँगलियों ने मेरा हाथ पकड़ा। पत्नी ने पूछा, तुम वहाँ क्यों हो?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "படுக்கைக்கு மேலே · பகுதி 2: குளிர் விரல்கள் என்னைத் தூக்கின #creepy #horror",
+    "description": "கூரையிலிருந்து குளிர் விரல்கள் என் கையைப் பிடித்தன. மனைவி கேட்டாள், நீங்கள் ஏன் அங்கே?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "మంచం పైన · భాగం 2: చల్లని వేళ్లు నన్ను పైకి ఎత్తాయి #creepy #horror",
+    "description": "పైకప్పు నుండి చల్లని వేళ్లు నా చేయి పట్టుకున్నాయి. భార్య అడిగింది, నువ్వెందుకు అక్కడ?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বিছানার ওপরে · পর্ব ২: ঠান্ডা আঙুল আমাকে তুলল #creepy #horror",
+    "description": "ছাদ থেকে ঠান্ডা আঙুল আমার হাত ধরল। স্ত্রী বলল, তুমি ওখানে কেন?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पलंगाच्या वर · भाग २: थंड बोटांनी मला उचललं #creepy #horror",
+    "description": "छतावरून थंड बोटांनी माझा हात धरला. बायको म्हणाली, तू तिथे का?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بستر کے اوپر · حصہ 2: ٹھنڈی انگلیوں نے مجھے اٹھایا #creepy #horror",
+    "description": "چھت سے ٹھنڈی انگلیوں نے میرا ہاتھ پکڑا۔ بیوی نے پوچھا، تم وہاں کیوں؟\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Sa Itaas ng Kama · Part 2: Binuhat Ako ng Malamig na Daliri #creepy #horror",
+    "description": "Hinawakan ng malamig na daliri ang kamay ko mula sa kisame. Tinanong ng asawa ko: Bakit ka nandiyan?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Di Atas Ranjang · Bag 2: Jari Dingin Mengangkatku ke Atas #creepy #horror",
+    "description": "Jari dingin menggenggam tanganku dari langit-langit. Istriku bertanya: Kenapa kamu di atas sana?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Di Atas Katil · Bhg 2: Jari Sejuk Mengangkat Saya ke Atas #creepy #horror",
+    "description": "Jari sejuk menggenggam tangan saya dari siling. Isteri saya tanya: Kenapa awak di atas sana?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အိပ်ရာအပေါ် · အပိုင်း ၂: အေးစက်တဲ့လက်ချောင်းတွေ မတင်လိုက်တယ် #creepy #horror",
+    "description": "မျက်နှာကြက်ကနေ အေးစက်တဲ့လက်ချောင်းတွေက ကျွန်တော့်လက်ကိုဆုပ်တယ်။ ဇနီးက ဘာလို့အဲဒီမှာလဲမေးတယ်။\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "เหนือเตียง · ตอน 2: นิ้วเย็นเฉียบยกฉันขึ้นไป #creepy #horror",
+    "description": "นิ้วเย็นเฉียบจับมือฉันจากเพดาน ภรรยาถามว่าทำไมคุณอยู่ตรงนั้น\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Trên Giường · Phần 2: Ngón Tay Lạnh Nhấc Tôi Lên #creepy #horror",
+    "description": "Những ngón tay lạnh nắm tay tôi từ trần nhà. Vợ tôi hỏi: Sao anh ở trên đó?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Sobre la Cama · Parte 2: Unos Dedos Fríos Me Levantaron #creepy #horror",
+    "description": "Unos dedos fríos agarraron mi mano desde el techo. Mi esposa preguntó: ¿Por qué estás ahí arriba?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Sobre a Cama · Parte 2: Dedos Frios Me Levantaram #creepy #horror",
+    "description": "Dedos frios agarraram minha mão do teto. Minha esposa perguntou: Por que você está aí em cima?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Au-dessus du Lit · Partie 2: Des Doigts Froids M'Ont Soulevé #creepy #horror",
+    "description": "Des doigts froids ont saisi ma main depuis le plafond. Ma femme a demandé : Pourquoi es-tu là-haut ?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Über dem Bett · Teil 2: Kalte Finger Hoben Mich Hoch #creepy #horror",
+    "description": "Kalte Finger packten meine Hand von der Decke. Meine Frau fragte: Warum bist du da oben?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Sopra il Letto · Parte 2: Dita Fredde Mi Hanno Sollevato #creepy #horror",
+    "description": "Dita fredde hanno afferrato la mia mano dal soffitto. Mia moglie ha chiesto: Perché sei lassù?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Boven het Bed · Deel 2: Koude Vingers Tilden Mij Op #creepy #horror",
+    "description": "Koude vingers pakten mijn hand vanaf het plafond. Mijn vrouw vroeg: Waarom ben jij daarboven?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Ovanför Sängen · Del 2: Kalla Fingrar Lyfte Mig #creepy #horror",
+    "description": "Kalla fingrar grep min hand från taket. Min fru frågade: Varför är du däruppe?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Nad Łóżkiem · Część 2: Zimne Palce Mnie Uniosły #creepy #horror",
+    "description": "Zimne palce chwyciły moją dłoń z sufitu. Żona zapytała: Czemu tam jesteś?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Над Кроватью · Часть 2: Холодные Пальцы Подняли Меня #creepy #horror",
+    "description": "Холодные пальцы схватили мою руку с потолка. Жена спросила: Почему ты там наверху?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Yatağın Üstünde · Bölüm 2: Soğuk Parmaklar Beni Kaldırdı #creepy #horror",
+    "description": "Soğuk parmaklar elimi tavandan kavradı. Karım sordu: Neden orada duruyorsun?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "فوق السرير · الجزء 2: أصابع باردة رفعتني #creepy #horror",
+    "description": "أصابع باردة أمسكت يدي من السقف. سألتني زوجتي: لماذا أنت هناك؟\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "ベッドの上 パート2: 冷たい指が私を持ち上げた #creepy #horror",
+    "description": "天井から冷たい指が私の手をつかんだ。妻が聞いた。なぜそこにいるの?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "침대 위 2부: 차가운 손가락이 나를 들어 올렸다 #creepy #horror",
+    "description": "천장에서 차가운 손가락이 내 손을 잡았다. 아내가 물었다. 왜 거기 있어?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "床的上方 第2集:冰冷的手指把我举起 #creepy #horror",
+    "description": "冰冷的手指从天花板抓住我的手。妻子问:你怎么在那上面?\n\nWould you look down? Tell me in the comments 👇\n📤 Send this to the friend who sleeps beside their kid 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Above the Bed",
+  "part": 2,
+  "of": 2,
+  "episode": "Cold Fingers Lifted Me. I Was Below"
+ }
+}

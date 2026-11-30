@@ -1,0 +1,285 @@
+{
+ "title": "My Daughter Held Mom's Hand All Day. Mom Was at Work.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "empty"
+ ],
+ "glitch": [
+  "called",
+  "knows"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "cold"
+  },
+  {
+   "type": "sting",
+   "at": "called"
+  },
+  {
+   "type": "sting",
+   "at": "knows"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "cold-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "hums-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "then-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "riya-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "knows-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE HELD",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "HER HAND",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "ALL DAY.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you ask who?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "MOM HELD HER",
+   "HAND ALL DAY"
+  ],
+  "sub": "mom was at work"
+ },
+ "question": "Ask who, or run?",
+ "hook": {
+  "lines": [
+   "MOM HELD HER",
+   "HAND ALL DAY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter Held Mom's Hand All Day. Mom Was at Work. #creepy #horror",
+  "playlist": "scary",
+  "description": "My daughter held Mom's hand all day, but Mom was at work. Then she smiled at the empty doorway.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेटी दिनभर माँ का हाथ थामे रही। माँ दफ़्तर में थी #creepy #horror",
+    "description": "बेटी दिनभर माँ का हाथ थामे रही, पर माँ दफ़्तर में थी। फिर वह खाली दरवाज़े पर मुस्कुराई।\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகள் நாள் முழுவதும் அம்மா கையைப் பிடித்தாள். அம்மா வேலையில் #creepy #horror",
+    "description": "மகள் நாள் முழுவதும் அம்மா கையைப் பிடித்திருந்தாள், ஆனால் அம்மா வேலையில் இருந்தாள். பிறகு வெற்று வாசலைப் பார்த்துச் சிரித்தாள்.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురు రోజంతా అమ్మ చేయి పట్టుకుంది. అమ్మ ఆఫీసులో ఉంది #creepy #horror",
+    "description": "కూతురు రోజంతా అమ్మ చేయి పట్టుకుంది, కానీ అమ్మ ఆఫీసులో ఉంది. తర్వాత ఖాళీ గుమ్మం వైపు నవ్వింది.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ে সারাদিন মায়ের হাত ধরেছিল। মা অফিসে ছিল #creepy #horror",
+    "description": "মেয়ে সারাদিন মায়ের হাত ধরে ছিল, অথচ মা অফিসে ছিল। তারপর ফাঁকা দরজার দিকে হাসল।\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलगी दिवसभर आईचा हात धरून होती. आई ऑफिसमध्ये होती #creepy #horror",
+    "description": "मुलगी दिवसभर आईचा हात धरून होती, पण आई ऑफिसमध्ये होती. मग ती रिकाम्या दारावर हसली.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی دن بھر ماں کا ہاتھ تھامے رہی۔ ماں دفتر میں تھی #creepy #horror",
+    "description": "بیٹی دن بھر ماں کا ہاتھ تھامے رہی، مگر ماں دفتر میں تھی۔ پھر وہ خالی دروازے پر مسکرائی۔\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Hinawakan ng anak ko ang kamay ni Mama maghapon. Nasa trabaho si Mama #creepy #horror",
+    "description": "Maghapong hinawakan ng anak ko ang kamay ni Mama, pero nasa trabaho si Mama. Tapos ngumiti siya sa walang taong pinto.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Putriku Menggandeng Tangan Mama Seharian. Mama Sedang Kerja #creepy #horror",
+    "description": "Putriku menggandeng tangan Mama seharian, padahal Mama sedang kerja. Lalu ia tersenyum ke pintu kosong.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anak Saya Pegang Tangan Mama Seharian. Mama Sedang Kerja #creepy #horror",
+    "description": "Anak perempuan saya pegang tangan Mama seharian, padahal Mama sedang kerja. Kemudian dia senyum ke pintu kosong.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးက တစ်နေကုန် မေမေ့လက်ကို ကိုင်ထားတယ်။ မေမေက အလုပ်မှာ #creepy #horror",
+    "description": "သမီးက တစ်နေကုန် မေမေ့လက်ကို ကိုင်ထားတယ်၊ ဒါပေမယ့် မေမေက အလုပ်မှာ။ ပြီးတော့ ဟင်းလင်းတံခါးကို ပြုံးကြည့်တယ်။\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาวจับมือแม่ทั้งวัน แต่แม่อยู่ที่ทำงาน #creepy #horror",
+    "description": "ลูกสาวจับมือแม่ทั้งวัน แต่แม่อยู่ที่ทำงาน แล้วเธอก็ยิ้มให้ประตูที่ว่างเปล่า\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Con Gái Nắm Tay Mẹ Cả Ngày. Mẹ Đang Đi Làm #creepy #horror",
+    "description": "Con gái tôi nắm tay mẹ cả ngày, nhưng mẹ đang đi làm. Rồi con bé mỉm cười với cánh cửa trống.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Hija Tomó la Mano de Mamá Todo el Día. Mamá Trabajaba #creepy #horror",
+    "description": "Mi hija tomó la mano de mamá todo el día, pero mamá estaba trabajando. Luego sonrió a la puerta vacía.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Filha Segurou a Mão da Mãe o Dia Todo. Ela Trabalhava #creepy #horror",
+    "description": "Minha filha segurou a mão da mãe o dia todo, mas a mãe estava trabalhando. Depois sorriu para a porta vazia.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Fille a Tenu la Main de Maman Toute la Journée. Elle Travaillait #creepy #horror",
+    "description": "Ma fille a tenu la main de maman toute la journée, mais maman travaillait. Puis elle a souri à la porte vide.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Tochter Hielt Mamas Hand den Ganzen Tag. Mama War Arbeiten #creepy #horror",
+    "description": "Meine Tochter hielt den ganzen Tag Mamas Hand, aber Mama war arbeiten. Dann lächelte sie die leere Tür an.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Figlia Ha Tenuto la Mano di Mamma Tutto il Giorno. Lavorava #creepy #horror",
+    "description": "Mia figlia ha tenuto la mano di mamma tutto il giorno, ma mamma era al lavoro. Poi ha sorriso alla porta vuota.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Dochter Hield Mama's Hand Vast. Mama Was op Werk #creepy #horror",
+    "description": "Mijn dochter hield de hele dag mama's hand vast, maar mama was op werk. Toen lachte ze naar de lege deur.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotter Höll Mammas Hand Hela Dagen. Mamma Var på Jobbet #creepy #horror",
+    "description": "Min dotter höll mammas hand hela dagen, men mamma var på jobbet. Sedan log hon mot den tomma dörren.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Córka Trzymała Mamę za Rękę Cały Dzień. Mama Była w Pracy #creepy #horror",
+    "description": "Moja córka trzymała mamę za rękę cały dzień, ale mama była w pracy. Potem uśmiechnęła się do pustych drzwi.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Дочь Весь День Держала Маму за Руку. Мама Была на Работе #creepy #horror",
+    "description": "Моя дочь весь день держала маму за руку, но мама была на работе. Потом она улыбнулась пустой двери.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızım Bütün Gün Annesinin Elini Tuttu. Annesi İşteydi #creepy #horror",
+    "description": "Kızım bütün gün annesinin elini tuttu, ama annesi işteydi. Sonra boş kapıya gülümsedi.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "ابنتي أمسكت يد أمها طوال اليوم. الأم كانت في العمل #creepy #horror",
+    "description": "ابنتي أمسكت يد أمها طوال اليوم، لكن الأم كانت في العمل. ثم ابتسمت للباب الفارغ.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘は一日中ママの手を握っていた。ママは仕事中だった #creepy #horror",
+    "description": "娘は一日中ママの手を握っていたが、ママは仕事中だった。そして誰もいない戸口に微笑んだ。\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸이 하루 종일 엄마 손을 잡았다. 엄마는 직장에 있었다 #creepy #horror",
+    "description": "딸이 하루 종일 엄마 손을 잡고 있었지만, 엄마는 직장에 있었다. 그러더니 빈 문간에 미소 지었다.\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿一整天牵着妈妈的手。妈妈在上班 #creepy #horror",
+    "description": "女儿一整天牵着妈妈的手,可妈妈在上班。然后她对着空门口微笑。\n\nAsk who, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to someone unseen 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Riya: girl, 7, two short braids, yellow nightdress. Papa: Indian man, 36, short black hair, grey t-shirt, face in shadow. Mom: tall pale woman in a green saree, face always hidden in shadow."
+}

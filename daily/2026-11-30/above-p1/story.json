@@ -1,0 +1,257 @@
+{
+ "title": "Above the Bed · Pt 1: My Son Says Someone Sleeps Above Him",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "lifted"
+ ],
+ "glitch": [
+  "whispered",
+  "lifted"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "blanket"
+  },
+  {
+   "type": "buzz",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "lifted"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "blanket-0.2"
+  },
+  {
+   "type": "card",
+   "start": "whispered-0.2",
+   "avatar": "!",
+   "title": "Son · Whisper",
+   "lines": [
+    "Papa, she's cold.",
+    "Give her your hand."
+   ]
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "looked-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Above the Bed continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SOMEONE SLEEPS",
+   "ABOVE HIS BED"
+  ],
+  "sub": "he sleeps alone"
+ },
+ "question": "Would you take her hand?",
+ "hook": {
+  "lines": [
+   "SOMEONE SLEEPS",
+   "ABOVE HIS BED"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Above the Bed · Pt 1: My Son Says Someone Sleeps Above Him #creepy #horror",
+  "playlist": "scary",
+  "description": "My son sleeps alone but says someone sleeps above his bed. Tonight his blanket rose. Then he asked me to give her my hand.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "छत के नीचे · भाग 1: बेटा कहता है कोई ऊपर सोता है #creepy #horror",
+    "description": "मेरा बेटा अकेला सोता है, पर कहता है कोई उसके ऊपर सोता है। आज कंबल ऊपर उठा।\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "படுக்கைக்கு மேலே · பகுதி 1: மகன் மேலே யாரோ தூங்குகிறார்கள் என்கிறான் #creepy #horror",
+    "description": "என் மகன் தனியாகத் தூங்குகிறான், ஆனால் மேலே யாரோ தூங்குகிறார்கள் என்கிறான். இன்று போர்வை எழுந்தது.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "మంచం పైన · భాగం 1: కొడుకు పైన ఎవరో నిద్రపోతున్నారంటున్నాడు #creepy #horror",
+    "description": "నా కొడుకు ఒంటరిగా నిద్రపోతాడు, కానీ పైన ఎవరో నిద్రపోతున్నారంటాడు. ఈరోజు దుప్పటి పైకి లేచింది.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বিছানার ওপরে · পর্ব ১: ছেলে বলে ওপরে কেউ ঘুমায় #creepy #horror",
+    "description": "আমার ছেলে একা ঘুমায়, তবু বলে কেউ তার ওপরে ঘুমায়। আজ কম্বল ওপরে উঠল।\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पलंगाच्या वर · भाग १: मुलगा म्हणतो कोणी वर झोपतं #creepy #horror",
+    "description": "माझा मुलगा एकटा झोपतो, पण म्हणतो कोणी त्याच्या वर झोपतं. आज पांघरूण वर उचललं.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بستر کے اوپر · حصہ 1: بیٹا کہتا ہے کوئی اوپر سوتا ہے #creepy #horror",
+    "description": "میرا بیٹا اکیلا سوتا ہے، مگر کہتا ہے کوئی اس کے اوپر سوتا ہے۔ آج کمبل اوپر اٹھا۔\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Sa Itaas ng Kama · Part 1: May Natutulog Raw sa Itaas ng Anak Ko #creepy #horror",
+    "description": "Mag-isang natutulog ang anak ko, pero may natutulog daw sa itaas niya. Ngayong gabi, tumaas ang kumot.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Di Atas Ranjang · Bag 1: Kata Anakku, Ada yang Tidur di Atasnya #creepy #horror",
+    "description": "Anakku tidur sendirian, tapi katanya ada yang tidur di atasnya. Malam ini selimutnya terangkat.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Di Atas Katil · Bhg 1: Anak Kata Ada yang Tidur di Atasnya #creepy #horror",
+    "description": "Anak lelaki saya tidur seorang, tetapi katanya ada yang tidur di atasnya. Malam ini selimutnya terangkat.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အိပ်ရာအပေါ် · အပိုင်း ၁: သားက အပေါ်မှာ တစ်ယောက်အိပ်တယ်ဆို #creepy #horror",
+    "description": "ကျွန်တော့်သားက တစ်ယောက်တည်းအိပ်တယ်၊ ဒါပေမယ့် သူ့အပေါ်မှာ တစ်ယောက်အိပ်တယ်ဆို။ ဒီည စောင်ပေါ်တက်လာတယ်။\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "เหนือเตียง · ตอน 1: ลูกบอกว่ามีคนนอนอยู่ข้างบน #creepy #horror",
+    "description": "ลูกชายนอนคนเดียว แต่บอกว่ามีคนนอนอยู่เหนือเขา คืนนี้ผ้าห่มลอยขึ้น\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Trên Giường · Phần 1: Con Trai Bảo Có Người Ngủ Phía Trên #creepy #horror",
+    "description": "Con trai tôi ngủ một mình, nhưng bảo có người ngủ phía trên. Đêm nay chăn bay lên.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Sobre la Cama · Parte 1: Mi Hijo Dice Que Alguien Duerme Encima #creepy #horror",
+    "description": "Mi hijo duerme solo, pero dice que alguien duerme encima. Esta noche su manta se elevó.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Sobre a Cama · Parte 1: Meu Filho Diz Que Alguém Dorme Acima #creepy #horror",
+    "description": "Meu filho dorme sozinho, mas diz que alguém dorme acima dele. Hoje o cobertor subiu.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Au-dessus du Lit · Partie 1: Mon Fils Dit Que Quelqu'un Dort Là #creepy #horror",
+    "description": "Mon fils dort seul, mais dit que quelqu'un dort au-dessus de lui. Ce soir, sa couverture s'est levée.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Über dem Bett · Teil 1: Mein Sohn Sagt, Jemand Schläft über Ihm #creepy #horror",
+    "description": "Mein Sohn schläft allein, sagt aber, jemand schläft über ihm. Heute Nacht hob sich seine Decke.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Sopra il Letto · Parte 1: Mio Figlio Dice Che Qualcuno Dorme Sopra #creepy #horror",
+    "description": "Mio figlio dorme da solo, ma dice che qualcuno dorme sopra di lui. Stanotte la coperta si è alzata.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Boven het Bed · Deel 1: Mijn Zoon Zegt Dat Iemand Boven Hem Slaapt #creepy #horror",
+    "description": "Mijn zoon slaapt alleen, maar zegt dat iemand boven hem slaapt. Vannacht steeg zijn deken op.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Ovanför Sängen · Del 1: Min Son Säger Att Någon Sover Ovanför #creepy #horror",
+    "description": "Min son sover ensam, men säger att någon sover ovanför honom. Inatt steg hans täcke.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Nad Łóżkiem · Część 1: Syn Mówi, że Ktoś Śpi nad Nim #creepy #horror",
+    "description": "Mój syn śpi sam, ale mówi, że ktoś śpi nad nim. Dziś w nocy jego koc się uniósł.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Над Кроватью · Часть 1: Сын Говорит, Что Над Ним Кто-то Спит #creepy #horror",
+    "description": "Мой сын спит один, но говорит, что над ним кто-то спит. Этой ночью его одеяло поднялось.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Yatağın Üstünde · Bölüm 1: Oğlum Üstünde Biri Uyuyor Diyor #creepy #horror",
+    "description": "Oğlum yalnız uyuyor ama üstünde biri uyuyor diyor. Bu gece battaniyesi yükseldi.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "فوق السرير · الجزء 1: ابني يقول إن أحدًا ينام فوقه #creepy #horror",
+    "description": "ابني ينام وحده، لكنه يقول إن أحدًا ينام فوقه. الليلة ارتفع غطاؤه.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "ベッドの上 パート1: 息子は上で誰かが寝ていると言う #creepy #horror",
+    "description": "息子は一人で寝るのに、上で誰かが寝ていると言う。今夜、毛布が浮き上がった。\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "침대 위 1부: 아들이 누가 위에서 잔다고 한다 #creepy #horror",
+    "description": "아들은 혼자 자는데 누가 위에서 잔다고 한다. 오늘 밤 이불이 떠올랐다.\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "床的上方 第1集:儿子说有人睡在他上面 #creepy #horror",
+    "description": "我儿子一个人睡,却说有人睡在他上面。今晚他的被子升了起来。\n\nWould you take her hand? Tell me in the comments 👇\n📤 Send this to the friend whose kid sleeps alone 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Above the Bed",
+  "part": 1,
+  "of": 2,
+  "episode": "My Son Says Someone Sleeps Above Him"
+ }
+}
