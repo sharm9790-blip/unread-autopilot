@@ -1,0 +1,142 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-01/toy-phone/clip4_ai.jpg daily/2026-12-01/toy-phone/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-01/toy-phone/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-01/toy-phone/clip5_ai.jpg daily/2026-12-01/toy-phone/clip5.mp4 --move orbit --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_ai.depth.png); move orbit, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-01/toy-phone/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-01/toy-phone/clip6_photo.jpg daily/2026-12-01/toy-phone/clip6.mp4 --move fall --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip6_photo.depth.png); move fall, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-01/toy-phone/clip6.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-01/toy-phone --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=45  spoken=27.0s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-01/toy-phone
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5d285c1efb40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5d285c1ef340] Error muxing a packet
+[out#0/rawvideo @ 0x5d285c1ef340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5d285c1ef340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5d285c1ef340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5d285c1ef340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-01/toy-phone
+done daily/2026-12-01/toy-phone/short.mp4  29.5s  135 MB
+
+[vost#0:0/rawvideo @ 0x6141a81c91c0] [vost#0:0/rawvideo @ 0x614e49c4db40] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x5e89b311cb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x614e49c4d340] [out#0/rawvideo @ 0x6141a82d19c0] Error muxing a packet
+Error muxing a packet
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x60bad86de240] [out#0/rawvideo @ 0x5e89b311c800] Error submitting a packet to the muxer: Broken pipe
+Error muxing a packet
+[out#0/rawvideo @ 0x614e49c4d340] [out#0/rawvideo @ 0x6141a82d19c0] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e89b311c800] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x60bad86ddc00] Error muxing a packet
+[out#0/rawvideo @ 0x60bad86ddc00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x60bad86ddc00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x614e49c4d340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e89b311c800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6141a82d19c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5742bceabb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5742bceab800] Error muxing a packet
+[out#0/rawvideo @ 0x5742bceab800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5742bceab800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x577cc8511400] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x577cc8511080] Error muxing a packet
+[out#0/rawvideo @ 0x577cc8511080] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x577cc8511080] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e89b311c800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5e89b311c800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x577cc8511080] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x577cc8511080] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5742bceab800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5742bceab800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6141a82d19c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6141a82d19c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x614e49c4d340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x614e49c4d340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x60bad86ddc00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x60bad86ddc00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-01/toy-phone --publish-at 2026-12-06T12:30:00+05:30
+uploading 6%
+uploading 12%
+uploading 18%
+uploading 24%
+uploading 31%
+uploading 37%
+uploading 43%
+uploading 49%
+uploading 55%
+uploading 62%
+uploading 68%
+uploading 74%
+uploading 80%
+uploading 87%
+uploading 93%
+uploading 99%
+{
+ "id": "NXs3YewYfck",
+ "url": "https://youtube.com/shorts/NXs3YewYfck",
+ "privacy": "private",
+ "title": "My Daughter's Toy Phone Rang. The Caller Was Me. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 372445,
+  "user": "mycuppatea",
+  "query": "dark room family night",
+  "tags": "ai generated, fantasy, illusion, dream, fairytale, surreal, mystical, mysterious, bread, loaf, people, family, home, house, interior, furniture, room, magic, architecture"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A row of people sitting up in the dark on floor mattresses, all smiling, faces in shadow, facing one girl who lies still, teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "An old Indian grandmother in a white saree sitting in the dark beside a floor mattress, head turned toward camera, face half in shadow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the grandmother slowly turns her head toward the camera",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

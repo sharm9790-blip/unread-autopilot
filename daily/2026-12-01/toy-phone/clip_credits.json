@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A pink plastic toy phone lit up glowing on a dark child's bedroom floor, a small bed behind it, night light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the toy phone shakes slightly and its light pulses",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Riya sitting up in bed holding the toy phone to her ear, her mother Mama standing at the foot of the bed in shadow, from behind",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Riya presses the toy phone to her ear and nods slowly",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Mama in the dark bedroom doorway in a green saree, hand over her mouth, from behind, cold teal light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Mama slowly lifts her hand to her mouth",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Close view of the glowing toy phone in Riya's small hands, a tiny reflection of a woman in it",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Riya smiling in bed looking past her mother toward the dark corner, small face lit by the phone glow",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 2904092,
+  "user": "KELLEPICS",
+  "query": "dark figure bedroom",
+  "tags": "fantasy, book cover, appearance, light, grotto, landscape, mystical, composing, photomontage, mysterious, cover, the atmosphere, mood, beautiful, mysticism, magic, fantastic, magical, woman, feminine, sensual, grim, fantasy picture, atmospheric, scary, fairytale, fairy tale, surreal, dream, scene, romantic, dark, nature, green, fantasy, fantasy, fantasy, book cover, book cover, book cover, book cover, book cover, scary",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/fantasy-book-cover-appearance-light-2904092/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}
