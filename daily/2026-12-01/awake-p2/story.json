@@ -1,0 +1,248 @@
+{
+ "title": "Last Awake · Pt 2: My Family Sat Up Smiling. None Were Breathing.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "held"
+ ],
+ "glitch": [
+  "none",
+  "lonely"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "brother"
+  },
+  {
+   "type": "sting",
+   "at": "none"
+  },
+  {
+   "type": "sting",
+   "at": "lonely"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "brother-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "none-0.2"
+  },
+  {
+   "type": "title",
+   "start": "lonely-0.3",
+   "captions": true,
+   "lines": [
+    {
+     "text": "NONE OF",
+     "at": "lonely-0.3",
+     "delay": 0
+    },
+    {
+     "text": "THEM WERE",
+     "at": "lonely-0.3",
+     "delay": 0.5
+    },
+    {
+     "text": "BREATHING.",
+     "at": "lonely-0.3",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T BREATHE",
+   "IN THE DARK"
+  ],
+  "sub": "they all sat up smiling"
+ },
+ "question": "Would you hold your breath?",
+ "hook": {
+  "lines": [
+   "DON'T BREATHE",
+   "IN THE DARK"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Last Awake · Pt 2: My Family Sat Up Smiling. None Were Breathing. #creepy #horror",
+  "playlist": "scary",
+  "description": "I held my breath at Dadi's house. My brother, my cousins and Mom sat up smiling. None of them were breathing.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "आख़िरी जागने वाला · भाग 2: परिवार मुस्कुराकर उठ बैठा। साँस नहीं थी #creepy #horror",
+    "description": "अँधेरे में मेरा परिवार मुस्कुराते हुए उठ बैठा। किसी की साँस नहीं चल रही थी।\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கடைசியாக விழித்தவர் · பகுதி 2: குடும்பம் சிரித்தபடி எழுந்தது. மூச்சு இல்லை #creepy #horror",
+    "description": "இருட்டில் என் குடும்பம் சிரித்தபடி எழுந்தது. யாருக்கும் மூச்சு இல்லை.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "చివరగా మేల్కొన్నవారు · భాగం 2: కుటుంబం నవ్వుతూ లేచింది. శ్వాస లేదు #creepy #horror",
+    "description": "చీకట్లో నా కుటుంబం నవ్వుతూ లేచింది. ఎవరూ శ్వాస తీసుకోవడం లేదు.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "শেষ জেগে থাকা · পর্ব ২: পরিবার হেসে উঠে বসল। কেউ শ্বাস নিচ্ছিল না #creepy #horror",
+    "description": "অন্ধকারে আমার পরিবার হাসিমুখে উঠে বসল। কেউ শ্বাস নিচ্ছিল না।\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "शेवटचा जागा · भाग २: कुटुंब हसत उठून बसलं. कोणी श्वास घेत नव्हतं #creepy #horror",
+    "description": "अंधारात माझं कुटुंब हसत उठून बसलं. कोणीही श्वास घेत नव्हतं.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آخری جاگنے والا · حصہ 2: گھر والے مسکرا کر اٹھ بیٹھے۔ کوئی سانس نہیں لے رہا تھا #creepy #horror",
+    "description": "اندھیرے میں میرے گھر والے مسکراتے ہوئے اٹھ بیٹھے۔ کوئی سانس نہیں لے رہا تھا۔\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Huling Gising · Part 2: Ngumiti ang Pamilya Ko. Walang Humihinga #creepy #horror",
+    "description": "Sa dilim, bumangon na nakangiti ang pamilya ko. Walang isa mang humihinga.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Terakhir Terjaga · Bag 2: Keluargaku Duduk Tersenyum. Tak Ada yang Bernapas #creepy #horror",
+    "description": "Dalam gelap keluargaku duduk sambil tersenyum. Tak satu pun bernapas.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Terakhir Jaga · Bhg 2: Keluarga Saya Duduk Tersenyum. Tiada yang Bernafas #creepy #horror",
+    "description": "Dalam gelap keluarga saya duduk sambil tersenyum. Tiada seorang pun bernafas.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "နောက်ဆုံးနိုး · အပိုင်း ၂: မိသားစု ပြုံးပြီးထထိုင်တယ်။ ဘယ်သူမှ အသက်မရှူ #creepy #horror",
+    "description": "အမှောင်ထဲမှာ ကျွန်မမိသားစု ပြုံးပြီး ထထိုင်တယ်။ ဘယ်သူမှ အသက်မရှူကြဘူး။\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "คนสุดท้ายที่ตื่น · ตอน 2: ครอบครัวลุกขึ้นยิ้ม ไม่มีใครหายใจ #creepy #horror",
+    "description": "ในความมืดครอบครัวฉันลุกขึ้นนั่งยิ้ม ไม่มีใครหายใจเลย\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Thức Cuối Cùng · Phần 2: Cả Nhà Ngồi Dậy Cười. Không Ai Thở #creepy #horror",
+    "description": "Trong bóng tối cả nhà tôi ngồi dậy mỉm cười. Không ai thở cả.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Último Despierto · Parte 2: Mi Familia Se Sentó Sonriendo. Nadie Respiraba #creepy #horror",
+    "description": "En la oscuridad mi familia se sentó sonriendo. Ninguno respiraba.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Último Acordado · Parte 2: Minha Família Sentou Sorrindo. Ninguém Respirava #creepy #horror",
+    "description": "No escuro minha família sentou sorrindo. Ninguém respirava.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Dernier Éveillé · Partie 2: Ma Famille S'Est Assise en Souriant. Aucun Souffle #creepy #horror",
+    "description": "Dans le noir ma famille s'est assise en souriant. Aucun ne respirait.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Zuletzt Wach · Teil 2: Meine Familie Setzte Sich Lächelnd Auf. Keiner Atmete #creepy #horror",
+    "description": "Im Dunkeln setzte sich meine Familie lächelnd auf. Keiner atmete.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "L'Ultimo Sveglio · Parte 2: La Mia Famiglia Si È Seduta Sorridendo. Nessun Respiro #creepy #horror",
+    "description": "Al buio la mia famiglia si è seduta sorridendo. Nessuno respirava.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Laatst Wakker · Deel 2: Mijn Familie Zat Lachend Rechtop. Niemand Ademde #creepy #horror",
+    "description": "In het donker zat mijn familie lachend rechtop. Niemand ademde.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Sist Vaken · Del 2: Min Familj Satte Sig Leende Upp. Ingen Andades #creepy #horror",
+    "description": "I mörkret satte sig min familj leende upp. Ingen andades.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Ostatni Obudzony · Część 2: Rodzina Usiadła Uśmiechnięta. Nikt Nie Oddychał #creepy #horror",
+    "description": "W ciemności moja rodzina usiadła uśmiechnięta. Nikt nie oddychał.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Последний Не Спит · Часть 2: Семья Села, Улыбаясь. Никто Не Дышал #creepy #horror",
+    "description": "В темноте моя семья села, улыбаясь. Никто не дышал.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Son Uyanık · Bölüm 2: Ailem Gülümseyerek Doğruldu. Kimse Nefes Almıyordu #creepy #horror",
+    "description": "Karanlıkta ailem gülümseyerek doğruldu. Kimse nefes almıyordu.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "آخر مستيقظ · الجزء 2: جلست عائلتي مبتسمة. لم يتنفس أحد #creepy #horror",
+    "description": "في الظلام جلست عائلتي مبتسمة. لم يكن أحد يتنفس.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "最後に起きている者 パート2: 家族が笑って起き上がった。誰も息をしていない #creepy #horror",
+    "description": "暗闇で家族が笑顔で起き上がった。誰も息をしていなかった。\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "마지막 깨어 있는 사람 2부: 가족이 웃으며 일어났다. 아무도 숨을 안 쉰다 #creepy #horror",
+    "description": "어둠 속에서 가족이 웃으며 일어나 앉았다. 아무도 숨을 쉬지 않았다.\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "最后清醒的人 第2集:全家笑着坐起。没人在呼吸 #creepy #horror",
+    "description": "黑暗中我的家人笑着坐了起来。没有人在呼吸。\n\nWould you hold your breath? Tell me in the comments 👇\n📤 Send this to the friend who holds their breath when scared 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Last Awake",
+  "part": 2,
+  "of": 2,
+  "episode": "My Family Sat Up Smiling. None Were Breathing"
+ }
+}

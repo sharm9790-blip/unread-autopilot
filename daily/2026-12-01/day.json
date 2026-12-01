@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-01",
+ "order": [
+  "toy-phone",
+  "awake-p1",
+  "awake-p2"
+ ],
+ "schedule": {
+  "toy-phone": "2026-12-01T12:30:00+05:30",
+  "awake-p1": "2026-12-01T18:00:00+05:30",
+  "awake-p2": "2026-12-01T19:30:00+05:30"
+ },
+ "clips": {
+  "toy-phone": [
+   {
+    "ai": "A pink plastic toy phone lit up glowing on a dark child's bedroom floor, a small bed behind it, night light",
+    "key": true,
+    "motion": "the toy phone shakes slightly and its light pulses",
+    "move": "dolly-in",
+    "fallback": "toy phone dark"
+   },
+   {
+    "ai": "Riya sitting up in bed holding the toy phone to her ear, her mother Mama standing at the foot of the bed in shadow, from behind",
+    "motion": "Riya presses the toy phone to her ear and nods slowly",
+    "move": "pan-left",
+    "fallback": "child bed night"
+   },
+   {
+    "ai": "Mama in the dark bedroom doorway in a green saree, hand over her mouth, from behind, cold teal light",
+    "motion": "Mama slowly lifts her hand to her mouth",
+    "move": "rise",
+    "fallback": "woman doorway dark"
+   },
+   {
+    "ai": "Close view of the glowing toy phone in Riya's small hands, a tiny reflection of a woman in it",
+    "motion": "the toy phone light flickers on and off",
+    "move": "dolly-out",
+    "fallback": "dark phone glow"
+   },
+   {
+    "ai": "Riya smiling in bed looking past her mother toward the dark corner, small face lit by the phone glow",
+    "motion": "Riya's smile widens and her eyes move past the camera",
+    "move": "orbit",
+    "fallback": "child smiling dark"
+   },
+   {
+    "ai": "A second tall Mama in a green saree standing right behind the first Mama in the dark bedroom, face hidden in shadow, head tilted",
+    "key": true,
+    "motion": "the second figure slowly tilts her head over the first Mama's shoulder",
+    "move": "fall",
+    "fallback": "dark figure bedroom"
+   }
+  ],
+  "awake-p1": [
+   "family sleeping floor night",
+   {
+    "ai": "Six people asleep in a row on mattresses on the floor of a dark village house, one pair of eyes open in the dark corner, teal moonlight",
+    "move": "dolly-in",
+    "fallback": "sleeping room dark"
+   },
+   {
+    "ai": "A young woman lying awake on a floor mattress, wide-eyed, a pale shape just visible behind her head in the dark",
+    "motion": "the pale shape behind her slowly leans closer",
+    "fallback": "dark bedroom shadow"
+   }
+  ],
+  "awake-p2": [
+   "dark room family night",
+   {
+    "ai": "A row of people sitting up in the dark on floor mattresses, all smiling, faces in shadow, facing one girl who lies still, teal light",
+    "move": "dolly-in",
+    "fallback": "people sitting dark room"
+   },
+   {
+    "ai": "An old Indian grandmother in a white saree sitting in the dark beside a floor mattress, head turned toward camera, face half in shadow",
+    "motion": "the grandmother slowly turns her head toward the camera",
+    "fallback": "old woman dark room"
+   }
+  ]
+ }
+}

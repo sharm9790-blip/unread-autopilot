@@ -1,0 +1,285 @@
+{
+ "title": "My Daughter's Toy Phone Rang. The Caller Was Me.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "rang"
+ ],
+ "glitch": [
+  "whispered",
+  "behind"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "buzz",
+   "at": "rang"
+  },
+  {
+   "type": "sting",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "behind"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "answered-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "standing-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiled-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "behind-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "THE CALLER",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "WAS ME.",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "WHO'S BEHIND?",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you turn around?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "HER TOY PHONE",
+   "RANG AT 2 AM"
+  ],
+  "sub": "the voice was mine"
+ },
+ "question": "Turn around, or run?",
+ "hook": {
+  "lines": [
+   "HER TOY PHONE",
+   "RANG AT 2 AM"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter's Toy Phone Rang. The Caller Was Me. #creepy #horror",
+  "playlist": "scary",
+  "description": "My daughter's toy phone rang at 2 AM. She answered: Mama says don't tuck me in. I'm Mama, and I was standing beside her.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेटी का खिलौना फ़ोन बजा। फ़ोन करने वाली मैं थी #creepy #horror",
+    "description": "रात 2 बजे बेटी का खिलौना फ़ोन बजा। उस पर आवाज़ मेरी थी।\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகளின் பொம்மை போன் அடித்தது. அழைத்தது நான்தான் #creepy #horror",
+    "description": "இரவு 2 மணிக்கு மகளின் பொம்மை போன் அடித்தது. அதில் இருந்த குரல் என்னுடையது.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురి బొమ్మ ఫోన్ మోగింది. చేసింది నేనే #creepy #horror",
+    "description": "రాత్రి 2 గంటలకు కూతురి బొమ్మ ఫోన్ మోగింది. అందులో గొంతు నాదే.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ের খেলনা ফোন বাজল। ফোনে আমিই ছিলাম #creepy #horror",
+    "description": "রাত ২টোয় মেয়ের খেলনা ফোন বাজল। ওপাশের গলাটা আমার।\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलीचा खेळण्यातला फोन वाजला. फोन करणारी मीच होते #creepy #horror",
+    "description": "रात्री २ वाजता मुलीचा खेळण्यातला फोन वाजला. त्यावरचा आवाज माझा होता.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی کا کھلونا فون بجا۔ فون کرنے والی میں تھی #creepy #horror",
+    "description": "رات 2 بجے بیٹی کا کھلونا فون بجا۔ اس پر آواز میری تھی۔\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Tumunog ang Toy Phone ng Anak Ko. Ako ang Tumatawag #creepy #horror",
+    "description": "Alas-2 ng madaling araw, tumunog ang toy phone ng anak ko. Boses ko ang nasa linya.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Telepon Mainan Putriku Berdering. Penelponnya Aku #creepy #horror",
+    "description": "Jam 2 pagi telepon mainan putriku berdering. Suara di sana adalah suaraku.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Telefon Mainan Anak Saya Berdering. Pemanggilnya Saya #creepy #horror",
+    "description": "Pukul 2 pagi telefon mainan anak saya berdering. Suara di talian itu suara saya.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးရဲ့ အရုပ်ဖုန်းမြည်တယ်။ ဖုန်းဆက်တာ ကျွန်မပါ #creepy #horror",
+    "description": "မနက် ၂ နာရီမှာ သမီးရဲ့ အရုပ်ဖုန်းမြည်တယ်။ ဖုန်းထဲက အသံက ကျွန်မအသံပါ။\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "โทรศัพท์ของเล่นลูกดังขึ้น คนโทรมาคือฉันเอง #creepy #horror",
+    "description": "ตี 2 โทรศัพท์ของเล่นของลูกสาวดังขึ้น เสียงในสายคือเสียงของฉัน\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Điện Thoại Đồ Chơi Của Con Reo. Người Gọi Là Tôi #creepy #horror",
+    "description": "2 giờ sáng điện thoại đồ chơi của con gái reo. Giọng trong máy là giọng tôi.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Sonó el Teléfono de Juguete de Mi Hija. Llamaba Yo #creepy #horror",
+    "description": "A las 2 AM sonó el teléfono de juguete de mi hija. La voz era la mía.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "O Telefone de Brinquedo da Minha Filha Tocou. Era Eu Ligando #creepy #horror",
+    "description": "Às 2 da manhã o telefone de brinquedo da minha filha tocou. A voz era a minha.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Téléphone Jouet de Ma Fille a Sonné. C'Était Moi #creepy #horror",
+    "description": "À 2 h du matin le téléphone jouet de ma fille a sonné. La voix était la mienne.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Das Spielzeugtelefon Meiner Tochter Klingelte. Ich War Dran #creepy #horror",
+    "description": "Um 2 Uhr nachts klingelte das Spielzeugtelefon meiner Tochter. Die Stimme war meine.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Il Telefono Giocattolo di Mia Figlia Ha Squillato. Ero Io #creepy #horror",
+    "description": "Alle 2 di notte il telefono giocattolo di mia figlia ha squillato. La voce era la mia.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Speelgoedtelefoon van Mijn Dochter Ging Over. Ik Belde #creepy #horror",
+    "description": "Om 2 uur 's nachts ging de speelgoedtelefoon van mijn dochter over. De stem was de mijne.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotters Leksakstelefon Ringde. Det Var Jag #creepy #horror",
+    "description": "Klockan 2 på natten ringde min dotters leksakstelefon. Rösten var min egen.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Zabawkowy Telefon Córki Zadzwonił. Dzwoniłam Ja #creepy #horror",
+    "description": "O 2 w nocy zadzwonił zabawkowy telefon mojej córki. Głos był mój.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Зазвонил Игрушечный Телефон Дочери. Звонила Я #creepy #horror",
+    "description": "В 2 часа ночи зазвонил игрушечный телефон дочери. Голос был мой.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızımın Oyuncak Telefonu Çaldı. Arayan Bendim #creepy #horror",
+    "description": "Gece 2'de kızımın oyuncak telefonu çaldı. Hattaki ses benimdi.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "رنّ هاتف ابنتي اللعبة. المتصلة كانت أنا #creepy #horror",
+    "description": "في الثانية فجرًا رنّ هاتف ابنتي اللعبة. الصوت على الخط كان صوتي.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘のおもちゃの電話が鳴った。かけてきたのは私 #creepy #horror",
+    "description": "午前2時、娘のおもちゃの電話が鳴った。電話の声は私の声だった。\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸의 장난감 전화가 울렸다. 건 사람은 나였다 #creepy #horror",
+    "description": "새벽 2시 딸의 장난감 전화가 울렸다. 수화기 속 목소리는 내 목소리였다.\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿的玩具电话响了。打来的人是我 #creepy #horror",
+    "description": "凌晨2点女儿的玩具电话响了。电话里的声音是我的。\n\nTurn around, or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to a toy phone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Riya: girl, 6, two short braids, yellow nightdress. Mama: Indian woman, 34, long black braid, green cotton saree, face always in shadow."
+}

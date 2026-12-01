@@ -1,0 +1,247 @@
+{
+ "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "seventh"
+ ],
+ "glitch": [
+  "seventh",
+  "picked"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "counted"
+  },
+  {
+   "type": "sting",
+   "at": "seventh"
+  },
+  {
+   "type": "sting",
+   "at": "picked"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "counted-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "seventh-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Last Awake continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER BE LAST",
+   "ONE AWAKE"
+  ],
+  "sub": "I counted seven breaths"
+ },
+ "question": "Would you turn around?",
+ "hook": {
+  "lines": [
+   "NEVER BE LAST",
+   "ONE AWAKE"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths. #creepy #horror",
+  "playlist": "scary",
+  "description": "Six of us fell asleep at once at Dadi's house. I counted seven breaths. The seventh was right behind my ear.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "आख़िरी जागने वाला · भाग 1: सब एक साथ सोए। मैंने सात साँसें गिनीं #creepy #horror",
+    "description": "दादी के घर हम छह लोग एक साथ सो गए, पर मैंने सात साँसें गिनीं।\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கடைசியாக விழித்தவர் · பகுதி 1: எல்லோரும் தூங்கினர். ஏழு மூச்சு எண்ணினேன் #creepy #horror",
+    "description": "பாட்டி வீட்டில் ஆறு பேர் ஒன்றாகத் தூங்கினோம், ஆனால் நான் ஏழு மூச்சுகள் எண்ணினேன்.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "చివరగా మేల్కొన్నవారు · భాగం 1: అందరూ నిద్రపోయారు. ఏడు శ్వాసలు లెక్కించా #creepy #horror",
+    "description": "అమ్మమ్మ ఇంట్లో ఆరుగురం ఒకేసారి నిద్రపోయాం, కానీ నేను ఏడు శ్వాసలు లెక్కించాను.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "শেষ জেগে থাকা · পর্ব ১: সবাই একসাথে ঘুমাল। সাতটা নিঃশ্বাস গুনলাম #creepy #horror",
+    "description": "দিদার বাড়িতে আমরা ছ'জন একসাথে ঘুমালাম, কিন্তু আমি সাতটা নিঃশ্বাস গুনলাম।\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "शेवटचा जागा · भाग १: सगळे एकदम झोपले. मी सात श्वास मोजले #creepy #horror",
+    "description": "आजीच्या घरी आम्ही सहा जण एकदम झोपलो, पण मी सात श्वास मोजले.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آخری جاگنے والا · حصہ 1: سب ایک ساتھ سوئے۔ میں نے سات سانسیں گنیں #creepy #horror",
+    "description": "دادی کے گھر ہم چھ لوگ ایک ساتھ سو گئے، مگر میں نے سات سانسیں گنیں۔\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Huling Gising · Part 1: Sabay-sabay Silang Tulog. Pito ang Hininga #creepy #horror",
+    "description": "Anim kaming sabay na natulog sa bahay ni Lola, pero pitong hininga ang binilang ko.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Terakhir Terjaga · Bag 1: Semua Tidur Bersamaan. Aku Hitung Tujuh Napas #creepy #horror",
+    "description": "Kami berenam tidur bersamaan di rumah Nenek, tapi aku menghitung tujuh napas.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Terakhir Jaga · Bhg 1: Semua Tidur Serentak. Saya Kira Tujuh Nafas #creepy #horror",
+    "description": "Kami berenam tidur serentak di rumah Nenek, tetapi saya kira tujuh nafas.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "နောက်ဆုံးနိုး · အပိုင်း ၁: အားလုံးတပြိုင်နက်အိပ်တယ်။ အသက်ရှူခုနစ်ခါရေတယ် #creepy #horror",
+    "description": "အဖွားအိမ်မှာ ခြောက်ယောက်လုံး တပြိုင်နက်အိပ်ပေမယ့် ကျွန်မက အသက်ရှူသံ ခုနစ်ခါ ရေတွက်မိတယ်။\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "คนสุดท้ายที่ตื่น · ตอน 1: ทุกคนหลับพร้อมกัน ฉันนับลมหายใจได้เจ็ด #creepy #horror",
+    "description": "พวกเราหกคนหลับพร้อมกันที่บ้านยาย แต่ฉันนับลมหายใจได้เจ็ดครั้ง\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Thức Cuối Cùng · Phần 1: Cả Nhà Ngủ Cùng Lúc. Tôi Đếm Bảy Hơi Thở #creepy #horror",
+    "description": "Sáu người chúng tôi ngủ cùng lúc ở nhà bà, nhưng tôi đếm được bảy hơi thở.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Último Despierto · Parte 1: Todos Durmieron a la Vez. Conté Siete Respiros #creepy #horror",
+    "description": "Los seis nos dormimos a la vez en casa de la abuela, pero yo conté siete respiros.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Último Acordado · Parte 1: Todos Dormiram de Uma Vez. Contei Sete Respirações #creepy #horror",
+    "description": "Nós seis dormimos de uma vez na casa da vovó, mas contei sete respirações.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Dernier Éveillé · Partie 1: Tous Dormaient. J'Ai Compté Sept Souffles #creepy #horror",
+    "description": "Nous étions six à nous endormir d'un coup chez mamie, mais j'ai compté sept souffles.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Zuletzt Wach · Teil 1: Alle Schliefen Gleichzeitig. Ich Zählte Sieben Atemzüge #creepy #horror",
+    "description": "Wir sechs schliefen bei Oma gleichzeitig ein, aber ich zählte sieben Atemzüge.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "L'Ultimo Sveglio · Parte 1: Dormivano Tutti. Ho Contato Sette Respiri #creepy #horror",
+    "description": "Eravamo in sei a addormentarci insieme dalla nonna, ma ho contato sette respiri.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Laatst Wakker · Deel 1: Iedereen Sliep Tegelijk. Ik Telde Zeven Ademhalingen #creepy #horror",
+    "description": "We vielen met zijn zessen tegelijk in slaap bij oma, maar ik telde zeven ademhalingen.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Sist Vaken · Del 1: Alla Somnade På En Gång. Jag Räknade Sju Andetag #creepy #horror",
+    "description": "Vi sex somnade på en gång hos mormor, men jag räknade sju andetag.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Ostatni Obudzony · Część 1: Wszyscy Zasnęli Naraz. Naliczyłam Siedem Oddechów #creepy #horror",
+    "description": "Zasnęliśmy we sześcioro naraz u babci, ale naliczyłam siedem oddechów.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Последний Не Спит · Часть 1: Все Уснули Разом. Я Насчитала Семь Вдохов #creepy #horror",
+    "description": "Нас шестеро уснули разом у бабушки, но я насчитала семь вдохов.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Son Uyanık · Bölüm 1: Herkes Aynı Anda Uyudu. Yedi Nefes Saydım #creepy #horror",
+    "description": "Büyükannemde altımız aynı anda uyuduk ama yedi nefes saydım.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "آخر مستيقظ · الجزء 1: نام الجميع معًا. عددت سبعة أنفاس #creepy #horror",
+    "description": "نمنا نحن الستة معًا في بيت جدتي، لكنني عددت سبعة أنفاس.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "最後に起きている者 パート1: 全員が同時に眠った。息が7つ聞こえた #creepy #horror",
+    "description": "祖母の家で6人が同時に眠ったのに、私は7つの息を数えた。\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "마지막 깨어 있는 사람 1부: 모두 동시에 잠들었다. 숨소리 일곱 #creepy #horror",
+    "description": "할머니 집에서 여섯 명이 동시에 잠들었는데 나는 숨소리를 일곱 번 셌다.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "最后清醒的人 第1集:全家同时睡着。我数到七次呼吸 #creepy #horror",
+    "description": "我们六个人在外婆家同时睡着,可我数到了七次呼吸。\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend who stays awake at family sleepovers 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Last Awake",
+  "part": 1,
+  "of": 2,
+  "episode": "Everyone Slept at Once. I Counted Seven Breaths"
+ }
+}
