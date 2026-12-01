@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30 09:04 IST",
+ "updated": "2026-12-01 10:02 IST",
  "median_views": 129,
- "n": 42,
+ "n": 41,
  "top": [
   {
    "title": "Mom Said Goodnight Twice. Mom Was Asleep Beside Me.",
-   "views": 1334,
+   "views": 1335,
    "x_median": 10.3,
    "published": "2026-11-22 12:30"
   },
@@ -35,23 +35,17 @@
   },
   {
    "title": "Grandma's Plate · Pt 2: Grandma Died in March. Dinner Is Still Served.",
-   "views": 878,
+   "views": 880,
    "x_median": 6.8,
    "published": "2026-11-19 19:30"
   }
  ],
  "bottom": [
   {
-   "title": "Mom Texted Me to Come Home. She Was Driving Me Home.",
-   "views": 9,
-   "x_median": 0.1,
-   "published": "2026-11-16 12:30"
-  },
-  {
-   "title": "Guest Room · Pt 2: He Followed Me Home. Mom Warned Me.",
-   "views": 9,
-   "x_median": 0.1,
-   "published": "2026-11-16 19:30"
+   "title": "Mirror Rule · Pt 2: My Reflection Said: I'm Taking Care of Her.",
+   "views": 5,
+   "x_median": 0.0,
+   "published": "2026-11-28 19:30"
   },
   {
    "title": "Someone Hummed in Our Nursery. My Wife Was Asleep Beside Me.",
@@ -66,16 +60,22 @@
    "published": "2026-11-17 12:30"
   },
   {
-   "title": "My Cat Left a Baby Tooth on My Pillow. I Have No Kids.",
-   "views": 16,
-   "x_median": 0.1,
-   "published": "2026-11-16 16:30"
-  },
-  {
    "title": "My Son Waves Goodnight to the Window. We're on the Fifth Floor.",
    "views": 23,
    "x_median": 0.2,
    "published": "2026-11-18 16:30"
+  },
+  {
+   "title": "Bhaiya's Bus Crashed an Hour Ago. He's Ringing the Bell.",
+   "views": 23,
+   "x_median": 0.2,
+   "published": "2026-11-27 12:30"
+  },
+  {
+   "title": "The Parrot Whispered: That Isn't Me. Mom Was Asleep Beside Me.",
+   "views": 24,
+   "x_median": 0.2,
+   "published": "2026-11-20 12:30"
   }
  ]
 }
