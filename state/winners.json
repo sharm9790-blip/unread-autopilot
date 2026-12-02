@@ -1,81 +1,81 @@
 {
- "updated": "2026-12-01 10:02 IST",
- "median_views": 129,
- "n": 41,
+ "updated": "2026-12-02 10:10 IST",
+ "median_views": 195,
+ "n": 40,
  "top": [
   {
    "title": "Mom Said Goodnight Twice. Mom Was Asleep Beside Me.",
    "views": 1335,
-   "x_median": 10.3,
+   "x_median": 6.8,
    "published": "2026-11-22 12:30"
   },
   {
    "title": "My Son Drew a Door on His Wall. Last Night It Was Open.",
    "views": 1041,
-   "x_median": 8.1,
+   "x_median": 5.3,
    "published": "2026-11-19 16:30"
   },
   {
    "title": "Dog Warning · Pt 1: My Dog Stopped Growling at My Wife",
    "views": 1011,
-   "x_median": 7.8,
+   "x_median": 5.2,
    "published": "2026-11-22 18:00"
   },
   {
    "title": "Dog Warning · Pt 2: My Real Wife Shouted From the Street",
    "views": 1006,
-   "x_median": 7.8,
+   "x_median": 5.2,
    "published": "2026-11-22 19:30"
   },
   {
    "title": "Night Feed · Pt 2: My Baby Said: He Feeds Me Every Night.",
    "views": 976,
-   "x_median": 7.6,
+   "x_median": 5.0,
    "published": "2026-11-21 19:30"
   },
   {
    "title": "Grandma's Plate · Pt 2: Grandma Died in March. Dinner Is Still Served.",
    "views": 880,
-   "x_median": 6.8,
+   "x_median": 4.5,
    "published": "2026-11-19 19:30"
   }
  ],
  "bottom": [
   {
    "title": "Mirror Rule · Pt 2: My Reflection Said: I'm Taking Care of Her.",
-   "views": 5,
+   "views": 8,
    "x_median": 0.0,
    "published": "2026-11-28 19:30"
   },
   {
-   "title": "Someone Hummed in Our Nursery. My Wife Was Asleep Beside Me.",
-   "views": 10,
-   "x_median": 0.1,
-   "published": "2026-11-17 16:30"
-  },
-  {
-   "title": "Dad Called From the Office. Dad Was Eating Dinner Beside Me.",
-   "views": 12,
-   "x_median": 0.1,
-   "published": "2026-11-17 12:30"
-  },
-  {
    "title": "My Son Waves Goodnight to the Window. We're on the Fifth Floor.",
    "views": 23,
-   "x_median": 0.2,
+   "x_median": 0.1,
    "published": "2026-11-18 16:30"
-  },
-  {
-   "title": "Bhaiya's Bus Crashed an Hour Ago. He's Ringing the Bell.",
-   "views": 23,
-   "x_median": 0.2,
-   "published": "2026-11-27 12:30"
   },
   {
    "title": "The Parrot Whispered: That Isn't Me. Mom Was Asleep Beside Me.",
    "views": 24,
-   "x_median": 0.2,
+   "x_median": 0.1,
    "published": "2026-11-20 12:30"
+  },
+  {
+   "title": "Bhaiya's Bus Crashed an Hour Ago. He's Ringing the Bell.",
+   "views": 25,
+   "x_median": 0.1,
+   "published": "2026-11-27 12:30"
+  },
+  {
+   "title": "Photo Album · Pt 2: Dad Can't See Me in Any Photo",
+   "views": 29,
+   "x_median": 0.1,
+   "published": "2026-11-18 19:30"
+  },
+  {
+   "title": "Mom Packs Two Tiffins. I'm an Only Child.",
+   "views": 43,
+   "x_median": 0.2,
+   "published": "2026-11-18 12:30"
   }
  ]
 }
