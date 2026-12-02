@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A man's strong dark arms carrying a small girl in a yellow nightdress up a dark staircase, seen from below, face hidden in shadow, cold teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the carrying figure slowly climbs one step upward",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Close view of a man's shirt sleeve and big hand holding a small girl against his shoulder in a dark hallway",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the hand gently pats the girl's back",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera lying in bed under a blanket, a tall dark shape leaning over her tucking the blanket in, bedroom night light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the dark shape slowly tucks the blanket under her chin",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Meera in bed with her eyes squeezed shut, a large shadow of a head on the wall above her",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "An empty wheelchair at the bottom of a dark staircase with a man sitting in it looking up, lit by a hallway lamp, seen from the top of the stairs",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 2082922,
+  "user": "milivigerova",
+  "query": "dark figure bedroom",
+  "tags": "home, room, bedroom, vase, bed, interior, furniture, modern, house, design, flower wallpaper, indoors, apartment, living, beautiful flowers, girl, white, new, nature, architecture, style, domestic, decor, table, mirror, flowers, decoration, gray home, gray house, gray news, gray room, flower background, gray table, gray design, gray bed, gray bedroom, gray mirror, gray interior, gray new",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/home-room-bedroom-vase-bed-2082922/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

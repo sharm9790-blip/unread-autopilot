@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 279508,
+  "user": "IZHAR10",
+  "query": "dark bedroom floor night",
+  "tags": "ai generated, home, furniture, room, house, apartment, sofa, interior, design, architecture, decoration, bedroom, modern, vintage, retro, luxury, gallery, decor, window, table, couch, floor, victorian, lamp"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Inside an open red school bag on a dark floor, a small sleeping boy curled up, seen from above, faint teal glow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small boy standing in a dark bedroom doorway smiling, his feet hovering above the floor, backlit by hallway light, face in shadow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the boy slowly tilts his head as his smile widens",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

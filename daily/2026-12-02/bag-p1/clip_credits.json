@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 3171,
+  "user": "Coverr-Free-Footage",
+  "query": "boy school bag walking",
+  "tags": "walking, sneakers, nike, shoes, walk, path, outdoors, lifestyle, young, boy, legs, foot, jeans, adult, summer, style, feet, person, step"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A small boy dragging a heavy red school bag across a dim hallway floor, from behind, the bag slightly bulging, teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A red school bag on a dark bedroom floor, its zip open a few centimetres, a pale small hand visible in the gap",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the zip slowly slides open another centimetre",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

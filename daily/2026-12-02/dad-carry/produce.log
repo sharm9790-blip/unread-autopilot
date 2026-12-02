@@ -1,0 +1,141 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-02/dad-carry/clip4_ai.jpg daily/2026-12-02/dad-carry/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-02/dad-carry/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-02/dad-carry/clip5_ai.jpg daily/2026-12-02/dad-carry/clip5.mp4 --move orbit --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_ai.depth.png); move orbit, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-02/dad-carry/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-02/dad-carry/clip6_photo.jpg daily/2026-12-02/dad-carry/clip6.mp4 --move fall --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip6_photo.depth.png); move fall, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-02/dad-carry/clip6.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-02/dad-carry --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=50  spoken=27.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-02/dad-carry
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5c0becb8a3c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5c0becc99000] Error muxing a packet
+[out#0/rawvideo @ 0x5c0becc99000] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c0becc99000] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c0becc99000] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c0becc99000] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-02/dad-carry
+done daily/2026-12-02/dad-carry/short.mp4  29.5s  130 MB
+
+[vost#0:0/rawvideo @ 0x6361c32f93c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6361c3408000] Error muxing a packet
+[out#0/rawvideo @ 0x6361c3408000] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5fcb506ac3c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x5c98a29991c0] [out#0/rawvideo @ 0x5fcb507b4840] Error muxing a packet
+Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5fcb507b4840] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5c98a2a28240] Error muxing a packet
+[out#0/rawvideo @ 0x5c98a2a28240] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5843c0284800] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5843c033d280] Error muxing a packet
+[out#0/rawvideo @ 0x5843c033d280] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5f3d318ad940] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f3d318ad5c0] Error muxing a packet
+[out#0/rawvideo @ 0x5f3d318ad5c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f3d318ad5c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x605781cd6780] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x605781cd6400] Error muxing a packet
+[out#0/rawvideo @ 0x605781cd6400] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x605781cd6400] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5843c033d280] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5fcb507b4840] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6361c3408000] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c98a2a28240] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c98a2a28240] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c98a2a28240] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5843c033d280] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5843c033d280] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5fcb507b4840] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5fcb507b4840] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6361c3408000] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6361c3408000] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x605781cd6400] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x605781cd6400] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5f3d318ad5c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f3d318ad5c0] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-02/dad-carry --publish-at 2026-12-07T12:30:00+05:30
+uploading 6%
+uploading 12%
+uploading 19%
+uploading 25%
+uploading 32%
+uploading 38%
+uploading 45%
+uploading 51%
+uploading 57%
+uploading 64%
+uploading 70%
+uploading 77%
+uploading 83%
+uploading 90%
+uploading 96%
+{
+ "id": "IQALk8aNB0s",
+ "url": "https://youtube.com/shorts/IQALk8aNB0s",
+ "privacy": "private",
+ "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
