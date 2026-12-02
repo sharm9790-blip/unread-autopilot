@@ -1,0 +1,247 @@
+{
+ "title": "School Bag · Pt 1: My Son Carries His Brother. He's an Only Child.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "zip"
+ ],
+ "glitch": [
+  "zip",
+  "shh"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "sons"
+  },
+  {
+   "type": "heartbeat",
+   "at": "brother"
+  },
+  {
+   "type": "sting",
+   "at": "zip"
+  },
+  {
+   "type": "sting",
+   "at": "shh"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "brother-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "zip-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "School Bag continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "HIS BAG GROWS",
+   "HEAVIER DAILY"
+  ],
+  "sub": "he says it's his brother"
+ },
+ "question": "Would you open the bag?",
+ "hook": {
+  "lines": [
+   "HIS BAG GROWS",
+   "HEAVIER DAILY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "School Bag · Pt 1: My Son Carries His Brother. He's an Only Child. #creepy #horror",
+  "playlist": "scary",
+  "description": "My son's school bag grows heavier every day. He says it's his brother. He's an only child. Last night the zip opened from inside.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "स्कूल बैग · भाग 1: बेटा भाई को उठाता है। वह इकलौता है #creepy #horror",
+    "description": "मेरे बेटे का बैग रोज़ भारी होता है। वह कहता है, यह मेरा भाई है।\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பள்ளிப் பை · பகுதி 1: மகன் தம்பியைச் சுமக்கிறான். அவன் ஒரே பிள்ளை #creepy #horror",
+    "description": "என் மகனின் பை தினமும் கனக்கிறது. அது என் தம்பி என்கிறான்.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "స్కూల్ బ్యాగ్ · పార్ట్ 1: నా కొడుకు తమ్ముణ్ణి మోస్తున్నాడు. ఒక్కడే సంతానం #creepy #horror",
+    "description": "నా కొడుకు బ్యాగ్ రోజూ బరువెక్కుతోంది. అది తన తమ్ముడని అంటాడు.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "স্কুল ব্যাগ · পর্ব ১: ছেলে ভাইকে বয়ে বেড়ায়। সে একমাত্র সন্তান #creepy #horror",
+    "description": "আমার ছেলের ব্যাগ রোজ ভারী হয়। সে বলে, এটা আমার ভাই।\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "स्कूल बॅग · भाग १: मुलगा भावाला वाहतो. तो एकुलता आहे #creepy #horror",
+    "description": "माझ्या मुलाची बॅग रोज जड होते. तो म्हणतो, हा माझा भाऊ आहे.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "اسکول بیگ · حصہ 1: بیٹا بھائی کو اٹھاتا ہے۔ وہ اکلوتا ہے #creepy #horror",
+    "description": "میرے بیٹے کا بیگ روز بھاری ہوتا ہے۔ وہ کہتا ہے یہ میرا بھائی ہے۔\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "School Bag · Part 1: Buhat ng Anak Ko ang Kapatid Niya. Solo Siya #creepy #horror",
+    "description": "Palaging bumibigat ang bag ng anak ko. Sabi niya, kapatid ko ito.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Tas Sekolah · Bag 1: Anakku Membawa Adiknya. Dia Anak Tunggal #creepy #horror",
+    "description": "Tas sekolah anakku makin berat tiap hari. Katanya, itu adiknya.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Beg Sekolah · Bah. 1: Anak Saya Bawa Adiknya. Dia Anak Tunggal #creepy #horror",
+    "description": "Beg sekolah anak saya makin berat setiap hari. Katanya, itu adiknya.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကျောင်းအိတ် · အပိုင်း ၁: သားက မောင်ကို ထမ်းသည်။ သူ တစ်ဦးတည်းသော သား #creepy #horror",
+    "description": "ကျွန်မသားရဲ့ အိတ်က နေ့စဉ် လေးလာသည်။ ငါ့မောင်ပါတဲ့။\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "กระเป๋านักเรียน · ตอน 1: ลูกแบกน้องชาย เขาเป็นลูกคนเดียว #creepy #horror",
+    "description": "กระเป๋านักเรียนของลูกหนักขึ้นทุกวัน เขาบอกว่าเป็นน้องชาย\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Cặp Sách · Phần 1: Con Trai Cõng Em. Nó Là Con Một #creepy #horror",
+    "description": "Cặp sách của con trai tôi nặng thêm mỗi ngày. Nó nói đó là em nó.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "La Mochila · Parte 1: Mi Hijo Carga a Su Hermano. Es Hijo Único #creepy #horror",
+    "description": "La mochila de mi hijo pesa más cada día. Dice que es su hermano.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "A Mochila · Parte 1: Meu Filho Carrega o Irmão. É Filho Único #creepy #horror",
+    "description": "A mochila do meu filho fica mais pesada todo dia. Ele diz que é o irmão.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Cartable · Partie 1: Mon Fils Porte Son Frère. Il Est Fils Unique #creepy #horror",
+    "description": "Le cartable de mon fils s'alourdit chaque jour. Il dit que c'est son frère.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Schulranzen · Teil 1: Mein Sohn Trägt Seinen Bruder. Er Ist Einzelkind #creepy #horror",
+    "description": "Der Schulranzen meines Sohnes wird täglich schwerer. Er sagt, es sei sein Bruder.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Lo Zaino · Parte 1: Mio Figlio Porta Suo Fratello. È Figlio Unico #creepy #horror",
+    "description": "Lo zaino di mio figlio pesa ogni giorno di più. Dice che è suo fratello.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Schooltas · Deel 1: Mijn Zoon Draagt Zijn Broer. Hij Is Enig Kind #creepy #horror",
+    "description": "De schooltas van mijn zoon wordt elke dag zwaarder. Hij zegt dat het zijn broer is.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Skolväskan · Del 1: Min Son Bär Sin Bror. Han Är Enda Barnet #creepy #horror",
+    "description": "Min sons skolväska blir tyngre varje dag. Han säger att det är hans bror.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Tornister · Część 1: Syn Dźwiga Brata. Jest Jedynakiem #creepy #horror",
+    "description": "Tornister mojego syna jest codziennie cięższy. Mówi, że to jego brat.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Рюкзак · Часть 1: Сын носит брата. Он единственный ребёнок #creepy #horror",
+    "description": "Рюкзак моего сына тяжелеет с каждым днём. Он говорит, что это брат.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Okul Çantası · Bölüm 1: Oğlum Kardeşini Taşıyor. O Tek Çocuk #creepy #horror",
+    "description": "Oğlumun okul çantası her gün ağırlaşıyor. Kardeşim diyor.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "حقيبة المدرسة · ج1: ابني يحمل أخاه. وهو وحيد #creepy #horror",
+    "description": "حقيبة ابني تزداد ثقلًا كل يوم. يقول إنها أخوه.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "スクールバッグ・第1話：息子が弟を背負う。一人っ子なのに #creepy #horror",
+    "description": "息子のバッグは日に日に重くなる。「弟だよ」と言う。\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "책가방 · 1부: 아들이 동생을 짊어진다. 외동인데 #creepy #horror",
+    "description": "아들의 책가방이 매일 무거워진다. 동생이라고 말한다.\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "书包 · 第1集：儿子背着弟弟。他是独生子 #creepy #horror",
+    "description": "儿子的书包一天比一天重。他说，这是我弟弟。\n\nWould you open the bag? Tell me in the comments 👇\n📤 Send this to the friend with a child who talks to nobody 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "School Bag",
+  "part": 1,
+  "of": 2,
+  "episode": "My Son Carries His Brother. He's an Only Child"
+ }
+}

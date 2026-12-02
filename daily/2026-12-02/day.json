@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-02",
+ "order": [
+  "dad-carry",
+  "bag-p1",
+  "bag-p2"
+ ],
+ "schedule": {
+  "dad-carry": "2026-12-02T12:30:00+05:30",
+  "bag-p1": "2026-12-02T18:00:00+05:30",
+  "bag-p2": "2026-12-02T19:30:00+05:30"
+ },
+ "clips": {
+  "dad-carry": [
+   {
+    "ai": "A man's strong dark arms carrying a small girl in a yellow nightdress up a dark staircase, seen from below, face hidden in shadow, cold teal light",
+    "key": true,
+    "motion": "the carrying figure slowly climbs one step upward",
+    "move": "dolly-in",
+    "fallback": "dark staircase night"
+   },
+   {
+    "ai": "Close view of a man's shirt sleeve and big hand holding a small girl against his shoulder in a dark hallway",
+    "motion": "the hand gently pats the girl's back",
+    "move": "pan-left",
+    "fallback": "dark hallway"
+   },
+   {
+    "ai": "Meera lying in bed under a blanket, a tall dark shape leaning over her tucking the blanket in, bedroom night light",
+    "motion": "the dark shape slowly tucks the blanket under her chin",
+    "move": "rise",
+    "fallback": "child bed dark"
+   },
+   {
+    "ai": "Meera in bed with her eyes squeezed shut, a large shadow of a head on the wall above her",
+    "motion": "the shadow on the wall leans slowly closer to her",
+    "move": "dolly-out",
+    "fallback": "shadow wall dark"
+   },
+   {
+    "ai": "An empty wheelchair at the bottom of a dark staircase with a man sitting in it looking up, lit by a hallway lamp, seen from the top of the stairs",
+    "motion": "the man in the wheelchair slowly looks up toward the camera",
+    "move": "orbit",
+    "fallback": "wheelchair dark house"
+   },
+   {
+    "ai": "A tall figure with no face standing beside Meera's bed in the dark holding her small hand, head tilted, her eyes still shut",
+    "key": true,
+    "motion": "the faceless figure slowly tilts its head toward the camera",
+    "move": "fall",
+    "fallback": "dark figure bedroom"
+   }
+  ],
+  "bag-p1": [
+   "boy school bag walking",
+   {
+    "ai": "A small boy dragging a heavy red school bag across a dim hallway floor, from behind, the bag slightly bulging, teal light",
+    "move": "dolly-in",
+    "fallback": "school bag dark"
+   },
+   {
+    "ai": "A red school bag on a dark bedroom floor, its zip open a few centimetres, a pale small hand visible in the gap",
+    "motion": "the zip slowly slides open another centimetre",
+    "fallback": "bag dark room"
+   }
+  ],
+  "bag-p2": [
+   "dark bedroom floor night",
+   {
+    "ai": "Inside an open red school bag on a dark floor, a small sleeping boy curled up, seen from above, faint teal glow",
+    "move": "dolly-in",
+    "fallback": "sleeping child dark"
+   },
+   {
+    "ai": "A small boy standing in a dark bedroom doorway smiling, his feet hovering above the floor, backlit by hallway light, face in shadow",
+    "motion": "the boy slowly tilts his head as his smile widens",
+    "fallback": "child doorway dark"
+   }
+  ]
+ }
+}

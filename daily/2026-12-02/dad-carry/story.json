@@ -1,0 +1,285 @@
+{
+ "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "downstairs"
+ ],
+ "glitch": [
+  "dont",
+  "holding"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dad"
+  },
+  {
+   "type": "heartbeat",
+   "at": "arms"
+  },
+  {
+   "type": "sting",
+   "at": "downstairs"
+  },
+  {
+   "type": "sting",
+   "at": "holding"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "arms-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "tucked-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "dont-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "downstairs-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "holding-0.4"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "DAD WAS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "DOWNSTAIRS.",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "WHO CARRIED ME?",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you open your eyes?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DAD CARRIED ME",
+   "HE CAN'T WALK"
+  ],
+  "sub": "then Dad shouted from downstairs"
+ },
+ "question": "Open your eyes, or not?",
+ "hook": {
+  "lines": [
+   "DAD CARRIED ME",
+   "HE CAN'T WALK"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dad carried me to bed at midnight. Dad hasn't walked in three years. Then he shouted from downstairs.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "आधी रात पापा ने मुझे बिस्तर पर सुलाया। पापा चल नहीं सकते #creepy #horror",
+    "description": "आधी रात पापा ने मुझे गोद में उठाकर सुलाया, जबकि वे तीन साल से चल नहीं सकते।\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "நள்ளிரவில் அப்பா என்னைத் தூக்கிச் சென்றார். அவர் நடக்க முடியாதவர் #creepy #horror",
+    "description": "நள்ளிரவில் அப்பா என்னைத் தூக்கிச் சென்றார், மூன்று ஆண்டுகளாக அவர் நடக்கவில்லை.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "అర్ధరాత్రి నాన్న నన్ను మంచం మీదకు ఎత్తుకెళ్లారు. ఆయన నడవలేరు #creepy #horror",
+    "description": "అర్ధరాత్రి నాన్న నన్ను ఎత్తుకెళ్లారు, మూడేళ్లుగా ఆయన నడవలేరు.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মাঝরাতে বাবা আমাকে বিছানায় শুইয়ে দিলেন। বাবা হাঁটতে পারেন না #creepy #horror",
+    "description": "মাঝরাতে বাবা আমাকে কোলে করে শুইয়ে দিলেন, অথচ তিন বছর ধরে তিনি হাঁটতে পারেন না।\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मध्यरात्री बाबांनी मला झोपवलं. बाबा चालू शकत नाहीत #creepy #horror",
+    "description": "मध्यरात्री बाबांनी मला उचलून झोपवलं, पण ते तीन वर्षांपासून चालू शकत नाहीत.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آدھی رات ابو نے مجھے بستر پر لٹایا۔ ابو چل نہیں سکتے #creepy #horror",
+    "description": "آدھی رات ابو نے مجھے اٹھا کر لٹایا، حالانکہ وہ تین سال سے چل نہیں سکتے۔\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Binuhat Ako ni Tatay sa Kama. Hindi Siya Makalakad #creepy #horror",
+    "description": "Binuhat ako ni Tatay sa kama nang hatinggabi. Tatlong taon na siyang hindi nakakalakad.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Ayah Menggendongku ke Tempat Tidur. Ayah Tak Bisa Berjalan #creepy #horror",
+    "description": "Ayah menggendongku ke tempat tidur tengah malam. Sudah tiga tahun ia tak bisa berjalan.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Ayah Dukung Saya ke Katil. Ayah Tak Boleh Berjalan #creepy #horror",
+    "description": "Ayah dukung saya ke katil tengah malam. Sudah tiga tahun dia tak boleh berjalan.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သန်းခေါင်ယံတွင် ဖေဖေက ကျွန်မကို ခုတင်ပေါ် ပွေ့ချီခဲ့သည်။ သူ မလျှောက်နိုင် #creepy #horror",
+    "description": "သန်းခေါင်ယံတွင် ဖေဖေက ကျွန်မကို ပွေ့ချီခဲ့သည်။ သူ သုံးနှစ်ကြာ မလျှောက်နိုင်ပါ။\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "พ่ออุ้มฉันเข้านอนตอนเที่ยงคืน แต่พ่อเดินไม่ได้ #creepy #horror",
+    "description": "พ่ออุ้มฉันเข้านอนตอนเที่ยงคืน ทั้งที่พ่อเดินไม่ได้มาสามปีแล้ว\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Bố Bế Con Vào Giường Lúc Nửa Đêm. Bố Không Đi Được #creepy #horror",
+    "description": "Bố bế con vào giường lúc nửa đêm, dù ba năm nay bố không đi được.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Papá Me Llevó en Brazos a la Cama. Papá No Camina #creepy #horror",
+    "description": "Papá me llevó en brazos a la cama a medianoche. Hace tres años que no camina.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Papai Me Levou no Colo Para a Cama. Papai Não Anda #creepy #horror",
+    "description": "Papai me levou no colo para a cama à meia-noite. Ele não anda há três anos.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Papa M'a Portée Jusqu'à Mon Lit. Papa Ne Marche Plus #creepy #horror",
+    "description": "Papa m'a portée jusqu'à mon lit à minuit. Il ne marche plus depuis trois ans.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Papa Trug Mich ins Bett. Papa Kann Nicht Laufen #creepy #horror",
+    "description": "Papa trug mich um Mitternacht ins Bett. Er kann seit drei Jahren nicht laufen.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Papà Mi Ha Portata a Letto. Papà Non Cammina #creepy #horror",
+    "description": "Papà mi ha portata a letto a mezzanotte. Non cammina da tre anni.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Papa Droeg Me naar Bed. Papa Kan Niet Lopen #creepy #horror",
+    "description": "Papa droeg me om middernacht naar bed. Hij kan al drie jaar niet lopen.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Pappa Bar Mig till Sängen. Pappa Kan Inte Gå #creepy #horror",
+    "description": "Pappa bar mig till sängen vid midnatt. Han har inte kunnat gå på tre år.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Tata Zaniósł Mnie do Łóżka. Tata Nie Chodzi #creepy #horror",
+    "description": "Tata zaniósł mnie do łóżka o północy. Nie chodzi od trzech lat.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Папа отнёс меня в кровать. Папа не ходит #creepy #horror",
+    "description": "Папа отнёс меня в кровать в полночь. Он не ходит уже три года.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Babam Beni Yatağa Taşıdı. Babam Yürüyemiyor #creepy #horror",
+    "description": "Babam gece yarısı beni yatağa taşıdı. Üç yıldır yürüyemiyor.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "حملني أبي إلى السرير. أبي لا يستطيع المشي #creepy #horror",
+    "description": "حملني أبي إلى السرير عند منتصف الليل، وهو لا يمشي منذ ثلاث سنوات.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "真夜中、パパが私をベッドに運んだ。パパは歩けない #creepy #horror",
+    "description": "真夜中、パパが私をベッドまで抱いて運んだ。三年前から歩けないはずなのに。\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "아빠가 한밤중에 나를 침대로 안아 옮겼다. 아빠는 못 걷는다 #creepy #horror",
+    "description": "아빠가 한밤중에 나를 침대로 안아 옮겼다. 삼 년째 걷지 못하는 아빠가.\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "爸爸半夜把我抱上床。爸爸根本不能走路 #creepy #horror",
+    "description": "爸爸半夜把我抱上床，可他已经三年不能走路了。\n\nOpen your eyes, or not? Tell me in the comments 👇\n📤 Send this to the friend whose dad still checks on them at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Meera: girl, 7, two short braids, yellow nightdress. Dad: Indian man, 40, short black hair, grey kurta, face always in shadow."
+}

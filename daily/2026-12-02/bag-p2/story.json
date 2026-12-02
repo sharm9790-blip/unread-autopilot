@@ -1,0 +1,248 @@
+{
+ "title": "School Bag · Pt 2: I Unzipped the Bag. My Real Son Was Inside.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "did"
+ ],
+ "glitch": [
+  "behind",
+  "feet"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "inside"
+  },
+  {
+   "type": "sting",
+   "at": "behind"
+  },
+  {
+   "type": "sting",
+   "at": "floor"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "inside-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "stood-0.2"
+  },
+  {
+   "type": "title",
+   "start": "floor-0.4",
+   "captions": true,
+   "lines": [
+    {
+     "text": "HE WAS",
+     "at": "floor-0.4",
+     "delay": 0
+    },
+    {
+     "text": "FLOATING.",
+     "at": "floor-0.4",
+     "delay": 0.5
+    },
+    {
+     "text": "WHO'S ASLEEP?",
+     "at": "floor-0.4",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T UNZIP",
+   "THE BAG"
+  ],
+  "sub": "my real son was inside"
+ },
+ "question": "Which son would you trust?",
+ "hook": {
+  "lines": [
+   "DON'T UNZIP",
+   "THE BAG"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "School Bag · Pt 2: I Unzipped the Bag. My Real Son Was Inside. #creepy #horror",
+  "playlist": "scary",
+  "description": "I unzipped my son's school bag at night. My real son was asleep inside. The one in the doorway was smiling.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "स्कूल बैग · भाग 2: बैग खोला। अंदर मेरा असली बेटा था #creepy #horror",
+    "description": "मैंने रात में बैग खोला। अंदर मेरा असली बेटा सो रहा था।\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பள்ளிப் பை · பகுதி 2: பையைத் திறந்தேன். உள்ளே என் உண்மையான மகன் #creepy #horror",
+    "description": "இரவில் பையைத் திறந்தேன். உள்ளே என் உண்மையான மகன் தூங்கினான்.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "స్కూల్ బ్యాగ్ · పార్ట్ 2: బ్యాగ్ తెరిచా. లోపల నా అసలు కొడుకు #creepy #horror",
+    "description": "రాత్రి బ్యాగ్ తెరిచా. లోపల నా అసలు కొడుకు నిద్రపోతున్నాడు.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "স্কুল ব্যাগ · পর্ব ২: ব্যাগ খুললাম। ভেতরে আমার আসল ছেলে #creepy #horror",
+    "description": "রাতে ব্যাগ খুললাম। ভেতরে আমার আসল ছেলে ঘুমিয়ে ছিল।\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "स्कूल बॅग · भाग २: बॅग उघडली. आत माझा खरा मुलगा होता #creepy #horror",
+    "description": "रात्री बॅग उघडली. आत माझा खरा मुलगा झोपला होता.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "اسکول بیگ · حصہ 2: بیگ کھولا۔ اندر میرا اصلی بیٹا تھا #creepy #horror",
+    "description": "رات کو بیگ کھولا۔ اندر میرا اصلی بیٹا سو رہا تھا۔\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "School Bag · Part 2: Binuksan Ko ang Bag. Nandoon ang Tunay Kong Anak #creepy #horror",
+    "description": "Binuksan ko ang bag nang gabi. Natutulog sa loob ang tunay kong anak.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Tas Sekolah · Bag 2: Kubuka Tasnya. Anak Asliku di Dalam #creepy #horror",
+    "description": "Kubuka tas itu malam hari. Anak asliku tertidur di dalamnya.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Beg Sekolah · Bah. 2: Saya Buka Beg. Anak Sebenar Saya di Dalam #creepy #horror",
+    "description": "Saya buka beg itu waktu malam. Anak sebenar saya tidur di dalamnya.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကျောင်းအိတ် · အပိုင်း ၂: အိတ်ဖွင့်တော့ ကျွန်မ သားအစစ် အထဲမှာ #creepy #horror",
+    "description": "ညဘက် အိတ်ဖွင့်တော့ ကျွန်မ သားအစစ် အထဲမှာ အိပ်နေသည်။\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "กระเป๋านักเรียน · ตอน 2: เปิดกระเป๋า ลูกตัวจริงอยู่ข้างใน #creepy #horror",
+    "description": "ฉันเปิดกระเป๋าตอนกลางคืน ลูกตัวจริงของฉันนอนอยู่ข้างใน\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Cặp Sách · Phần 2: Tôi Mở Cặp. Con Thật Của Tôi Ở Trong #creepy #horror",
+    "description": "Đêm đó tôi mở cặp. Con trai thật của tôi đang ngủ bên trong.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "La Mochila · Parte 2: Abrí la Mochila. Mi Hijo Real Estaba Dentro #creepy #horror",
+    "description": "Abrí la mochila de noche. Mi hijo de verdad dormía dentro.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "A Mochila · Parte 2: Abri a Mochila. Meu Filho Verdadeiro Estava Dentro #creepy #horror",
+    "description": "Abri a mochila à noite. Meu filho de verdade dormia lá dentro.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Cartable · Partie 2: J'ai Ouvert le Cartable. Mon Vrai Fils Dedans #creepy #horror",
+    "description": "J'ai ouvert le cartable la nuit. Mon vrai fils dormait dedans.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Schulranzen · Teil 2: Ich Öffnete Ihn. Mein Echter Sohn War Drin #creepy #horror",
+    "description": "Nachts öffnete ich den Ranzen. Mein echter Sohn schlief darin.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Lo Zaino · Parte 2: Ho Aperto lo Zaino. Il Mio Vero Figlio Era Dentro #creepy #horror",
+    "description": "Di notte ho aperto lo zaino. Il mio vero figlio dormiva lì dentro.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Schooltas · Deel 2: Ik Opende Hem. Mijn Echte Zoon Zat Erin #creepy #horror",
+    "description": "'s Nachts opende ik de tas. Mijn echte zoon sliep erin.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Skolväskan · Del 2: Jag Öppnade Väskan. Min Riktiga Son Låg Där #creepy #horror",
+    "description": "På natten öppnade jag väskan. Min riktiga son sov inuti.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Tornister · Część 2: Otworzyłam Go. W Środku Był Mój Prawdziwy Syn #creepy #horror",
+    "description": "W nocy otworzyłam tornister. W środku spał mój prawdziwy syn.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Рюкзак · Часть 2: Я открыла рюкзак. Мой настоящий сын был внутри #creepy #horror",
+    "description": "Ночью я открыла рюкзак. Внутри спал мой настоящий сын.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Okul Çantası · Bölüm 2: Çantayı Açtım. Gerçek Oğlum İçindeydi #creepy #horror",
+    "description": "Geceleyin çantayı açtım. Gerçek oğlum içinde uyuyordu.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "حقيبة المدرسة · ج2: فتحت الحقيبة. ابني الحقيقي بداخلها #creepy #horror",
+    "description": "فتحت الحقيبة ليلًا. كان ابني الحقيقي نائمًا بداخلها.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "スクールバッグ・第2話：バッグを開けた。中に本当の息子 #creepy #horror",
+    "description": "夜、バッグを開けた。中で本当の息子が眠っていた。\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "책가방 · 2부: 가방을 열었다. 안에 진짜 아들이 있었다 #creepy #horror",
+    "description": "밤에 가방을 열었다. 안에서 진짜 아들이 자고 있었다.\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "书包 · 第2集：我打开书包。真正的儿子在里面 #creepy #horror",
+    "description": "我夜里打开书包。真正的儿子正睡在里面。\n\nWhich son would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids twice a night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "School Bag",
+  "part": 2,
+  "of": 2,
+  "episode": "I Unzipped the Bag. My Real Son Was Inside"
+ }
+}
