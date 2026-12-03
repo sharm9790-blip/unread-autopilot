@@ -482,5 +482,36 @@
   "end": 22.71,
   "asset": "IQALk8aNB0s.mp4",
   "series": null
+ },
+ "Fr9m2P0WmkY": {
+  "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
+  "publish_at": "2026-12-08T18:00:00+05:30",
+  "end": 22.39,
+  "asset": "Fr9m2P0WmkY.mp4",
+  "series": {
+   "name": "Bedtime Story",
+   "part": 1,
+   "of": 2,
+   "episode": "She Said: The Father Opens the Door"
+  }
+ },
+ "I6MLwnK1qkY": {
+  "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
+  "publish_at": "2026-12-08T19:30:00+05:30",
+  "end": 24.12,
+  "asset": "I6MLwnK1qkY.mp4",
+  "series": {
+   "name": "Bedtime Story",
+   "part": 2,
+   "of": 2,
+   "episode": "My Own Voice Said Yes From the Doorway"
+  }
+ },
+ "KMy0BvDCKn8": {
+  "title": "My Cat Blocked the Bedroom Door. My Husband Was Already Inside.",
+  "publish_at": "2026-12-08T12:30:00+05:30",
+  "end": 20.99,
+  "asset": "KMy0BvDCKn8.mp4",
+  "series": null
  }
 }

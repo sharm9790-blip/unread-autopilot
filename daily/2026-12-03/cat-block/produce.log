@@ -1,0 +1,139 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-03/cat-block/clip4_ai.jpg daily/2026-12-03/cat-block/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-03/cat-block/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-03/cat-block/clip5_ai.jpg daily/2026-12-03/cat-block/clip5.mp4 --move orbit --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_ai.depth.png); move orbit, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-03/cat-block/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-03/cat-block/clip6_photo.jpg daily/2026-12-03/cat-block/clip6.mp4 --move fall --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip6_photo.depth.png); move fall, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-03/cat-block/clip6.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-03/cat-block --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=45  spoken=23.7s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-03/cat-block
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x585eec301380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x585eec3a5f00] Error muxing a packet
+[out#0/rawvideo @ 0x585eec3a5f00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x585eec3a5f00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x585eec3a5f00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x585eec3a5f00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-03/cat-block
+done daily/2026-12-03/cat-block/short.mp4  26.7s  115 MB
+
+[vost#0:0/rawvideo @ 0x569273fe93c0] [vost#0:0/rawvideo @ 0x5be79b0ec9c0] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5692740904c0] [out#0/rawvideo @ 0x5be79b0ec640] Error muxing a packet
+Error muxing a packet
+[out#0/rawvideo @ 0x5692740904c0] [out#0/rawvideo @ 0x5be79b0ec640] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x65247a8f1d80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x65247a8f1a00] Error muxing a packet
+[out#0/rawvideo @ 0x65247a8f1a00] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x643c41d82980] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x65247a8f1a00] Terminating thread with return code -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x643c41d82600] Error muxing a packet
+[out#0/rawvideo @ 0x643c41d82600] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5692740904c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5be79b0ec640] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x643c41d82600] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5dc002029380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5dc0020cdf00] Error muxing a packet
+[out#0/rawvideo @ 0x5dc0020cdf00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5dc0020cdf00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x609579bd3ec0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x609579bd3880] Error muxing a packet
+[out#0/rawvideo @ 0x609579bd3880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x609579bd3880] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x643c41d82600] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x643c41d82600] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x609579bd3880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x609579bd3880] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5be79b0ec640] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5be79b0ec640] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x65247a8f1a00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x65247a8f1a00] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5dc0020cdf00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5dc0020cdf00] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5692740904c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5692740904c0] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-03/cat-block --publish-at 2026-12-08T12:30:00+05:30
+uploading 7%
+uploading 14%
+uploading 21%
+uploading 29%
+uploading 36%
+uploading 43%
+uploading 51%
+uploading 58%
+uploading 65%
+uploading 73%
+uploading 80%
+uploading 87%
+uploading 94%
+{
+ "id": "KMy0BvDCKn8",
+ "url": "https://youtube.com/shorts/KMy0BvDCKn8",
+ "privacy": "private",
+ "title": "My Cat Blocked the Bedroom Door. My Husband Was Already Inside. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

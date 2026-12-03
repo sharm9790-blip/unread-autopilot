@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A black cat crouched in front of a closed bedroom door, back arched, fur on end, hissing at the dark gap under the door, cold teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the cat's fur rises and it slowly backs against the door",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Dark hallway seen from the bedroom doorway, a faint warm light at the far end, the cat's silhouette in the foreground",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the cat's tail puffs up and its head lowers toward the hallway",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Priya's husband Arun asleep on his side in bed under a blanket, calm face half in shadow, night light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "his chest slowly rises and falls under the blanket",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "The bedroom door closed, a thin strip of hallway light under it, the shadow of two feet standing there",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Priya sitting up in bed gripping the blanket, frightened, looking at the door, the sleeping husband beside her",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 8183260,
+  "user": "jasminkrischker",
+  "query": "dark doorway cat",
+  "tags": "cat, mammal, animal, pet, feline, wildlife, nature, portrait",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/cat-mammal-animal-pet-feline-8183260/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 237643,
+  "user": "iddea_photo",
+  "query": "child bedroom night",
+  "tags": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves, family, outdoors, nature"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A closed wooden front door in a dark hallway at night, a faint shadow under it, teal light, seen from the stairs",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A door lock turning by itself on a dark front door, the brass latch lit by a thin hallway light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the latch slowly turns and the door opens a crack",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}
