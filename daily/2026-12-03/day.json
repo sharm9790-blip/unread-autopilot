@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-03",
+ "order": [
+  "cat-block",
+  "story-p1",
+  "story-p2"
+ ],
+ "schedule": {
+  "cat-block": "2026-12-03T12:30:00+05:30",
+  "story-p1": "2026-12-03T18:00:00+05:30",
+  "story-p2": "2026-12-03T19:30:00+05:30"
+ },
+ "clips": {
+  "cat-block": [
+   {
+    "ai": "A black cat crouched in front of a closed bedroom door, back arched, fur on end, hissing at the dark gap under the door, cold teal light",
+    "key": true,
+    "motion": "the cat's fur rises and it slowly backs against the door",
+    "move": "dolly-in",
+    "fallback": "black cat dark"
+   },
+   {
+    "ai": "Dark hallway seen from the bedroom doorway, a faint warm light at the far end, the cat's silhouette in the foreground",
+    "motion": "the cat's tail puffs up and its head lowers toward the hallway",
+    "move": "pan-left",
+    "fallback": "dark hallway"
+   },
+   {
+    "ai": "Priya's husband Arun asleep on his side in bed under a blanket, calm face half in shadow, night light",
+    "motion": "his chest slowly rises and falls under the blanket",
+    "move": "rise",
+    "fallback": "man sleeping dark"
+   },
+   {
+    "ai": "The bedroom door closed, a thin strip of hallway light under it, the shadow of two feet standing there",
+    "motion": "the shadow of the feet shifts slowly from side to side",
+    "move": "dolly-out",
+    "fallback": "door shadow dark"
+   },
+   {
+    "ai": "Priya sitting up in bed gripping the blanket, frightened, looking at the door, the sleeping husband beside her",
+    "motion": "Priya slowly pulls the blanket up to her chin",
+    "move": "orbit",
+    "fallback": "woman bed night"
+   },
+   {
+    "ai": "The black cat sitting beside the now slightly open bedroom door, looking back at the camera, a tall dark shape in the dark gap behind it",
+    "key": true,
+    "motion": "the cat slowly steps aside as the door opens a little wider",
+    "move": "fall",
+    "fallback": "dark doorway cat"
+   }
+  ],
+  "story-p1": [
+   "child bedroom night",
+   {
+    "ai": "A closed wooden front door in a dark hallway at night, a faint shadow under it, teal light, seen from the stairs",
+    "move": "dolly-in",
+    "fallback": "front door night"
+   },
+   {
+    "ai": "A door lock turning by itself on a dark front door, the brass latch lit by a thin hallway light",
+    "motion": "the latch slowly turns and the door opens a crack",
+    "fallback": "door lock dark"
+   }
+  ],
+  "story-p2": [
+   "dark house door open",
+   {
+    "ai": "A wet man in a towel at the bottom of a dark staircase looking at an open front door, seen from above, cold teal light",
+    "move": "dolly-in",
+    "fallback": "open door night"
+   },
+   {
+    "ai": "An open front door at night with a dark silhouette of a woman standing in the doorway, face in shadow, fog outside",
+    "motion": "the silhouette slowly tilts its head toward camera",
+    "fallback": "dark figure doorway"
+   }
+  ]
+ }
+}

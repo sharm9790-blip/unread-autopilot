@@ -1,0 +1,248 @@
+{
+ "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "open"
+ ],
+ "glitch": [
+  "mother",
+  "doorway"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "dripping"
+  },
+  {
+   "type": "sting",
+   "at": "mother"
+  },
+  {
+   "type": "sting",
+   "at": "doorway"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "dripping-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "doorway-0.2"
+  },
+  {
+   "type": "title",
+   "start": "yes-0.4",
+   "captions": true,
+   "lines": [
+    {
+     "text": "MY VOICE",
+     "at": "yes-0.4",
+     "delay": 0
+    },
+    {
+     "text": "SAID YES.",
+     "at": "yes-0.4",
+     "delay": 0.5
+    },
+    {
+     "text": "I NEVER DID.",
+     "at": "yes-0.4",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER LET HER",
+   "FINISH IT"
+  ],
+  "sub": "the mother says yes"
+ },
+ "question": "Would you say yes?",
+ "hook": {
+  "lines": [
+   "NEVER LET HER",
+   "FINISH IT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway #creepy #horror",
+  "playlist": "scary",
+  "description": "I ran downstairs. The door stood open. My daughter said: the mother says yes. Then my own voice answered from the doorway.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "सोने की कहानी · भाग 2: दरवाज़े से मेरी ही आवाज़ ने हाँ कहा #creepy #horror",
+    "description": "मैं नीचे भागी। दरवाज़े से मेरी ही आवाज़ ने कहा: हाँ।\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "தூக்கக் கதை · பகுதி 2: வாசலில் என் குரலே ஆம் என்றது #creepy #horror",
+    "description": "கீழே ஓடினேன். வாசலில் என் சொந்தக் குரல் சொன்னது: ஆம்.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "నిద్ర కథ · పార్ట్ 2: గుమ్మం దగ్గర నా గొంతే అవును అంది #creepy #horror",
+    "description": "కిందకు పరుగెత్తాను. గుమ్మం దగ్గర నా గొంతే చెప్పింది: అవును.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "ঘুমপাড়ানি গল্প · পর্ব ২: দরজা থেকে আমারই গলা বলল, হ্যাঁ #creepy #horror",
+    "description": "আমি নিচে ছুটলাম। দরজা থেকে আমারই গলা বলল: হ্যাঁ।\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "झोपेची गोष्ट · भाग 2: दारातून माझाच आवाज म्हणाला, हो #creepy #horror",
+    "description": "मी खाली धावले. दारातून माझाच आवाज म्हणाला: हो.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "سونے کی کہانی · حصہ 2: دروازے سے میری اپنی آواز نے ہاں کہا #creepy #horror",
+    "description": "میں نیچے بھاگی۔ دروازے سے میری اپنی آواز نے کہا: ہاں۔\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Bedtime Story · Pt 2: Boses Ko ang Sumagot ng Oo sa Pinto #creepy #horror",
+    "description": "Tumakbo ako pababa. Sa pinto, boses ko mismo ang nagsabi: Oo.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Dongeng Tidur · Bag 2: Suaraku Sendiri Bilang Ya dari Pintu #creepy #horror",
+    "description": "Aku berlari turun. Dari pintu, suaraku sendiri berkata: Ya.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Cerita Tidur · Bhg 2: Suara Saya Sendiri Berkata Ya di Pintu #creepy #horror",
+    "description": "Saya berlari turun. Dari pintu, suara saya sendiri berkata: Ya.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အိပ်ရာဝင်ပုံပြင် · အပိုင်း ၂: တံခါးဝက ကျွန်မအသံက ဟုတ်တယ်ဆို #creepy #horror",
+    "description": "အောက်ထပ်ပြေးဆင်းတော့ တံခါးဝက ကျွန်မအသံက ဟုတ်တယ်လို့ ပြောတယ်။\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "นิทานก่อนนอน · ตอน 2: เสียงของฉันเองพูดว่า ใช่ ที่ประตู #creepy #horror",
+    "description": "ฉันวิ่งลงไป เสียงของฉันเองที่ประตูพูดว่า ใช่\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Chuyện Trước Giờ Ngủ · Tập 2: Giọng Tôi Nói Vâng Ở Ngưỡng Cửa #creepy #horror",
+    "description": "Tôi chạy xuống. Từ ngưỡng cửa, giọng của chính tôi nói: Vâng.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Cuento de Dormir · Pt 2: Mi Propia Voz Dijo Sí en la Puerta #creepy #horror",
+    "description": "Bajé corriendo. Desde la puerta, mi propia voz dijo: Sí.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "História de Dormir · Pt 2: Minha Própria Voz Disse Sim na Porta #creepy #horror",
+    "description": "Desci correndo. Da porta, minha própria voz disse: Sim.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Histoire du Soir · Pt 2 : Ma Propre Voix a Dit Oui à la Porte #creepy #horror",
+    "description": "J'ai couru en bas. Depuis la porte, ma propre voix a dit : Oui.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Gutenachtgeschichte · Teil 2: Meine Stimme Sagte Ja an der Tür #creepy #horror",
+    "description": "Ich rannte nach unten. Von der Tür sagte meine eigene Stimme: Ja.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Favola della Buonanotte · Pt 2: La Mia Voce Disse Sì dalla Porta #creepy #horror",
+    "description": "Sono corsa giù. Dalla porta, la mia stessa voce disse: Sì.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Voorleesverhaal · Deel 2: Mijn Eigen Stem Zei Ja bij de Deur #creepy #horror",
+    "description": "Ik rende naar beneden. Bij de deur zei mijn eigen stem: Ja.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Godnattsaga · Del 2: Min Egen Röst Sa Ja i Dörren #creepy #horror",
+    "description": "Jag sprang ner. Från dörren sa min egen röst: Ja.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Bajka na Dobranoc · Cz. 2: Mój Własny Głos Powiedział Tak #creepy #horror",
+    "description": "Zbiegłam na dół. Z drzwi mój własny głos powiedział: Tak.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Сказка на Ночь · Ч. 2: Мой Собственный Голос Сказал Да #creepy #horror",
+    "description": "Я сбежала вниз. От двери мой собственный голос сказал: Да.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Uyku Masalı · Böl. 2: Kendi Sesim Kapıdan Evet Dedi #creepy #horror",
+    "description": "Aşağı koştum. Kapıdan kendi sesim dedi ki: Evet.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "حكاية قبل النوم · ج2: صوتي أنا قال نعم من عند الباب #creepy #horror",
+    "description": "ركضت إلى الأسفل. ومن الباب قال صوتي أنا: نعم.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "寝る前のお話 第2話：玄関から私の声が「はい」と言った #creepy #horror",
+    "description": "私は階下へ走った。戸口から私自身の声が言った。「はい」。\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "잠자리 동화 2부: 문간에서 내 목소리가 네라고 했다 #creepy #horror",
+    "description": "아래로 뛰어갔다. 문간에서 내 목소리가 말했다. 네.\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "睡前故事 第2集：门口传来我自己的声音说：好 #creepy #horror",
+    "description": "我跑下楼。门口，我自己的声音说：好。\n\nWould you say yes? Tell me in the comments 👇\n📤 Send this to the friend who never opens the door at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Bedtime Story",
+  "part": 2,
+  "of": 2,
+  "episode": "My Own Voice Said Yes From the Doorway"
+ }
+}

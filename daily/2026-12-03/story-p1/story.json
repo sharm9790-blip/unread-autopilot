@@ -1,0 +1,247 @@
+{
+ "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "lock"
+ ],
+ "glitch": [
+  "father",
+  "shower"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "knocked"
+  },
+  {
+   "type": "sting",
+   "at": "father"
+  },
+  {
+   "type": "sting",
+   "at": "lock"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "knocked-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "lock-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Bedtime Story continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "HER STORY",
+   "CAME TRUE"
+  ],
+  "sub": "then someone knocked"
+ },
+ "question": "Would you open the door?",
+ "hook": {
+  "lines": [
+   "HER STORY",
+   "CAME TRUE"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door #creepy #horror",
+  "playlist": "scary",
+  "description": "My daughter told me a bedtime story. Then someone knocked, just like in the story. Downstairs, the lock turned.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "सोने की कहानी · भाग 1: बेटी बोली, पापा दरवाज़ा खोलते हैं #creepy #horror",
+    "description": "मेरी बेटी की सोने की कहानी आज रात सच हो गई।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "தூக்கக் கதை · பகுதி 1: அப்பா கதவைத் திறப்பார் என்றாள் #creepy #horror",
+    "description": "என் மகளின் தூக்கக் கதை இன்றிரவு உண்மையானது.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "నిద్ర కథ · పార్ట్ 1: నాన్న తలుపు తెరుస్తాడు అని చెప్పింది #creepy #horror",
+    "description": "నా కూతురు చెప్పిన నిద్ర కథ ఈ రాత్రి నిజమైంది.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "ঘুমপাড়ানি গল্প · পর্ব ১: মেয়ে বলল, বাবা দরজা খোলে #creepy #horror",
+    "description": "আমার মেয়ের ঘুমপাড়ানি গল্প আজ রাতে সত্যি হল।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "झोपेची गोष्ट · भाग 1: मुलगी म्हणाली, बाबा दार उघडतात #creepy #horror",
+    "description": "माझ्या मुलीची झोपेची गोष्ट आज रात्री खरी ठरली.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "سونے کی کہانی · حصہ 1: بیٹی بولی، ابو دروازہ کھولتے ہیں #creepy #horror",
+    "description": "میری بیٹی کی سونے کی کہانی آج رات سچ ہو گئی۔\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Bedtime Story · Pt 1: Sabi Niya, Binubuksan ng Tatay ang Pinto #creepy #horror",
+    "description": "Nagkatotoo ngayong gabi ang bedtime story ng anak ko.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Dongeng Tidur · Bag 1: Katanya, Sang Ayah Membuka Pintu #creepy #horror",
+    "description": "Dongeng tidur putriku jadi kenyataan malam ini.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Cerita Tidur · Bhg 1: Katanya, Si Ayah Membuka Pintu #creepy #horror",
+    "description": "Cerita tidur anak perempuan saya jadi kenyataan malam ini.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အိပ်ရာဝင်ပုံပြင် · အပိုင်း ၁: ဖေဖေက တံခါးဖွင့်တယ်တဲ့ #creepy #horror",
+    "description": "ကျွန်မသမီးရဲ့ အိပ်ရာဝင်ပုံပြင် ဒီည အမှန်ဖြစ်လာတယ်။\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "นิทานก่อนนอน · ตอน 1: ลูกบอกว่า พ่อเป็นคนเปิดประตู #creepy #horror",
+    "description": "นิทานก่อนนอนของลูกสาวกลายเป็นเรื่องจริงคืนนี้\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Chuyện Trước Giờ Ngủ · Tập 1: Con Nói: Bố Mở Cửa #creepy #horror",
+    "description": "Chuyện trước giờ ngủ của con gái tôi thành thật đêm nay.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Cuento de Dormir · Pt 1: Dijo: El Padre Abre la Puerta #creepy #horror",
+    "description": "El cuento de dormir de mi hija se hizo realidad esta noche.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "História de Dormir · Pt 1: Ela Disse: O Pai Abre a Porta #creepy #horror",
+    "description": "A história de dormir da minha filha virou realidade hoje.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Histoire du Soir · Pt 1 : Elle Dit : Le Père Ouvre la Porte #creepy #horror",
+    "description": "L'histoire du soir de ma fille est devenue vraie cette nuit.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Gutenachtgeschichte · Teil 1: Der Vater Öffnet die Tür #creepy #horror",
+    "description": "Die Gutenachtgeschichte meiner Tochter wurde heute wahr.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Favola della Buonanotte · Pt 1: Disse: Il Padre Apre la Porta #creepy #horror",
+    "description": "La favola della buonanotte di mia figlia si è avverata stanotte.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Voorleesverhaal · Deel 1: Ze Zei: De Vader Opent de Deur #creepy #horror",
+    "description": "Het voorleesverhaal van mijn dochter werd vannacht waar.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Godnattsaga · Del 1: Hon Sa: Pappa Öppnar Dörren #creepy #horror",
+    "description": "Min dotters godnattsaga blev sann i natt.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Bajka na Dobranoc · Cz. 1: Powiedziała: Ojciec Otwiera Drzwi #creepy #horror",
+    "description": "Bajka na dobranoc mojej córki spełniła się dziś w nocy.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Сказка на Ночь · Ч. 1: Она Сказала: Отец Открывает Дверь #creepy #horror",
+    "description": "Сказка на ночь моей дочери сбылась сегодня.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Uyku Masalı · Böl. 1: Dedi ki: Baba Kapıyı Açar #creepy #horror",
+    "description": "Kızımın uyku masalı bu gece gerçek oldu.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "حكاية قبل النوم · ج1: قالت: الأب يفتح الباب #creepy #horror",
+    "description": "تحققت حكاية ابنتي قبل النوم هذه الليلة.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "寝る前のお話 第1話：パパがドアを開けるの #creepy #horror",
+    "description": "娘の寝る前のお話が、今夜本当になった。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "잠자리 동화 1부: 아빠가 문을 열어요 #creepy #horror",
+    "description": "딸의 잠자리 동화가 오늘 밤 현실이 됐다.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "睡前故事 第1集：她说，爸爸会开门 #creepy #horror",
+    "description": "女儿的睡前故事今晚成真了。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend whose kid tells scary bedtime stories 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Bedtime Story",
+  "part": 1,
+  "of": 2,
+  "episode": "She Said: The Father Opens the Door"
+ }
+}
