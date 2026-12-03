@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-02 10:10 IST",
- "median_views": 195,
- "n": 40,
+ "updated": "2026-12-03 10:14 IST",
+ "median_views": 216,
+ "n": 38,
  "top": [
   {
    "title": "Mom Said Goodnight Twice. Mom Was Asleep Beside Me.",
-   "views": 1335,
-   "x_median": 6.8,
+   "views": 1336,
+   "x_median": 6.2,
    "published": "2026-11-22 12:30"
   },
   {
    "title": "My Son Drew a Door on His Wall. Last Night It Was Open.",
    "views": 1041,
-   "x_median": 5.3,
+   "x_median": 4.8,
    "published": "2026-11-19 16:30"
   },
   {
    "title": "Dog Warning · Pt 1: My Dog Stopped Growling at My Wife",
    "views": 1011,
-   "x_median": 5.2,
+   "x_median": 4.7,
    "published": "2026-11-22 18:00"
   },
   {
    "title": "Dog Warning · Pt 2: My Real Wife Shouted From the Street",
    "views": 1006,
-   "x_median": 5.2,
+   "x_median": 4.7,
    "published": "2026-11-22 19:30"
   },
   {
    "title": "Night Feed · Pt 2: My Baby Said: He Feeds Me Every Night.",
    "views": 976,
-   "x_median": 5.0,
+   "x_median": 4.5,
    "published": "2026-11-21 19:30"
   },
   {
    "title": "Grandma's Plate · Pt 2: Grandma Died in March. Dinner Is Still Served.",
-   "views": 880,
-   "x_median": 4.5,
+   "views": 881,
+   "x_median": 4.1,
    "published": "2026-11-19 19:30"
   }
  ],
  "bottom": [
   {
+   "title": "Fourth Chair · Pt 1: My Son Counts Four at Dinner. We're Three",
+   "views": 4,
+   "x_median": 0.0,
+   "published": "2026-11-30 18:00"
+  },
+  {
    "title": "Mirror Rule · Pt 2: My Reflection Said: I'm Taking Care of Her.",
    "views": 8,
    "x_median": 0.0,
    "published": "2026-11-28 19:30"
-  },
-  {
-   "title": "My Son Waves Goodnight to the Window. We're on the Fifth Floor.",
-   "views": 23,
-   "x_median": 0.1,
-   "published": "2026-11-18 16:30"
   },
   {
    "title": "The Parrot Whispered: That Isn't Me. Mom Was Asleep Beside Me.",
@@ -66,16 +66,16 @@
    "published": "2026-11-27 12:30"
   },
   {
-   "title": "Photo Album · Pt 2: Dad Can't See Me in Any Photo",
-   "views": 29,
-   "x_median": 0.1,
-   "published": "2026-11-18 19:30"
+   "title": "Ward 9 · Pt 1: Mom Is in a Coma. Someone Answers When I Talk.",
+   "views": 54,
+   "x_median": 0.2,
+   "published": "2026-11-25 18:00"
   },
   {
-   "title": "Mom Packs Two Tiffins. I'm an Only Child.",
-   "views": 43,
+   "title": "Terrace · Pt 1: Dadi Locked It. Wet Clothes Hang There.",
+   "views": 54,
    "x_median": 0.2,
-   "published": "2026-11-18 12:30"
+   "published": "2026-11-27 18:00"
   }
  ]
 }
