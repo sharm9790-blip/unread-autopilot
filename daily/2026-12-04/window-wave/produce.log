@@ -1,0 +1,139 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-04/window-wave/clip4_ai.jpg daily/2026-12-04/window-wave/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-04/window-wave/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-04/window-wave/clip5_ai.jpg daily/2026-12-04/window-wave/clip5.mp4 --move orbit --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_ai.depth.png); move orbit, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-04/window-wave/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-04/window-wave/clip6_photo.jpg daily/2026-12-04/window-wave/clip6.mp4 --move fall --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip6_photo.depth.png); move fall, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-04/window-wave/clip6.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-04/window-wave --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=45  spoken=27.7s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-04/window-wave
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5738a6841240] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5738a6840c00] Error muxing a packet
+[out#0/rawvideo @ 0x5738a6840c00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5738a6840c00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5738a6840c00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5738a6840c00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-04/window-wave
+done daily/2026-12-04/window-wave/short.mp4  29.5s  115 MB
+
+[vost#0:0/rawvideo @ 0x582c1249f1c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x582c125a84c0] Error muxing a packet
+[out#0/rawvideo @ 0x582c125a84c0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5837a6760b80] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x582c125a84c0] Terminating thread with return code -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5837a6760800] Error muxing a packet
+[out#0/rawvideo @ 0x5837a6760800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58677dffd380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58677e08dd40] Error muxing a packet
+[out#0/rawvideo @ 0x58677e08dd40] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5afc87489b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5afc87489800] Error muxing a packet
+[out#0/rawvideo @ 0x5afc87489800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5afc87489800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x58677e08dd40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5837a6760800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5f6f82614880] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f6f82614500] Error muxing a packet
+[out#0/rawvideo @ 0x5f6f82614500] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f6f82614500] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x60e30c3c9240] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x60e30c3c8c00] Error muxing a packet
+[out#0/rawvideo @ 0x60e30c3c8c00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x60e30c3c8c00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5837a6760800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5837a6760800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x582c125a84c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x582c125a84c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5afc87489800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5afc87489800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5f6f82614500] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f6f82614500] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x58677e08dd40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x58677e08dd40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x60e30c3c8c00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x60e30c3c8c00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-04/window-wave --publish-at 2026-12-09T12:30:00+05:30
+uploading 7%
+uploading 14%
+uploading 21%
+uploading 29%
+uploading 36%
+uploading 43%
+uploading 51%
+uploading 58%
+uploading 65%
+uploading 72%
+uploading 80%
+uploading 87%
+uploading 94%
+{
+ "id": "b2WTOZL7N1w",
+ "url": "https://youtube.com/shorts/b2WTOZL7N1w",
+ "privacy": "private",
+ "title": "My Daughter Waved From Our Window. She Was in the Car. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

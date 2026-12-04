@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small girl's silhouette waving from a lit upstairs window of a dark house at night, seen from a parked car, rain on the glass",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the small figure in the window slowly raises its hand and waves",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Riya buckled in the back seat of a car at night, looking up at the house, street light on her face from the side",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Riya slowly turns her head toward the window",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Papa in the driver seat of a parked car looking up through the windshield at a dark house, face in shadow, from behind",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Papa leans forward over the steering wheel",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "The lit upstairs window of the house with a thin pale hand pressed on the glass, curtain moving",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Riya whispering to Papa in the dark car, her small hand raised in a stop gesture, back partly to camera",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 425568,
+  "user": "stux",
+  "query": "dark window figures",
+  "tags": "cathedral, bristol, england, stained glass window, cloister, heinrich the eighth, gothic, art, building, church, architecture, figure, king, old, monastery, bishop's church, stained glass",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/cathedral-bristol-england-425568/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

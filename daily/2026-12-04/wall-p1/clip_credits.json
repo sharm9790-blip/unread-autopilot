@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 270793,
+  "user": "UrantiaBG",
+  "query": "dark wall bedroom",
+  "tags": "room, home, furniture, interior, sofa, table, chair, wall, house, indoors, design, bedroom, floor, decor, hut, winter, cabin, farm, rural, fantasy"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A child's bedroom wall in the dark with a faint hand-shaped bulge pushing out from inside the plaster, teal night light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A father holding his small son in a dark hallway, both facing a bare wall, seen from behind, pale light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the father slowly tightens his arms around the boy",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}
