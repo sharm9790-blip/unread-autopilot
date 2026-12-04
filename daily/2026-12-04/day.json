@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-04",
+ "order": [
+  "window-wave",
+  "wall-p1",
+  "wall-p2"
+ ],
+ "schedule": {
+  "window-wave": "2026-12-04T12:30:00+05:30",
+  "wall-p1": "2026-12-04T18:00:00+05:30",
+  "wall-p2": "2026-12-04T19:30:00+05:30"
+ },
+ "clips": {
+  "window-wave": [
+   {
+    "ai": "A small girl's silhouette waving from a lit upstairs window of a dark house at night, seen from a parked car, rain on the glass",
+    "key": true,
+    "motion": "the small figure in the window slowly raises its hand and waves",
+    "move": "dolly-in",
+    "fallback": "house window night"
+   },
+   {
+    "ai": "Riya buckled in the back seat of a car at night, looking up at the house, street light on her face from the side",
+    "motion": "Riya slowly turns her head toward the window",
+    "move": "pan-left",
+    "fallback": "child car night"
+   },
+   {
+    "ai": "Papa in the driver seat of a parked car looking up through the windshield at a dark house, face in shadow, from behind",
+    "motion": "Papa leans forward over the steering wheel",
+    "move": "rise",
+    "fallback": "man car night"
+   },
+   {
+    "ai": "The lit upstairs window of the house with a thin pale hand pressed on the glass, curtain moving",
+    "motion": "the pale hand slowly slides across the glass",
+    "move": "dolly-out",
+    "fallback": "window curtain dark"
+   },
+   {
+    "ai": "Riya whispering to Papa in the dark car, her small hand raised in a stop gesture, back partly to camera",
+    "motion": "Riya lifts her small hand toward Papa to stop him",
+    "move": "orbit",
+    "fallback": "child whispering dark"
+   },
+   {
+    "ai": "The house window now with many small hands waving behind the glass, a tall thin silhouette in the middle, teal glow",
+    "key": true,
+    "motion": "all the pale hands wave slowly together",
+    "move": "fall",
+    "fallback": "dark window figures"
+   }
+  ],
+  "wall-p1": [
+   "dark wall bedroom",
+   {
+    "ai": "A child's bedroom wall in the dark with a faint hand-shaped bulge pushing out from inside the plaster, teal night light",
+    "move": "dolly-in",
+    "fallback": "wall plaster dark"
+   },
+   {
+    "ai": "A father holding his small son in a dark hallway, both facing a bare wall, seen from behind, pale light",
+    "motion": "the father slowly tightens his arms around the boy",
+    "fallback": "father child dark"
+   }
+  ],
+  "wall-p2": [
+   "wall crack dark",
+   {
+    "ai": "A broken plaster wall in a dark room with a small child's bed inside the hollow, blanket rumpled and faintly glowing, teal light",
+    "move": "dolly-in",
+    "fallback": "old bed dark room"
+   },
+   {
+    "ai": "A small boy smiling in his father's arms in a dark room, his small hand raised to knock on the father's chest, face half in shadow",
+    "motion": "the boy's small hand slowly knocks on the chest",
+    "fallback": "child smiling dark"
+   }
+  ]
+ }
+}

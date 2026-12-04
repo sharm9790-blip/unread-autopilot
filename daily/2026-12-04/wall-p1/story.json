@@ -1,0 +1,257 @@
+{
+ "title": "Wall Knocks · Pt 1: Dadi Said Never Answer the Wall",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "knocked"
+ ],
+ "glitch": [
+  "answered",
+  "arms"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "knocked"
+  },
+  {
+   "type": "buzz",
+   "at": "answered"
+  },
+  {
+   "type": "sting",
+   "at": "arms"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "knocked-0.2"
+  },
+  {
+   "type": "card",
+   "start": "answered-0.2",
+   "avatar": "!",
+   "title": "The Wall · Knock",
+   "lines": [
+    "Papa, let me out.",
+    "(in your son's voice)"
+   ]
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "arms-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Wall Knocks continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T ANSWER",
+   "THE WALL"
+  ],
+  "sub": "it knocks in your son's voice"
+ },
+ "question": "Would you knock back?",
+ "hook": {
+  "lines": [
+   "DON'T ANSWER",
+   "THE WALL"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Wall Knocks · Pt 1: Dadi Said Never Answer the Wall #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi said never answer when the wall knocks. Tonight it knocked in my son's voice, while he was in my arms.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "दीवार की दस्तक · भाग 1: दादी बोलीं, दीवार को जवाब मत देना #creepy #horror",
+    "description": "दादी कहती थीं कि दीवार खटखटाए तो जवाब मत दो। आज वह मेरे बेटे की आवाज़ में खटखटाई।\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "சுவர் தட்டல் · பகுதி 1: சுவருக்குப் பதில் சொல்லாதே என்றாள் பாட்டி #creepy #horror",
+    "description": "சுவர் தட்டினால் பதில் சொல்லாதே என்றாள் பாட்டி. இன்று என் மகன் குரலில் தட்டியது.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "గోడ తట్టడం · పార్ట్ 1: గోడకు బదులివ్వద్దు అని నానమ్మ చెప్పింది #creepy #horror",
+    "description": "గోడ తట్టితే బదులివ్వద్దని నానమ్మ చెప్పింది. ఈ రాత్రి నా కొడుకు గొంతుతో తట్టింది.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "দেয়ালের টোকা · পর্ব ১: ঠাকুমা বললেন, দেয়ালকে সাড়া দিও না #creepy #horror",
+    "description": "ঠাকুমা বলতেন দেয়াল টোকা দিলে সাড়া দিও না। আজ রাতে সেটা আমার ছেলের গলায় টোকা দিল।\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "भिंतीची ठकठक · भाग १: आजी म्हणाली, भिंतीला उत्तर देऊ नकोस #creepy #horror",
+    "description": "भिंत ठोठावली तर उत्तर देऊ नको, असे आजी म्हणायची. आज ती माझ्या मुलाच्या आवाजात ठोठावली.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "دیوار کی دستک · حصہ 1: دادی نے کہا، دیوار کو جواب مت دینا #creepy #horror",
+    "description": "دادی کہتی تھیں دیوار کھٹکھٹائے تو جواب مت دو۔ آج وہ میرے بیٹے کی آواز میں کھٹکی۔\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Katok sa Dingding · Bahagi 1: Sabi ni Lola, Huwag Sagutin ang Pader #creepy #horror",
+    "description": "Sabi ni Lola, huwag sagutin ang katok ng pader. Ngayong gabi, boses ng anak ko ang kumatok.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Ketukan Dinding · Bagian 1: Nenek Bilang, Jangan Jawab Dinding #creepy #horror",
+    "description": "Kata nenek, jangan jawab kalau dinding mengetuk. Malam ini ia mengetuk dengan suara anakku.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Ketukan Dinding · Bahagian 1: Nenek Kata, Jangan Jawab Dinding #creepy #horror",
+    "description": "Kata nenek, jangan jawab bila dinding mengetuk. Malam ini ia mengetuk dengan suara anak saya.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "နံရံခေါက်သံ · အပိုင်း ၁: အဖွား ပြောတယ် နံရံကို မဖြေနဲ့ #creepy #horror",
+    "description": "နံရံခေါက်ရင် မဖြေနဲ့လို့ အဖွားပြောတယ်။ ဒီည ကျွန်တော့်သားအသံနဲ့ ခေါက်တယ်။\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "เสียงเคาะผนัง · ตอนที่ 1: ย่าบอกว่าอย่าตอบผนัง #creepy #horror",
+    "description": "ย่าบอกว่าถ้าผนังเคาะอย่าตอบ คืนนี้มันเคาะด้วยเสียงลูกชายฉัน\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tiếng Gõ Tường · Tập 1: Bà Dặn Đừng Trả Lời Bức Tường #creepy #horror",
+    "description": "Bà dặn tường gõ thì đừng trả lời. Đêm nay nó gõ bằng giọng con trai tôi.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Golpes en la Pared · Pt 1: La Abuela Dijo: No Contestes a la Pared #creepy #horror",
+    "description": "La abuela decía que no contestara si la pared golpeaba. Esta noche golpeó con la voz de mi hijo.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Batidas na Parede · Pt 1: Vovó Disse: Não Responda à Parede #creepy #horror",
+    "description": "Vovó dizia para não responder se a parede batesse. Hoje ela bateu com a voz do meu filho.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Coups au Mur · Pt 1 : Mamie Dit : Ne Réponds Pas au Mur #creepy #horror",
+    "description": "Mamie disait de ne pas répondre si le mur cognait. Ce soir il a cogné avec la voix de mon fils.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Klopfen an der Wand · Teil 1: Oma Sagte: Antworte der Wand Nie #creepy #horror",
+    "description": "Oma sagte, antworte nie, wenn die Wand klopft. Heute klopfte sie mit der Stimme meines Sohnes.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Colpi dal Muro · Pt 1: La Nonna Disse: Non Rispondere al Muro #creepy #horror",
+    "description": "La nonna diceva di non rispondere se il muro bussa. Stanotte ha bussato con la voce di mio figlio.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Kloppen op de Muur · Deel 1: Oma Zei: Antwoord de Muur Nooit #creepy #horror",
+    "description": "Oma zei: antwoord niet als de muur klopt. Vannacht klopte hij met de stem van mijn zoon.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Knackningar i Väggen · Del 1: Farmor Sa: Svara Aldrig Väggen #creepy #horror",
+    "description": "Farmor sa att man aldrig ska svara när väggen knackar. I natt knackade den med min sons röst.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Pukanie w Ścianę · Cz. 1: Babcia Mówiła: Nie Odpowiadaj Ścianie #creepy #horror",
+    "description": "Babcia mówiła, żeby nie odpowiadać, gdy ściana puka. Dziś zapukała głosem mojego syna.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Стук в Стену · Ч. 1: Бабушка Сказала: Не Отвечай Стене #creepy #horror",
+    "description": "Бабушка говорила не отвечать, если стена стучит. Сегодня она постучала голосом моего сына.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Duvardaki Vuruşlar · Böl. 1: Babaanne Dedi: Duvara Cevap Verme #creepy #horror",
+    "description": "Babaannem duvar vurursa cevap verme derdi. Bu gece oğlumun sesiyle vurdu.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "طرقات الجدار · الجزء 1: قالت جدتي: لا تجب الجدار #creepy #horror",
+    "description": "قالت جدتي لا تجب إذا طرق الجدار. الليلة طرق بصوت ابني.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "壁のノック · 第1話：祖母は言った、壁に答えるな #creepy #horror",
+    "description": "祖母は壁が叩いても答えるなと言った。今夜、息子の声で叩いた。\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "벽 두드리는 소리 · 1부: 할머니는 벽에 대답하지 말라 했다 #creepy #horror",
+    "description": "할머니는 벽이 두드려도 대답하지 말라고 했다. 오늘 밤 아들 목소리로 두드렸다.\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "敲墙声 · 第1集：奶奶说，别回应那面墙 #creepy #horror",
+    "description": "奶奶说墙在敲的时候别回应。今晚它用我儿子的声音敲了。\n\nWould you knock back? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks to the walls 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Wall Knocks",
+  "part": 1,
+  "of": 2,
+  "episode": "Dadi Said Never Answer the Wall"
+ }
+}

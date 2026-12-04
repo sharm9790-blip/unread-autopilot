@@ -1,0 +1,285 @@
+{
+ "title": "My Daughter Waved From Our Window. She Was in the Car.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "slower"
+ ],
+ "glitch": [
+  "waved#2",
+  "counts"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "buckled"
+  },
+  {
+   "type": "sting",
+   "at": "waved#2"
+  },
+  {
+   "type": "sting",
+   "at": "counts"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "buckled-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "looked-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "again-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "dont-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "counts-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE COUNTS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "THE ONES",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "WHO WAVE.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you wave back?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SHE WAVED",
+   "FROM THE WINDOW"
+  ],
+  "sub": "she was in the car with me"
+ },
+ "question": "Wave back or drive?",
+ "hook": {
+  "lines": [
+   "SHE WAVED",
+   "FROM THE WINDOW"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter Waved From Our Window. She Was in the Car. #creepy #horror",
+  "playlist": "scary",
+  "description": "My daughter waved from the window, but she was buckled in beside me. Then the window waved again.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "मेरी बेटी ने खिड़की से हाथ हिलाया। वह मेरे साथ कार में थी #creepy #horror",
+    "description": "मेरी बेटी खिड़की से हाथ हिला रही थी, जबकि वह मेरे बगल में बैठी थी।\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "என் மகள் ஜன்னலிலிருந்து கை அசைத்தாள். அவள் என்னுடன் காரில் இருந்தாள் #creepy #horror",
+    "description": "என் மகள் என் அருகில் காரில் இருக்கையில் ஜன்னலிலிருந்து கை அசைத்தாள்.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "నా కూతురు కిటికీ నుంచి చేయి ఊపింది. ఆమె నాతో కారులో ఉంది #creepy #horror",
+    "description": "నా కూతురు నా పక్కనే కారులో ఉండగా కిటికీ నుంచి చేయి ఊపింది.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "আমার মেয়ে জানালা থেকে হাত নাড়ল। সে আমার সঙ্গে গাড়িতে ছিল #creepy #horror",
+    "description": "আমার মেয়ে পাশে গাড়িতে বসে থাকা অবস্থায় জানালা থেকে হাত নাড়ল।\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "माझ्या मुलीने खिडकीतून हात हलवला. ती माझ्यासोबत गाडीत होती #creepy #horror",
+    "description": "माझी मुलगी शेजारी गाडीत बसलेली असताना खिडकीतून हात हलवत होती.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "میری بیٹی نے کھڑکی سے ہاتھ ہلایا۔ وہ میرے ساتھ گاڑی میں تھی #creepy #horror",
+    "description": "میری بیٹی میرے برابر گاڑی میں بیٹھی تھی اور کھڑکی سے ہاتھ ہلا رہی تھی۔\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Kumaway ang Anak Ko sa Bintana. Kasama Ko Siya sa Kotse #creepy #horror",
+    "description": "Kumaway ang anak ko sa bintana habang nakaupo siya sa tabi ko sa kotse.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Putriku Melambai dari Jendela. Dia Bersamaku di Mobil #creepy #horror",
+    "description": "Putriku melambai dari jendela, padahal dia duduk di sampingku di mobil.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anak Perempuan Saya Melambai dari Tingkap. Dia di Dalam Kereta #creepy #horror",
+    "description": "Anak saya melambai dari tingkap, padahal dia duduk di sebelah saya dalam kereta.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကျွန်တော့်သမီး ပြတင်းပေါက်က လက်ပြတယ်။ သူက ကားထဲမှာ ကျွန်တော့်နားမှာ #creepy #horror",
+    "description": "သမီးက ကျွန်တော့်ဘေးက ကားထဲမှာ ထိုင်နေပေမဲ့ ပြတင်းပေါက်က လက်ပြနေတယ်။\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาวโบกมือจากหน้าต่าง แต่เธออยู่ในรถกับฉัน #creepy #horror",
+    "description": "ลูกสาวโบกมือจากหน้าต่าง ทั้งที่เธอนั่งอยู่ข้างฉันในรถ\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Con Gái Vẫy Tay Từ Cửa Sổ. Con Đang Ngồi Cạnh Tôi Trong Xe #creepy #horror",
+    "description": "Con gái tôi vẫy tay từ cửa sổ, dù con đang ngồi cạnh tôi trong xe.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Hija Saludó Desde la Ventana. Iba en el Coche Conmigo #creepy #horror",
+    "description": "Mi hija saludó desde la ventana, aunque iba sentada a mi lado en el coche.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Filha Acenou da Janela. Ela Estava no Carro Comigo #creepy #horror",
+    "description": "Minha filha acenou da janela, embora estivesse sentada ao meu lado no carro.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Fille a Fait Signe à la Fenêtre. Elle Était dans la Voiture #creepy #horror",
+    "description": "Ma fille m'a fait signe à la fenêtre, alors qu'elle était assise près de moi en voiture.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Tochter Winkte vom Fenster. Sie Saß Neben Mir im Auto #creepy #horror",
+    "description": "Meine Tochter winkte vom Fenster, obwohl sie neben mir im Auto saß.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Figlia Salutava dalla Finestra. Era in Auto con Me #creepy #horror",
+    "description": "Mia figlia salutava dalla finestra, anche se era seduta accanto a me in auto.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Dochter Zwaaide Vanaf het Raam. Ze Zat Bij Me in de Auto #creepy #horror",
+    "description": "Mijn dochter zwaaide vanaf het raam, terwijl ze naast me in de auto zat.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotter Vinkade från Fönstret. Hon Satt i Bilen med Mig #creepy #horror",
+    "description": "Min dotter vinkade från fönstret, fast hon satt bredvid mig i bilen.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Moja Córka Pomachała z Okna. Siedziała ze Mną w Samochodzie #creepy #horror",
+    "description": "Moja córka pomachała z okna, choć siedziała obok mnie w samochodzie.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Дочь Помахала из Окна. Она Сидела Рядом со Мной в Машине #creepy #horror",
+    "description": "Дочь помахала из окна, хотя сидела рядом со мной в машине.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızım Pencereden El Salladı. Benimle Arabadaydı #creepy #horror",
+    "description": "Kızım pencereden el salladı, oysa yanımda arabada oturuyordu.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "ابنتي لوّحت من النافذة. كانت معي في السيارة #creepy #horror",
+    "description": "لوّحت ابنتي من النافذة، مع أنها كانت تجلس بجانبي في السيارة.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘が窓から手を振った。娘は私と車の中にいた #creepy #horror",
+    "description": "娘は私の隣の車内にいたのに、窓から手を振っていた。\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸이 창문에서 손을 흔들었다. 딸은 나와 차 안에 있었다 #creepy #horror",
+    "description": "딸은 내 옆 차 안에 앉아 있었는데 창문에서 손을 흔들었다.\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿在窗边向我挥手。她明明和我坐在车里 #creepy #horror",
+    "description": "女儿在窗边向我挥手，可她明明就坐在我旁边的车里。\n\nWave back or drive? Tell me in the comments 👇\n📤 Send this to the friend who drives with their kid at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Riya: girl, 7, two short braids, yellow nightdress. Papa: Indian man, 36, short black hair, grey t-shirt, face in shadow."
+}

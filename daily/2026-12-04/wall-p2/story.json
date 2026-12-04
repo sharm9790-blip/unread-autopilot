@@ -1,0 +1,248 @@
+{
+ "title": "Wall Knocks · Pt 2: My Son Knocked on My Chest. Three Times.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "plaster"
+ ],
+ "glitch": [
+  "wrong",
+  "three"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "inside"
+  },
+  {
+   "type": "sting",
+   "at": "wrong"
+  },
+  {
+   "type": "sting",
+   "at": "three"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "inside-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiled-0.2"
+  },
+  {
+   "type": "title",
+   "start": "three-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "HE KNOCKED",
+     "at": "three-0.1",
+     "delay": 0
+    },
+    {
+     "text": "FROM INSIDE",
+     "at": "three-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "MY CHEST.",
+     "at": "three-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER KNOCK",
+   "BACK"
+  ],
+  "sub": "the wall was only the door"
+ },
+ "question": "Would you put him down?",
+ "hook": {
+  "lines": [
+   "NEVER KNOCK",
+   "BACK"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Wall Knocks · Pt 2: My Son Knocked on My Chest. Three Times. #creepy #horror",
+  "playlist": "scary",
+  "description": "I broke the wall open and found a small warm bed. My son said I carried the wrong one. Then he knocked on my chest.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "दीवार की दस्तक · भाग 2: मेरे बेटे ने मेरी छाती खटखटाई #creepy #horror",
+    "description": "मैंने दीवार तोड़ी। अंदर एक छोटा, गर्म बिस्तर था।\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "சுவர் தட்டல் · பகுதி 2: என் மகன் என் மார்பைத் தட்டினான் #creepy #horror",
+    "description": "சுவரை உடைத்தேன். உள்ளே ஒரு சிறிய, சூடான படுக்கை இருந்தது.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "గోడ తట్టడం · పార్ట్ 2: నా కొడుకు నా గుండెను తట్టాడు #creepy #horror",
+    "description": "గోడను పగలగొట్టాను. లోపల ఒక చిన్న, వెచ్చని పడక ఉంది.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "দেয়ালের টোকা · পর্ব ২: আমার ছেলে আমার বুকে টোকা দিল #creepy #horror",
+    "description": "আমি দেয়াল ভাঙলাম। ভেতরে একটা ছোট, গরম বিছানা ছিল।\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "भिंतीची ठकठक · भाग २: माझ्या मुलाने माझ्या छातीवर ठोठावले #creepy #horror",
+    "description": "मी भिंत फोडली. आत एक लहान, उबदार अंथरूण होते.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "دیوار کی دستک · حصہ 2: میرے بیٹے نے میرا سینہ کھٹکھٹایا #creepy #horror",
+    "description": "میں نے دیوار توڑی۔ اندر ایک چھوٹا، گرم بستر تھا۔\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Katok sa Dingding · Bahagi 2: Kinatok ng Anak Ko ang Dibdib Ko #creepy #horror",
+    "description": "Binasag ko ang pader. Sa loob, may maliit at maiinit na kama.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Ketukan Dinding · Bagian 2: Anakku Mengetuk Dadaku #creepy #horror",
+    "description": "Kubongkar dindingnya. Di dalam ada tempat tidur kecil yang hangat.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Ketukan Dinding · Bahagian 2: Anak Saya Mengetuk Dada Saya #creepy #horror",
+    "description": "Saya pecahkan dinding itu. Di dalam ada katil kecil yang hangat.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "နံရံခေါက်သံ · အပိုင်း ၂: သားက ကျွန်တော့်ရင်ဘတ်ကို ခေါက်တယ် #creepy #horror",
+    "description": "နံရံကို ဖျက်လိုက်တယ်။ အထဲမှာ ငယ်ငယ်လေး နွေးနေတဲ့ အိပ်ရာတစ်ခု ရှိတယ်။\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "เสียงเคาะผนัง · ตอนที่ 2: ลูกชายเคาะที่อกฉัน #creepy #horror",
+    "description": "ฉันทุบผนังออก ข้างในมีเตียงเล็กๆ ที่ยังอุ่นอยู่\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tiếng Gõ Tường · Tập 2: Con Trai Gõ Vào Ngực Tôi #creepy #horror",
+    "description": "Tôi đập bức tường ra. Bên trong có một chiếc giường nhỏ còn ấm.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Golpes en la Pared · Pt 2: Mi Hijo Golpeó Mi Pecho #creepy #horror",
+    "description": "Rompí la pared. Dentro había una cama pequeña, todavía tibia.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Batidas na Parede · Pt 2: Meu Filho Bateu no Meu Peito #creepy #horror",
+    "description": "Quebrei a parede. Dentro havia uma caminha ainda quente.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Coups au Mur · Pt 2 : Mon Fils a Frappé sur Ma Poitrine #creepy #horror",
+    "description": "J'ai cassé le mur. Dedans, il y avait un petit lit encore chaud.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Klopfen an der Wand · Teil 2: Mein Sohn Klopfte auf Meine Brust #creepy #horror",
+    "description": "Ich brach die Wand auf. Darin stand ein kleines, warmes Bett.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Colpi dal Muro · Pt 2: Mio Figlio Bussò sul Mio Petto #creepy #horror",
+    "description": "Ho rotto il muro. Dentro c'era un lettino ancora caldo.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Kloppen op de Muur · Deel 2: Mijn Zoon Klopte op Mijn Borst #creepy #horror",
+    "description": "Ik brak de muur open. Erin stond een klein, warm bedje.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Knackningar i Väggen · Del 2: Min Son Knackade på Mitt Bröst #creepy #horror",
+    "description": "Jag bröt upp väggen. Där inne låg en liten, varm säng.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Pukanie w Ścianę · Cz. 2: Mój Syn Zapukał w Moją Pierś #creepy #horror",
+    "description": "Rozkułem ścianę. W środku było małe, ciepłe łóżko.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Стук в Стену · Ч. 2: Сын Постучал Мне в Грудь #creepy #horror",
+    "description": "Я разломал стену. Внутри стояла маленькая тёплая кроватка.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Duvardaki Vuruşlar · Böl. 2: Oğlum Göğsüme Vurdu #creepy #horror",
+    "description": "Duvarı kırdım. İçinde küçük, sıcak bir yatak vardı.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "طرقات الجدار · الجزء 2: ابني طرق على صدري #creepy #horror",
+    "description": "كسرت الجدار. في الداخل كان هناك سرير صغير دافئ.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "壁のノック · 第2話：息子が私の胸を叩いた #creepy #horror",
+    "description": "壁を壊した。中には小さな温かいベッドがあった。\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "벽 두드리는 소리 · 2부: 아들이 내 가슴을 두드렸다 #creepy #horror",
+    "description": "벽을 부쉈다. 안에는 작고 따뜻한 침대가 있었다.\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "敲墙声 · 第2集：儿子敲了敲我的胸口 #creepy #horror",
+    "description": "我砸开了墙。里面有一张小小的、还温热的床。\n\nWould you put him down? Tell me in the comments 👇\n📤 Send this to the friend who carries their kid to bed 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Wall Knocks",
+  "part": 2,
+  "of": 2,
+  "episode": "My Son Knocked on My Chest. Three Times"
+ }
+}
