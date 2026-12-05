@@ -1,14 +1,14 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-10",
  "order": [
   "forehead-hand",
   "stair-p1",
   "stair-p2"
  ],
  "schedule": {
-  "forehead-hand": "2026-12-05T12:30:00+05:30",
-  "stair-p1": "2026-12-05T18:00:00+05:30",
-  "stair-p2": "2026-12-05T19:30:00+05:30"
+  "forehead-hand": "2026-12-10T12:30:00+05:30",
+  "stair-p1": "2026-12-10T18:00:00+05:30",
+  "stair-p2": "2026-12-10T19:30:00+05:30"
  },
  "clips": {
   "forehead-hand": [
@@ -77,5 +77,6 @@
     "fallback": "dark figure staircase"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-05"
 }

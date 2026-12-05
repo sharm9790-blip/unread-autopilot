@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 347462,
+  "user": "MoonpetalMedia",
+  "query": "dark staircase night",
+  "tags": "ethereal, woman, moonlight, moon, night, garden, flowers, staircase, dreamy, feminine, soft light, blue tones, serene, calm, glowing, fantasy, celestial, stars, magical, romantic, aesthetic, peaceful, nature, mist, fireflies, ai generated"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A dark wooden staircase in an old house with a woman's bare foot on the fifth step, seen from below, teal night light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small boy on the upstairs landing shaking his head, gripping the banister, a smiling woman in a saree standing on the stairs below, in shadow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the boy slowly shakes his head as the woman tilts hers",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

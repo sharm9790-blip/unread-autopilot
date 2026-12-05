@@ -1580,5 +1580,84 @@
     "at": "06:19"
    }
   ]
+ },
+ "2026-12-05": {
+  "usd": 0.867,
+  "items": [
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:10"
+   },
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:10"
+   },
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:10"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:10"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:11"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:11"
+   },
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:11"
+   },
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:11"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:11"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:11"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:11"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:11"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:12"
+   },
+   {
+    "what": "refund image",
+    "usd": -0.009
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:14"
+   }
+  ]
  }
 }

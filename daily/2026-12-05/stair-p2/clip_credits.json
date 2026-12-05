@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 186965,
+  "user": "redzy",
+  "query": "dark stairs flashlight",
+  "tags": "stairs, path, trees, leaves, autumn, fall, rain, stones, nature"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A hollow space under a wooden stair lit by a torch beam, a woman folded inside with wide open eyes, saree, teal shadows",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A man on the staircase from behind, a smiling woman in a saree standing close behind him in the dark, her face half lit",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the smiling woman slowly leans toward the man's shoulder",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

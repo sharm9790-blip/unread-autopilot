@@ -1,0 +1,53 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A cool pale hand resting on the forehead of a young woman asleep in a dark bedroom, close-up, teal moonlight through curtains",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the pale fingers slowly stroke the sleeping woman's hair",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera lying in bed with eyes squeezed shut, a dark shape of an arm reaching from the edge of the frame, warm lamp glow",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Meera's eyelids tighten as the shadow arm moves over her",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera's phone glowing on the nightstand showing an incoming call from Mom, dark room, amber light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the phone screen flickers and brightens",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "id": 10579154,
+  "user": "realtor-go",
+  "query": "phone call dark room",
+  "tags": "real estate agent, businesswoman, phone call, office, laptop, smile, professional, desk, customer service, business, notebook, coffee cup, keys, property sale, houseplant, talking on phone",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/real-estate-agent-businesswoman-10579154/",
+  "fallback": "fal: image flagged by fal safety checker",
+  "usd": 0
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Meera lying very still, eyes shut, her shoulder shadowed by a tall dark figure bending over the bed, face hidden",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 7911525,
+  "user": "tuanarch87",
+  "query": "dark ceiling bedroom",
+  "tags": "bed, kid's bedroom, children bedroom, art, wardrobe, ceiling, stars, ceiling lights",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/bed-kids-bedroom-children-bedroom-7911525/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.87, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}
