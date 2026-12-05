@@ -1,0 +1,248 @@
+{
+ "title": "Fifth Stair · Pt 2: My Real Wife Was Under the Stair",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "torch"
+ ],
+ "glitch": [
+  "first",
+  "creaked"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "folded"
+  },
+  {
+   "type": "sting",
+   "at": "first"
+  },
+  {
+   "type": "sting",
+   "at": "creaked"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "folded-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiling-0.2"
+  },
+  {
+   "type": "title",
+   "start": "creaked-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "THE STAIR",
+     "at": "creaked-0.1",
+     "delay": 0
+    },
+    {
+     "text": "CREAKED",
+     "at": "creaked-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "UNDER ME.",
+     "at": "creaked-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SKIP THE",
+   "FIFTH STAIR"
+  ],
+  "sub": "someone is already under it"
+ },
+ "question": "Would you look under it?",
+ "hook": {
+  "lines": [
+   "SKIP THE",
+   "FIFTH STAIR"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Fifth Stair · Pt 2: My Real Wife Was Under the Stair #creepy #horror",
+  "playlist": "scary",
+  "description": "I looked under the fifth stair and found my real wife, whispering sorry. Then the smiling one spoke behind me.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पाँचवीं सीढ़ी · भाग 2: असली पत्नी सीढ़ी के नीचे थी #creepy #horror",
+    "description": "पाँचवीं सीढ़ी के नीचे मेरी असली पत्नी माफ़ी फुसफुसा रही थी।\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "ஐந்தாம் படி · பகுதி 2: உண்மையான மனைவி படிக்கு அடியில் #creepy #horror",
+    "description": "ஐந்தாம் படிக்கு அடியில் என் உண்மையான மனைவி மன்னிப்பு கேட்டு முணுமுணுத்தாள்.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "ఐదో మెట్టు · పార్ట్ 2: అసలైన భార్య మెట్టు కింద ఉంది #creepy #horror",
+    "description": "ఐదో మెట్టు కింద నా అసలైన భార్య క్షమించమని గుసగుసలాడింది.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "পঞ্চম সিঁড়ি · পর্ব ২: আসল স্ত্রী সিঁড়ির নিচে ছিল #creepy #horror",
+    "description": "পঞ্চম সিঁড়ির নিচে আমার আসল স্ত্রী ফিসফিস করে ক্ষমা চাইছিল।\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पाचवी पायरी · भाग २: खरी बायको पायरीखाली होती #creepy #horror",
+    "description": "पाचव्या पायरीखाली माझी खरी बायको माफी मागत कुजबुजत होती.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "پانچویں سیڑھی · حصہ 2: اصل بیوی سیڑھی کے نیچے تھی #creepy #horror",
+    "description": "پانچویں سیڑھی کے نیچے میری اصل بیوی معافی کی سرگوشی کر رہی تھی۔\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Fifth Stair · Pt 2: Ang Tunay Kong Asawa ay Nasa Ilalim #creepy #horror",
+    "description": "Sa ilalim ng ikalimang baitang, bumubulong ng sorry ang tunay kong asawa.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Anak Tangga Kelima · Bag 2: Istri Asliku di Bawah Tangga #creepy #horror",
+    "description": "Di bawah anak tangga kelima, istri asliku berbisik minta maaf.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anak Tangga Kelima · Bhg 2: Isteri Sebenar Ada di Bawah #creepy #horror",
+    "description": "Di bawah anak tangga kelima, isteri sebenar saya berbisik maaf.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ငါးထပ်မြောက်လှေကား · အပိုင်း ၂: ဇနီးအစစ်က လှေကားအောက်မှာ #creepy #horror",
+    "description": "ငါးထပ်မြောက်လှေကားအောက်မှာ ကျွန်တော့်ဇနီးအစစ်က တောင်းပန်စကား ခပ်တိုးတိုးပြောနေတယ်။\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "บันไดขั้นที่ห้า · ตอน 2: ภรรยาตัวจริงอยู่ใต้บันได #creepy #horror",
+    "description": "ใต้บันไดขั้นที่ห้า ภรรยาตัวจริงของผมกระซิบขอโทษ\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Bậc Thang Thứ Năm · P2: Vợ Thật Nằm Dưới Bậc Thang #creepy #horror",
+    "description": "Dưới bậc thang thứ năm, vợ thật của tôi thì thầm xin lỗi.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Quinto Escalón · Pt 2: Mi Esposa Real Estaba Debajo #creepy #horror",
+    "description": "Bajo el quinto escalón, mi esposa real susurraba perdón.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Quinto Degrau · Pt 2: Minha Esposa de Verdade Estava Embaixo #creepy #horror",
+    "description": "Embaixo do quinto degrau, minha esposa de verdade sussurrava desculpa.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Cinquième Marche · Pt 2: Ma Vraie Femme Était Dessous #creepy #horror",
+    "description": "Sous la cinquième marche, ma vraie femme chuchotait pardon.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Fünfte Stufe · Teil 2: Meine Echte Frau War Darunter #creepy #horror",
+    "description": "Unter der fünften Stufe flüsterte meine echte Frau Entschuldigung.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Quinto Gradino · Pt 2: La Mia Vera Moglie Era Sotto #creepy #horror",
+    "description": "Sotto il quinto gradino, la mia vera moglie sussurrava scusa.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Vijfde Trede · Deel 2: Mijn Echte Vrouw Zat Eronder #creepy #horror",
+    "description": "Onder de vijfde trede fluisterde mijn echte vrouw sorry.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Femte Trappsteget · Del 2: Min Riktiga Fru Låg Under #creepy #horror",
+    "description": "Under femte trappsteget viskade min riktiga fru förlåt.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Piąty Stopień · Cz. 2: Prawdziwa Żona Była Pod Spodem #creepy #horror",
+    "description": "Pod piątym stopniem moja prawdziwa żona szeptała przepraszam.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Пятая Ступенька · Ч. 2: Настоящая Жена Была Под Ней #creepy #horror",
+    "description": "Под пятой ступенькой моя настоящая жена шептала прости.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Beşinci Basamak · Bölüm 2: Gerçek Karım Basamağın Altındaydı #creepy #horror",
+    "description": "Beşinci basamağın altında gerçek karım özür fısıldıyordu.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "الدرجة الخامسة · ج2: زوجتي الحقيقية كانت تحتها #creepy #horror",
+    "description": "تحت الدرجة الخامسة كانت زوجتي الحقيقية تهمس بالاعتذار.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "5段目の階段 Pt2:本物の妻は階段の下にいた #creepy #horror",
+    "description": "5段目の下で、本物の妻がごめんと囁いていた。\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "다섯 번째 계단 Pt 2: 진짜 아내는 계단 밑에 있었다 #creepy #horror",
+    "description": "다섯 번째 계단 밑에서 진짜 아내가 미안하다고 속삭였다.\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "第五级台阶 Pt 2:真正的妻子在台阶下面 #creepy #horror",
+    "description": "第五级台阶下面,我真正的妻子在低声说对不起。\n\nWould you look under it? Tell me in the comments 👇\n📤 Send this to the friend who never looks under the stairs 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Fifth Stair",
+  "part": 2,
+  "of": 2,
+  "episode": "My Real Wife Was Under the Stair"
+ }
+}

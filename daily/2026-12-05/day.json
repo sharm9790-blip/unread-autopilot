@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-05",
+ "order": [
+  "forehead-hand",
+  "stair-p1",
+  "stair-p2"
+ ],
+ "schedule": {
+  "forehead-hand": "2026-12-05T12:30:00+05:30",
+  "stair-p1": "2026-12-05T18:00:00+05:30",
+  "stair-p2": "2026-12-05T19:30:00+05:30"
+ },
+ "clips": {
+  "forehead-hand": [
+   {
+    "ai": "A cool pale hand resting on the forehead of a young woman asleep in a dark bedroom, close-up, teal moonlight through curtains",
+    "key": true,
+    "motion": "the pale fingers slowly stroke the sleeping woman's hair",
+    "move": "dolly-in",
+    "fallback": "bedroom night sleeping"
+   },
+   {
+    "ai": "Meera lying in bed with eyes squeezed shut, a dark shape of an arm reaching from the edge of the frame, warm lamp glow",
+    "motion": "Meera's eyelids tighten as the shadow arm moves over her",
+    "move": "pan-left",
+    "fallback": "woman bed dark"
+   },
+   {
+    "ai": "Meera's phone glowing on the nightstand showing an incoming call from Mom, dark room, amber light",
+    "motion": "the phone screen flickers and brightens",
+    "move": "rise",
+    "fallback": "phone ringing night"
+   },
+   {
+    "ai": "Mom's tired face on a video call screen on a phone, in a small kitchen far away, looking worried",
+    "motion": "Mom slowly leans toward the camera and whispers",
+    "move": "dolly-out",
+    "fallback": "phone call dark room"
+   },
+   {
+    "ai": "Meera lying very still, eyes shut, her shoulder shadowed by a tall dark figure bending over the bed, face hidden",
+    "motion": "the tall figure slowly bends lower over the bed",
+    "move": "orbit",
+    "fallback": "dark figure bedroom"
+   },
+   {
+    "ai": "A dark bedroom seen from the doorway, a long pale arm reaching down from the ceiling above Meera in bed, teal glow",
+    "key": true,
+    "motion": "the long arm slowly withdraws upward into the dark",
+    "move": "fall",
+    "fallback": "dark ceiling bedroom"
+   }
+  ],
+  "stair-p1": [
+   "dark staircase night",
+   {
+    "ai": "A dark wooden staircase in an old house with a woman's bare foot on the fifth step, seen from below, teal night light",
+    "move": "dolly-in",
+    "fallback": "staircase dark old house"
+   },
+   {
+    "ai": "A small boy on the upstairs landing shaking his head, gripping the banister, a smiling woman in a saree standing on the stairs below, in shadow",
+    "motion": "the boy slowly shakes his head as the woman tilts hers",
+    "fallback": "child staircase dark"
+   }
+  ],
+  "stair-p2": [
+   "dark stairs flashlight",
+   {
+    "ai": "A hollow space under a wooden stair lit by a torch beam, a woman folded inside with wide open eyes, saree, teal shadows",
+    "move": "dolly-in",
+    "fallback": "under stairs dark"
+   },
+   {
+    "ai": "A man on the staircase from behind, a smiling woman in a saree standing close behind him in the dark, her face half lit",
+    "motion": "the smiling woman slowly leans toward the man's shoulder",
+    "fallback": "dark figure staircase"
+   }
+  ]
+ }
+}

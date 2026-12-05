@@ -1,0 +1,257 @@
+{
+ "title": "Fifth Stair · Pt 1: Dadi Said Skip It. My Wife Didn't.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "creak"
+ ],
+ "glitch": [
+  "shook",
+  "whispered"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "smiling"
+  },
+  {
+   "type": "buzz",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "shook"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiling-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "shook-0.2"
+  },
+  {
+   "type": "card",
+   "start": "whispered-0.2",
+   "avatar": "!",
+   "title": "Wife · On the stairs",
+   "lines": [
+    "Come down.",
+    "It's your turn."
+   ]
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Fifth Stair continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER STEP ON",
+   "THE FIFTH STAIR"
+  ],
+  "sub": "my wife just did"
+ },
+ "question": "Would you go down?",
+ "hook": {
+  "lines": [
+   "NEVER STEP ON",
+   "THE FIFTH STAIR"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Fifth Stair · Pt 1: Dadi Said Skip It. My Wife Didn't. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi said never step on the fifth stair. Tonight my wife stepped on it, smiling, and it didn't creak.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पाँचवीं सीढ़ी · भाग 1: दादी बोलीं, छोड़ देना। पत्नी ने नहीं #creepy #horror",
+    "description": "दादी कहती थीं पाँचवीं सीढ़ी पर पैर मत रखना। मेरी पत्नी ने मुस्कुराकर रखा।\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "ஐந்தாம் படி · பகுதி 1: பாட்டி தவிர்க்கச் சொன்னாள். மனைவி மிதித்தாள் #creepy #horror",
+    "description": "ஐந்தாம் படியை மிதிக்காதே என்றாள் பாட்டி. என் மனைவி சிரித்துக்கொண்டே மிதித்தாள்.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "ఐదో మెట్టు · పార్ట్ 1: నానమ్మ వద్దంది. నా భార్య ఎక్కింది #creepy #horror",
+    "description": "ఐదో మెట్టు తొక్కద్దని నానమ్మ చెప్పింది. నా భార్య నవ్వుతూ తొక్కింది.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "পঞ্চম সিঁড়ি · পর্ব ১: ঠাকুমা বলেছিলেন এড়াও। বউ পা দিল #creepy #horror",
+    "description": "ঠাকুমা বলতেন পঞ্চম সিঁড়িতে পা দিও না। আমার স্ত্রী হেসে পা দিল।\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पाचवी पायरी · भाग १: आजी म्हणाली टाळ. बायकोने ठेवला पाय #creepy #horror",
+    "description": "आजी म्हणायची पाचव्या पायरीवर पाय ठेवू नकोस. माझ्या बायकोने हसत ठेवला.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "پانچویں سیڑھی · حصہ 1: دادی نے کہا چھوڑ دینا۔ بیوی نے نہیں #creepy #horror",
+    "description": "دادی کہتی تھیں پانچویں سیڑھی پر قدم نہ رکھنا۔ میری بیوی نے مسکرا کر رکھا۔\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Fifth Stair · Pt 1: Sabi ni Lola, Lampasan. Inapakan ng Asawa Ko #creepy #horror",
+    "description": "Sabi ni Lola, huwag apakan ang ikalimang baitang. Nakangiting inapakan ito ng asawa ko.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Anak Tangga Kelima · Bag 1: Nenek Bilang Lewati. Istriku Menginjaknya #creepy #horror",
+    "description": "Nenek bilang jangan injak anak tangga kelima. Istriku menginjaknya sambil tersenyum.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anak Tangga Kelima · Bhg 1: Nenek Kata Langkau. Isteri Saya Pijak #creepy #horror",
+    "description": "Nenek kata jangan pijak anak tangga kelima. Isteri saya memijaknya sambil tersenyum.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ငါးထပ်မြောက်လှေကား · အပိုင်း ၁: အဖွားပြောတယ် ကျော်ပါ။ ဇနီးနင်းတယ် #creepy #horror",
+    "description": "အဖွားက ငါးထပ်မြောက်လှေကားကို မနင်းနဲ့ လို့ပြောတယ်။ ကျွန်တော့်ဇနီး ပြုံးပြီးနင်းတယ်။\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "บันไดขั้นที่ห้า · ตอน 1: ย่าบอกให้ข้าม ภรรยาเหยียบ #creepy #horror",
+    "description": "ย่าบอกว่าห้ามเหยียบบันไดขั้นที่ห้า ภรรยาผมเหยียบมันทั้งยิ้ม\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Bậc Thang Thứ Năm · P1: Bà Dặn Bỏ Qua. Vợ Tôi Giẫm Lên #creepy #horror",
+    "description": "Bà dặn đừng giẫm bậc thang thứ năm. Vợ tôi mỉm cười giẫm lên.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Quinto Escalón · Pt 1: La Abuela Dijo Que No. Mi Esposa Sí #creepy #horror",
+    "description": "La abuela dijo que no pisara el quinto escalón. Mi esposa lo pisó sonriendo.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Quinto Degrau · Pt 1: A Vovó Disse Pule. Minha Esposa Pisou #creepy #horror",
+    "description": "A vovó disse para nunca pisar no quinto degrau. Minha esposa pisou, sorrindo.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Cinquième Marche · Pt 1: Mamie Disait Non. Ma Femme l'a Fait #creepy #horror",
+    "description": "Mamie disait de ne jamais marcher sur la cinquième marche. Ma femme l'a fait en souriant.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Fünfte Stufe · Teil 1: Oma Sagte Überspring Sie. Meine Frau Nicht #creepy #horror",
+    "description": "Oma sagte, tritt nie auf die fünfte Stufe. Meine Frau trat lächelnd darauf.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Quinto Gradino · Pt 1: La Nonna Disse No. Mia Moglie Sì #creepy #horror",
+    "description": "La nonna diceva di non pestare il quinto gradino. Mia moglie l'ha fatto sorridendo.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Vijfde Trede · Deel 1: Oma Zei Sla Over. Mijn Vrouw Niet #creepy #horror",
+    "description": "Oma zei: stap nooit op de vijfde trede. Mijn vrouw deed het lachend.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Femte Trappsteget · Del 1: Farmor Sa Hoppa Över. Min Fru Gjorde Det Inte #creepy #horror",
+    "description": "Farmor sa att aldrig kliva på femte trappsteget. Min fru gjorde det leende.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Piąty Stopień · Cz. 1: Babcia Kazała Ominąć. Żona Nadepnęła #creepy #horror",
+    "description": "Babcia mówiła, by nie stawać na piątym stopniu. Moja żona nadepnęła, uśmiechnięta.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Пятая Ступенька · Ч. 1: Бабушка Велела Обойти. Жена Наступила #creepy #horror",
+    "description": "Бабушка говорила не наступать на пятую ступеньку. Моя жена наступила, улыбаясь.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Beşinci Basamak · Bölüm 1: Babaanne Atla Dedi. Karım Bastı #creepy #horror",
+    "description": "Babaanne beşinci basamağa basma derdi. Karım gülümseyerek bastı.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "الدرجة الخامسة · ج1: قالت جدتي تجاوزيها. زوجتي داستها #creepy #horror",
+    "description": "قالت جدتي لا تدُس الدرجة الخامسة. زوجتي داستها مبتسمة.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "5段目の階段 Pt1:祖母は避けろと言った。妻は踏んだ #creepy #horror",
+    "description": "祖母は5段目を踏むなと言った。妻は笑って踏んだ。\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "다섯 번째 계단 Pt 1: 할머니는 밟지 말랬다. 아내는 밟았다 #creepy #horror",
+    "description": "할머니는 다섯 번째 계단을 밟지 말라고 했다. 아내는 웃으며 밟았다.\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "第五级台阶 Pt 1:奶奶说别踩。我妻子踩了 #creepy #horror",
+    "description": "奶奶说千万别踩第五级台阶。我妻子笑着踩了上去。\n\nWould you go down? Tell me in the comments 👇\n📤 Send this to the friend whose stairs creak at night 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Fifth Stair",
+  "part": 1,
+  "of": 2,
+  "episode": "Dadi Said Skip It. My Wife Didn't."
+ }
+}

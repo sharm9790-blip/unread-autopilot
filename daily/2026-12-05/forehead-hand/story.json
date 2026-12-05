@@ -1,0 +1,285 @@
+{
+ "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "whispered"
+ ],
+ "glitch": [
+  "dont",
+  "humming"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "a"
+  },
+  {
+   "type": "heartbeat",
+   "at": "stroked"
+  },
+  {
+   "type": "sting",
+   "at": "dont"
+  },
+  {
+   "type": "sting",
+   "at": "humming"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "stroked-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "miles-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "lit-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "dont-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "humming-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "MOM WAS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "NEVER",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "THERE.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you open your eyes?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "A HAND ON MY",
+   "FOREHEAD"
+  ],
+  "sub": "mom lives 300 miles away"
+ },
+ "question": "Open your eyes or not?",
+ "hook": {
+  "lines": [
+   "A HAND ON MY",
+   "FOREHEAD"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away. #creepy #horror",
+  "playlist": "scary",
+  "description": "A cool hand stroked my hair all night, humming Mom's lullaby. Mom lives three hundred miles away. Then she called.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "रात भर एक हाथ मेरे बाल सहलाता रहा। माँ तीन सौ मील दूर हैं #creepy #horror",
+    "description": "रात भर एक ठंडा हाथ मेरे बाल सहलाता रहा। माँ बहुत दूर रहती हैं।\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "இரவு முழுவதும் ஒரு கை என் முடியைத் தடவியது. அம்மா 300 மைல் தொலைவில் #creepy #horror",
+    "description": "இரவு முழுவதும் ஒரு குளிர்ந்த கை என் முடியைத் தடவியது. அம்மா வெகு தொலைவில் இருக்கிறாள்.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "రాత్రంతా ఒక చేయి నా జుట్టును నిమిరింది. అమ్మ 300 మైళ్ల దూరంలో #creepy #horror",
+    "description": "రాత్రంతా ఒక చల్లని చేయి నా జుట్టును నిమిరింది. అమ్మ చాలా దూరంలో ఉంది.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "সারা রাত একটা হাত আমার চুল বুলিয়ে দিল। মা ৩০০ মাইল দূরে #creepy #horror",
+    "description": "সারা রাত একটা ঠান্ডা হাত আমার চুল বুলিয়ে দিল। মা অনেক দূরে থাকেন।\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "रात्रभर एक हात माझे केस कुरवाळत राहिला. आई ३०० मैल दूर आहे #creepy #horror",
+    "description": "रात्रभर एक थंड हात माझे केस कुरवाळत राहिला. आई खूप दूर राहते.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "رات بھر ایک ہاتھ میرے بال سہلاتا رہا۔ امی تین سو میل دور ہیں #creepy #horror",
+    "description": "رات بھر ایک ٹھنڈا ہاتھ میرے بال سہلاتا رہا۔ امی بہت دور رہتی ہیں۔\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Hinaplos ng isang kamay ang buhok ko buong gabi. Malayo si Mama #creepy #horror",
+    "description": "Isang malamig na kamay ang humaplos sa buhok ko buong gabi. Tatlong daang milya ang layo ni Mama.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Sebuah tangan mengelus rambutku semalaman. Ibu 500 km jauhnya #creepy #horror",
+    "description": "Sebuah tangan dingin mengelus rambutku semalaman. Ibu tinggal jauh sekali.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Sebuah tangan membelai rambut saya sepanjang malam. Ibu jauh 500 km #creepy #horror",
+    "description": "Sebuah tangan sejuk membelai rambut saya sepanjang malam. Ibu tinggal sangat jauh.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "တစ်ညလုံး လက်တစ်ဖက်က ကျွန်မဆံပင်ကို ပွတ်သပ်နေတယ်။ အမေက မိုင်၃၀၀ ဝေးတယ် #creepy #horror",
+    "description": "တစ်ညလုံး အေးစက်တဲ့လက်တစ်ဖက်က ကျွန်မဆံပင်ကို ပွတ်သပ်နေတယ်။ အမေက အရမ်းဝေးတယ်။\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "มีมือลูบผมฉันทั้งคืน แม่อยู่ไกลสามร้อยไมล์ #creepy #horror",
+    "description": "มีมือเย็นๆ ลูบผมฉันทั้งคืน แม่อยู่ไกลมาก\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Một bàn tay vuốt tóc tôi suốt đêm. Mẹ ở cách 500 km #creepy #horror",
+    "description": "Một bàn tay lạnh vuốt tóc tôi suốt đêm. Mẹ sống rất xa.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Una mano me acarició el pelo toda la noche. Mamá vive lejos #creepy #horror",
+    "description": "Una mano fría me acarició el pelo toda la noche. Mamá vive a 500 km.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Uma mão acariciou meu cabelo a noite toda. Mamãe mora longe #creepy #horror",
+    "description": "Uma mão fria acariciou meu cabelo a noite toda. Mamãe mora a 500 km.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Une main m'a caressé les cheveux toute la nuit. Maman vit loin #creepy #horror",
+    "description": "Une main froide m'a caressé les cheveux toute la nuit. Maman vit à 500 km.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Eine Hand strich mir die ganze Nacht übers Haar. Mama wohnt weit weg #creepy #horror",
+    "description": "Eine kalte Hand strich mir die ganze Nacht übers Haar. Mama wohnt 500 km entfernt.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Una mano mi ha accarezzato i capelli tutta la notte. Mamma vive lontano #creepy #horror",
+    "description": "Una mano fredda mi ha accarezzato i capelli tutta la notte. Mamma vive a 500 km.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Een hand streek de hele nacht door mijn haar. Mama woont ver weg #creepy #horror",
+    "description": "Een koude hand streek de hele nacht door mijn haar. Mama woont 500 km verderop.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "En hand strök mitt hår hela natten. Mamma bor långt bort #creepy #horror",
+    "description": "En kall hand strök mitt hår hela natten. Mamma bor 50 mil bort.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Jakaś dłoń gładziła moje włosy całą noc. Mama mieszka daleko #creepy #horror",
+    "description": "Zimna dłoń gładziła moje włosy całą noc. Mama mieszka 500 km stąd.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Всю ночь чья-то рука гладила мои волосы. Мама живёт далеко #creepy #horror",
+    "description": "Всю ночь холодная рука гладила мои волосы. Мама живёт за 500 км.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Bir el bütün gece saçımı okşadı. Annem çok uzakta yaşıyor #creepy #horror",
+    "description": "Soğuk bir el bütün gece saçımı okşadı. Annem 500 km uzakta yaşıyor.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "يد تمسح شعري طوال الليل. أمي تعيش بعيدًا #creepy #horror",
+    "description": "يد باردة تمسح شعري طوال الليل. أمي تعيش على بعد 500 كم.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "一晩中、誰かの手が私の髪を撫でていた。母は遠くに住んでいる #creepy #horror",
+    "description": "冷たい手が一晩中私の髪を撫でていた。母は500キロ先に住んでいる。\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "밤새 누군가의 손이 내 머리를 쓰다듬었다. 엄마는 멀리 산다 #creepy #horror",
+    "description": "차가운 손이 밤새 내 머리를 쓰다듬었다. 엄마는 500km 떨어져 산다.\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "整晚有只手抚摸我的头发。妈妈住得很远 #creepy #horror",
+    "description": "一只冰冷的手整晚抚摸我的头发。妈妈住在五百公里外。\n\nOpen your eyes or not? Tell me in the comments 👇\n📤 Send this to the friend who lives alone far from their mom 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Meera: Indian woman, 28, long black hair, grey sleep shirt. Mom: Indian woman, 55, grey-streaked bun, blue cotton saree, face tired."
+}
