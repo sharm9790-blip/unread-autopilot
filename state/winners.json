@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-05 09:04 IST",
- "median_views": 259,
- "n": 36,
+ "updated": "2026-12-06 08:54 IST",
+ "median_views": 206,
+ "n": 35,
  "top": [
   {
    "title": "Mom Said Goodnight Twice. Mom Was Asleep Beside Me.",
    "views": 1336,
-   "x_median": 5.2,
+   "x_median": 6.5,
    "published": "2026-11-22 12:30"
   },
   {
    "title": "Dog Warning · Pt 1: My Dog Stopped Growling at My Wife",
    "views": 1011,
-   "x_median": 3.9,
+   "x_median": 4.9,
    "published": "2026-11-22 18:00"
   },
   {
    "title": "Dog Warning · Pt 2: My Real Wife Shouted From the Street",
    "views": 1006,
-   "x_median": 3.9,
+   "x_median": 4.9,
    "published": "2026-11-22 19:30"
-  },
-  {
-   "title": "Night Feed · Pt 2: My Baby Said: He Feeds Me Every Night.",
-   "views": 976,
-   "x_median": 3.8,
-   "published": "2026-11-21 19:30"
   },
   {
    "title": "My Daughter Drew Dad With No Face. Dad Is Abroad.",
    "views": 856,
-   "x_median": 3.3,
+   "x_median": 4.2,
    "published": "2026-11-29 12:30"
   },
   {
    "title": "My Sister Is Knocking to Come In. Her Funeral Was Today.",
-   "views": 767,
-   "x_median": 3.0,
+   "views": 770,
+   "x_median": 3.7,
    "published": "2026-12-01 12:30"
+  },
+  {
+   "title": "Voice Note · Pt 2: Mom's Real Voice Said: Don't Look Beside You",
+   "views": 731,
+   "x_median": 3.5,
+   "published": "2026-12-01 19:30"
   }
  ],
  "bottom": [
@@ -54,28 +54,28 @@
    "published": "2026-11-28 19:30"
   },
   {
+   "title": "Dadi Answered the Landline at Midnight. Dadi Died Last Year.",
+   "views": 9,
+   "x_median": 0.0,
+   "published": "2026-12-03 12:30"
+  },
+  {
    "title": "Bhaiya's Bus Crashed an Hour Ago. He's Ringing the Bell.",
    "views": 25,
    "x_median": 0.1,
    "published": "2026-11-27 12:30"
   },
   {
-   "title": "Ward 9 · Pt 1: Mom Is in a Coma. Someone Answers When I Talk.",
-   "views": 55,
+   "title": "Night Bell · Pt 1: My Husband Rang Our Bell. He Was in the Shower",
+   "views": 33,
    "x_median": 0.2,
-   "published": "2026-11-25 18:00"
+   "published": "2026-12-03 18:00"
   },
   {
-   "title": "Terrace · Pt 1: Dadi Locked It. Wet Clothes Hang There.",
-   "views": 55,
+   "title": "Night Bell · Pt 2: Two Husbands. One Whispered: That's Not Me.",
+   "views": 51,
    "x_median": 0.2,
-   "published": "2026-11-27 18:00"
-  },
-  {
-   "title": "My Husband Is Calling From Upstairs. He's Next to Me.",
-   "views": 69,
-   "x_median": 0.3,
-   "published": "2026-11-26 12:30"
+   "published": "2026-12-03 19:30"
   }
  ]
 }
