@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-06",
+ "order": [
+  "papa-birthday",
+  "visit-p1",
+  "visit-p2"
+ ],
+ "schedule": {
+  "papa-birthday": "2026-12-06T12:30:00+05:30",
+  "visit-p1": "2026-12-06T18:00:00+05:30",
+  "visit-p2": "2026-12-06T19:30:00+05:30"
+ },
+ "clips": {
+  "papa-birthday": [
+   {
+    "ai": "Aarav sitting up in bed in a dark bedroom, staring at the bedroom door with a faint warm glow beneath it, wall clock showing midnight",
+    "key": true,
+    "motion": "the glow under the door flickers as Aarav slowly pulls the blanket up",
+    "move": "dolly-in",
+    "fallback": "dark bedroom door night"
+   },
+   {
+    "ai": "A pair of old brown rubber slippers on a dark hallway floor outside a bedroom door, warm light under the door, low angle",
+    "motion": "the slippers slowly shuffle one step closer to the door",
+    "move": "pan-left",
+    "fallback": "dark hallway door"
+   },
+   {
+    "ai": "A steel knife resting on a white plate beside a small chocolate cake on a dark wooden table, amber light",
+    "motion": "the knife trembles slightly on the plate",
+    "move": "rise",
+    "fallback": "birthday cake dark"
+   },
+   {
+    "ai": "A single birthday candle on a small cake in a dark room, close-up, teal shadows",
+    "motion": "the candle ignites by itself and the flame grows",
+    "move": "dolly-in",
+    "fallback": "candle flame dark"
+   },
+   {
+    "ai": "Papa, a thin old man in a white kurta, standing in the dark bedroom doorway seen from behind, Aarav in bed in the foreground",
+    "motion": "Papa slowly leans toward the bed",
+    "move": "dolly-out",
+    "fallback": "dark figure doorway"
+   },
+   {
+    "ai": "On a dark wall, the shadow of Papa holding a long knife while Papa stands still beside the cake, faces hidden, teal and amber light",
+    "key": true,
+    "motion": "the shadow's arm slowly rises with the knife while Papa stays still",
+    "move": "fall",
+    "fallback": "shadow wall dark"
+   }
+  ],
+  "visit-p1": [
+   "dark window night house",
+   {
+    "ai": "A lit child's bedroom window seen from the dark garden outside, a man's silhouette bending over a small bed inside, warm amber glow",
+    "move": "dolly-in",
+    "fallback": "house window night"
+   },
+   {
+    "ai": "Inside a child's dark bedroom, a man in a grey shirt bending over a small boy asleep in bed, face hidden in shadow, warm lamp light",
+    "motion": "the man slowly bends lower and the boy's blanket shifts",
+    "fallback": "child bedroom dark"
+   }
+  ],
+  "visit-p2": [
+   "dark door breaking",
+   {
+    "ai": "A small boy sitting up in a dark bed, wide eyes looking at a doorway, blanket clutched, warm lamp glow",
+    "move": "dolly-in",
+    "fallback": "child bed dark"
+   },
+   {
+    "ai": "A man in a grey shirt standing in a bedroom doorway smiling, his identical double standing beside the child's bed, both faces half in shadow",
+    "motion": "the smiling man slowly tilts his head toward the other man",
+    "fallback": "dark figure doorway"
+   }
+  ]
+ }
+}

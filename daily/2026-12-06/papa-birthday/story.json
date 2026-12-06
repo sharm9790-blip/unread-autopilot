@@ -1,0 +1,285 @@
+{
+ "title": "Papa Wished Me Happy Birthday at Midnight. He Died in June",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "whispered"
+ ],
+ "glitch": [
+  "dont",
+  "holding"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "papa"
+  },
+  {
+   "type": "heartbeat",
+   "at": "slippers"
+  },
+  {
+   "type": "sting",
+   "at": "dont"
+  },
+  {
+   "type": "sting",
+   "at": "holding"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "slippers-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "knife-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "candle-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip6.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "holding-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "IT WASN'T",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "PAPA",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "HOLDING IT.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you blow it out?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "PAPA WISHED ME",
+   "HAPPY BIRTHDAY"
+  ],
+  "sub": "papa died last june"
+ },
+ "question": "Blow it out or not?",
+ "hook": {
+  "lines": [
+   "PAPA WISHED ME",
+   "HAPPY BIRTHDAY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Papa Wished Me Happy Birthday at Midnight. He Died in June #creepy #horror",
+  "playlist": "scary",
+  "description": "Papa wished me happy birthday at midnight. He died last June. Then a candle lit itself.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पापा ने आधी रात को जन्मदिन की बधाई दी। वे जून में गुज़र गए #creepy #horror",
+    "description": "पापा ने आधी रात को जन्मदिन की बधाई दी। वे पिछले जून गुज़र गए।\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "நள்ளிரவில் அப்பா பிறந்தநாள் வாழ்த்து சொன்னார். அவர் ஜூனில் இறந்தார் #creepy #horror",
+    "description": "நள்ளிரவில் அப்பா பிறந்தநாள் வாழ்த்து சொன்னார். அவர் கடந்த ஜூனில் இறந்தார்.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "అర్ధరాత్రి నాన్న పుట్టినరోజు శుభాకాంక్షలు చెప్పారు. ఆయన జూన్‌లో చనిపోయారు #creepy #horror",
+    "description": "అర్ధరాత్రి నాన్న పుట్టినరోజు శుభాకాంక్షలు చెప్పారు. ఆయన గత జూన్‌లో చనిపోయారు.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মাঝরাতে বাবা জন্মদিনের শুভেচ্ছা জানালেন। তিনি জুনে মারা গেছেন #creepy #horror",
+    "description": "মাঝরাতে বাবা জন্মদিনের শুভেচ্ছা জানালেন। তিনি গত জুনে মারা গেছেন।\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मध्यरात्री बाबांनी वाढदिवसाच्या शुभेच्छा दिल्या. ते जूनमध्ये गेले #creepy #horror",
+    "description": "मध्यरात्री बाबांनी वाढदिवसाच्या शुभेच्छा दिल्या. ते गेल्या जूनमध्ये गेले.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آدھی رات کو ابو نے سالگرہ مبارک کہا۔ وہ جون میں چل بسے #creepy #horror",
+    "description": "آدھی رات کو ابو نے سالگرہ مبارک کہا۔ وہ پچھلے جون میں چل بسے۔\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Binati Ako ni Papa ng Happy Birthday ng Hatinggabi. Patay Na Siya #creepy #horror",
+    "description": "Binati ako ni Papa ng happy birthday ng hatinggabi. Namatay siya noong Hunyo.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Papa Mengucapkan Selamat Ulang Tahun Tengah Malam. Dia Meninggal Juni #creepy #horror",
+    "description": "Papa mengucapkan selamat ulang tahun tengah malam. Dia meninggal Juni lalu.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Papa Ucap Selamat Hari Jadi Tengah Malam. Dia Meninggal Bulan Jun #creepy #horror",
+    "description": "Papa mengucapkan selamat hari jadi tengah malam. Dia meninggal Jun lalu.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သန်းခေါင်ယံမှာ ဖေဖေက မွေးနေ့ဆုတောင်းပေးတယ်။ သူ ဇွန်လမှာ ကွယ်လွန်ခဲ့တယ် #creepy #horror",
+    "description": "သန်းခေါင်ယံမှာ ဖေဖေက မွေးနေ့ဆုတောင်းပေးတယ်။ သူ ပြီးခဲ့တဲ့ ဇွန်လမှာ ကွယ်လွန်ခဲ့တယ်။\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "พ่อบอกสุขสันต์วันเกิดตอนเที่ยงคืน พ่อตายเมื่อเดือนมิถุนา #creepy #horror",
+    "description": "พ่อบอกสุขสันต์วันเกิดตอนเที่ยงคืน พ่อเสียไปเมื่อมิถุนายนที่แล้ว\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Bố Chúc Mừng Sinh Nhật Lúc Nửa Đêm. Bố Mất Hồi Tháng 6 #creepy #horror",
+    "description": "Bố chúc mừng sinh nhật tôi lúc nửa đêm. Bố đã mất hồi tháng 6.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Papá Me Felicitó a Medianoche. Papá Murió en Junio #creepy #horror",
+    "description": "Papá me felicitó por mi cumpleaños a medianoche. Murió el junio pasado.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Papai Me Deu Parabéns à Meia-Noite. Papai Morreu em Junho #creepy #horror",
+    "description": "Papai me deu parabéns à meia-noite. Ele morreu em junho passado.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Papa m'a Souhaité Bon Anniversaire à Minuit. Il Est Mort #creepy #horror",
+    "description": "Papa m'a souhaité bon anniversaire à minuit. Il est mort en juin dernier.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Papa Gratulierte Mir um Mitternacht. Papa Starb im Juni #creepy #horror",
+    "description": "Papa gratulierte mir um Mitternacht zum Geburtstag. Er starb letzten Juni.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Papà Mi Ha Fatto gli Auguri a Mezzanotte. Papà È Morto #creepy #horror",
+    "description": "Papà mi ha fatto gli auguri a mezzanotte. È morto lo scorso giugno.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Papa Wenste Me Gelukkig Verjaardag. Papa Stierf in Juni #creepy #horror",
+    "description": "Papa wenste me om middernacht gelukkig verjaardag. Hij stierf vorige juni.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Pappa Önskade Grattis Vid Midnatt. Pappa Dog i Juni #creepy #horror",
+    "description": "Pappa önskade mig grattis vid midnatt. Han dog i juni.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Tata Złożył Mi Życzenia o Północy. Tata Zmarł w Czerwcu #creepy #horror",
+    "description": "Tata złożył mi życzenia urodzinowe o północy. Zmarł w czerwcu.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Папа Поздравил Меня в Полночь. Папа Умер в Июне #creepy #horror",
+    "description": "Папа поздравил меня с днём рождения в полночь. Он умер прошлым июнем.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Babam Gece Yarısı Doğum Günümü Kutladı. Babam Haziranda Öldü #creepy #horror",
+    "description": "Babam gece yarısı doğum günümü kutladı. Geçen Haziran öldü.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "أبي هنّأني بعيد ميلادي عند منتصف الليل. أبي مات في يونيو #creepy #horror",
+    "description": "أبي هنّأني بعيد ميلادي عند منتصف الليل. لقد مات في يونيو الماضي.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "真夜中にパパが誕生日を祝った。パパは6月に死んだ #creepy #horror",
+    "description": "真夜中にパパが誕生日を祝ってくれた。パパはこの前の6月に死んだはず。\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "자정에 아빠가 생일 축하를 해줬다. 아빠는 6월에 돌아가셨다 #creepy #horror",
+    "description": "자정에 아빠가 생일 축하를 해줬다. 아빠는 지난 6월에 돌아가셨다.\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "午夜爸爸祝我生日快乐。爸爸六月就去世了 #creepy #horror",
+    "description": "午夜爸爸祝我生日快乐。他去年六月就去世了。\n\nBlow it out or not? Tell me in the comments 👇\n📤 Send this to the friend who always celebrates their birthday alone 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Aarav: Indian man, 28, short black hair, grey t-shirt. Papa: Indian man, 60, grey moustache, white kurta, face in shadow."
+}

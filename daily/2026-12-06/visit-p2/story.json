@@ -1,0 +1,248 @@
+{
+ "title": "Night Visit · Pt 2: Two Dads in the Doorway. My Son Pointed at Me",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "broke"
+ ],
+ "glitch": [
+  "smiled",
+  "pointed"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "broke"
+  },
+  {
+   "type": "sting",
+   "at": "smiled"
+  },
+  {
+   "type": "sting",
+   "at": "pointed"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "sat-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiled-0.2"
+  },
+  {
+   "type": "title",
+   "start": "pointed-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "MY SON",
+     "at": "pointed-0.1",
+     "delay": 0
+    },
+    {
+     "text": "POINTED",
+     "at": "pointed-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "AT ME.",
+     "at": "pointed-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "TWO DADS IN",
+   "THE DOORWAY"
+  ],
+  "sub": "my son pointed at me"
+ },
+ "question": "Which dad would you trust?",
+ "hook": {
+  "lines": [
+   "TWO DADS IN",
+   "THE DOORWAY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Night Visit · Pt 2: Two Dads in the Doorway. My Son Pointed at Me #creepy #horror",
+  "playlist": "scary",
+  "description": "I broke into my son's room. Two dads stood in the doorway. My son pointed at me.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "रात की मुलाक़ात · भाग 2: दरवाज़े पर दो पापा। बेटे ने मुझे दिखाया #creepy #horror",
+    "description": "एक आदमी मेरे चेहरे में था। बेटे ने मेरी ओर इशारा किया।\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "இரவு வருகை · பகுதி 2: வாசலில் இரண்டு அப்பா. மகன் என்னைச் சுட்டினான் #creepy #horror",
+    "description": "ஒருவன் என் முகத்துடன் இருந்தான். மகன் என்னைச் சுட்டினான்.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "రాత్రి సందర్శన · భాగం 2: తలుపు దగ్గర ఇద్దరు నాన్నలు. కొడుకు నన్ను చూపాడు #creepy #horror",
+    "description": "ఒక వ్యక్తికి నా ముఖం ఉంది. నా కొడుకు నన్ను చూపాడు.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "রাতের আগন্তুক · পর্ব ২: দরজায় দুই বাবা। ছেলে আমাকে দেখাল #creepy #horror",
+    "description": "একজনের মুখ আমার মতো ছিল। ছেলে আমার দিকে আঙুল তুলল।\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "रात्रीची भेट · भाग २: दारात दोन बाबा. मुलाने माझ्याकडे बोट दाखवले #creepy #horror",
+    "description": "एका माणसाचा चेहरा माझा होता. मुलाने माझ्याकडे बोट दाखवले.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "رات کا مہمان · حصہ 2: دروازے پر دو ابو۔ بیٹے نے مجھے دکھایا #creepy #horror",
+    "description": "ایک آدمی میرے چہرے میں تھا۔ بیٹے نے میری طرف اشارہ کیا۔\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Night Visit · Pt 2: Dalawang Dad sa Pinto. Ako ang Itinuro ng Anak Ko #creepy #horror",
+    "description": "May lalaking may mukha ko. Ako ang itinuro ng anak ko.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Night Visit · Pt 2: Dua Ayah di Pintu. Anakku Menunjuk ke Arahku #creepy #horror",
+    "description": "Seorang pria memakai wajahku. Anakku menunjuk ke arahku.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Night Visit · Pt 2: Dua Ayah di Pintu. Anakku Menunjuk Aku #creepy #horror",
+    "description": "Seorang lelaki memakai wajahku. Anakku menunjuk ke arahku.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ညဧည့်သည် · အပိုင်း ၂: တံခါးမှာ ဖေဖေနှစ်ယောက်။ သားက ကျွန်တော့်ကို ညွှန်ပြ #creepy #horror",
+    "description": "လူတစ်ယောက်က ကျွန်တော့်မျက်နှာနဲ့။ သားက ကျွန်တော့်ကို လက်ညှိုးထိုးတယ်။\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ผู้มาเยือนยามค่ำ · ตอน 2: พ่อสองคนที่ประตู ลูกชี้มาที่ฉัน #creepy #horror",
+    "description": "ผู้ชายคนหนึ่งใช้หน้าของฉัน ลูกชี้มาที่ฉัน\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Night Visit · Pt 2: Hai Người Bố Ở Cửa. Con Chỉ Vào Tôi #creepy #horror",
+    "description": "Một người đàn ông mang gương mặt tôi. Con chỉ vào tôi.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Visita Nocturna · Pt 2: Dos Papás en la Puerta. Mi Hijo Me Señaló #creepy #horror",
+    "description": "Un hombre tenía mi cara. Mi hijo me señaló a mí.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Visita Noturna · Pt 2: Dois Pais na Porta. Meu Filho Apontou Para Mim #creepy #horror",
+    "description": "Um homem usava meu rosto. Meu filho apontou para mim.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Visite Nocturne · Pt 2: Deux Papas à la Porte. Il M'a Montré #creepy #horror",
+    "description": "Un homme avait mon visage. Mon fils m'a montré du doigt.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Nachtbesuch · Pt 2: Zwei Papas an der Tür. Mein Sohn Zeigte auf Mich #creepy #horror",
+    "description": "Ein Mann trug mein Gesicht. Mein Sohn zeigte auf mich.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Visita Notturna · Pt 2: Due Papà alla Porta. Mio Figlio Ha Indicato Me #creepy #horror",
+    "description": "Un uomo aveva la mia faccia. Mio figlio ha indicato me.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Nachtbezoek · Pt 2: Twee Papa's in de Deur. Mijn Zoon Wees naar Mij #creepy #horror",
+    "description": "Een man droeg mijn gezicht. Mijn zoon wees naar mij.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Nattbesök · Del 2: Två Pappor i Dörren. Min Son Pekade på Mig #creepy #horror",
+    "description": "En man bar mitt ansikte. Min son pekade på mig.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Nocna Wizyta · Cz. 2: Dwóch Tatów w Drzwiach. Syn Wskazał Mnie #creepy #horror",
+    "description": "Mężczyzna miał moją twarz. Syn wskazał na mnie.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Ночной Гость · Ч. 2: Два Папы в Дверях. Сын Указал на Меня #creepy #horror",
+    "description": "У мужчины было моё лицо. Сын указал на меня.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Gece Ziyareti · Böl. 2: Kapıda İki Baba. Oğlum Beni Gösterdi #creepy #horror",
+    "description": "Bir adam benim yüzümü taşıyordu. Oğlum beni gösterdi.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "زيارة ليلية · ج2: أبَوان عند الباب. ابني أشار إليّ #creepy #horror",
+    "description": "رجل يحمل وجهي. ابني أشار إليّ.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "夜の訪問 Pt2：ドアに2人のパパ。息子は私を指さした #creepy #horror",
+    "description": "私の顔をした男がいた。息子は私を指さした。\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "한밤의 방문 Pt 2: 문 앞에 아빠 둘. 아들이 나를 가리켰다 #creepy #horror",
+    "description": "내 얼굴을 한 남자가 있었다. 아들이 나를 가리켰다.\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "夜访 Pt 2：门口有两个爸爸。儿子指着我 #creepy #horror",
+    "description": "一个男人长着我的脸。儿子指着我。\n\nWhich dad would you trust? Tell me in the comments 👇\n📤 Send this to the friend who checks on their kids at night 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Night Visit",
+  "part": 2,
+  "of": 2,
+  "episode": "Two Dads in the Doorway. My Son Pointed at Me"
+ }
+}

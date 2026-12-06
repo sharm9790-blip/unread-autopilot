@@ -1,0 +1,257 @@
+{
+ "title": "Night Visit · Pt 1: My Son Says Dad Tucks Him In. I Work Nights",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "kissed"
+ ],
+ "glitch": [
+  "whispered",
+  "late"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "through"
+  },
+  {
+   "type": "buzz",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "kissed"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "through-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "kissed-0.2"
+  },
+  {
+   "type": "card",
+   "start": "whispered-0.2",
+   "avatar": "!",
+   "title": "Son's room · 2:07 AM",
+   "lines": [
+    "Sleep, beta.",
+    "He's late."
+   ]
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Night Visit continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DAD TUCKS HIM",
+   "IN EVERY NIGHT"
+  ],
+  "sub": "i work nights"
+ },
+ "question": "Would you burst in?",
+ "hook": {
+  "lines": [
+   "DAD TUCKS HIM",
+   "IN EVERY NIGHT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Night Visit · Pt 1: My Son Says Dad Tucks Him In. I Work Nights #creepy #horror",
+  "playlist": "scary",
+  "description": "My son says Dad tucks him in every night. I work nights. Tonight a man in my shirt kissed his forehead.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "रात की मुलाक़ात · भाग 1: बेटा कहता है पापा सुलाते हैं। मैं नाइट ड्यूटी पर #creepy #horror",
+    "description": "बेटा कहता है पापा हर रात उसे सुलाते हैं। मैं रात की ड्यूटी करता हूँ।\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "இரவு வருகை · பகுதி 1: அப்பா தூங்க வைப்பதாக மகன் சொல்கிறான் #creepy #horror",
+    "description": "அப்பா தினமும் இரவு தூங்க வைப்பதாக மகன் சொல்கிறான். நான் இரவுப் பணியில்.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "రాత్రి సందర్శన · భాగం 1: నాన్న పడుకోబెడతారని కొడుకు అంటాడు #creepy #horror",
+    "description": "నాన్న రోజూ రాత్రి పడుకోబెడతారని నా కొడుకు అంటాడు. నాకు నైట్ డ్యూటీ.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "রাতের আগন্তুক · পর্ব ১: ছেলে বলে বাবা ঘুম পাড়ায়। আমি নাইট ডিউটিতে #creepy #horror",
+    "description": "ছেলে বলে বাবা রোজ রাতে ঘুম পাড়ায়। আমি নাইট ডিউটি করি।\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "रात्रीची भेट · भाग १: मुलगा म्हणतो बाबा झोपवतात. मी नाईट ड्युटीवर #creepy #horror",
+    "description": "मुलगा म्हणतो बाबा रोज रात्री त्याला झोपवतात. मी नाईट ड्युटी करतो.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "رات کا مہمان · حصہ 1: بیٹا کہتا ہے ابو سلاتے ہیں۔ میری نائٹ ڈیوٹی ہے #creepy #horror",
+    "description": "بیٹا کہتا ہے ابو ہر رات اسے سلاتے ہیں۔ میں رات کی ڈیوٹی کرتا ہوں۔\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Night Visit · Pt 1: Sabi ng Anak Ko, Si Dad ang Nagpapatulog. Night Shift Ako #creepy #horror",
+    "description": "Sabi ng anak ko, si Dad ang nagpapatulog sa kanya gabi-gabi. Night shift ako.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Night Visit · Pt 1: Kata Anakku, Ayah Menidurkannya. Aku Shift Malam #creepy #horror",
+    "description": "Kata anakku, Ayah menidurkannya tiap malam. Aku kerja shift malam.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Night Visit · Pt 1: Kata Anakku, Ayah Menidurkannya. Aku Syif Malam #creepy #horror",
+    "description": "Kata anakku, Ayah menidurkannya setiap malam. Aku kerja syif malam.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ညဧည့်သည် · အပိုင်း ၁: သားက ဖေဖေ အိပ်ယာထဲထည့်တယ်ဆို။ ကျွန်တော် ညဆိုင်း #creepy #horror",
+    "description": "သားက ဖေဖေ ညတိုင်း အိပ်ယာထဲထည့်ပေးတယ်ဆို။ ကျွန်တော် ညဆိုင်းဝင်တယ်။\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ผู้มาเยือนยามค่ำ · ตอน 1: ลูกบอกพ่อมากล่อมนอน ฉันเข้ากะดึก #creepy #horror",
+    "description": "ลูกบอกว่าพ่อมากล่อมนอนทุกคืน ฉันเข้ากะดึก\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Night Visit · Pt 1: Con Nói Bố Ru Con Ngủ. Tôi Làm Ca Đêm #creepy #horror",
+    "description": "Con nói đêm nào bố cũng ru con ngủ. Tôi làm ca đêm.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Visita Nocturna · Pt 1: Mi Hijo Dice Que Papá Lo Arropa #creepy #horror",
+    "description": "Mi hijo dice que papá lo arropa cada noche. Yo trabajo de noche.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Visita Noturna · Pt 1: Meu Filho Diz Que o Pai o Põe na Cama #creepy #horror",
+    "description": "Meu filho diz que o pai o põe na cama toda noite. Eu trabalho à noite.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Visite Nocturne · Pt 1: Mon Fils Dit Que Papa le Borde #creepy #horror",
+    "description": "Mon fils dit que papa le borde chaque nuit. Je travaille de nuit.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Nachtbesuch · Pt 1: Mein Sohn Sagt, Papa Deckt Ihn Zu #creepy #horror",
+    "description": "Mein Sohn sagt, Papa deckt ihn jede Nacht zu. Ich arbeite nachts.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Visita Notturna · Pt 1: Mio Figlio Dice Che Papà Lo Rimbocca #creepy #horror",
+    "description": "Mio figlio dice che papà lo rimbocca ogni notte. Io lavoro di notte.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Nachtbezoek · Pt 1: Mijn Zoon Zegt Dat Papa Hem Instopt #creepy #horror",
+    "description": "Mijn zoon zegt dat papa hem elke nacht instopt. Ik werk 's nachts.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Nattbesök · Del 1: Min Son Säger Att Pappa Nattar Honom #creepy #horror",
+    "description": "Min son säger att pappa nattar honom varje natt. Jag jobbar nätter.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Nocna Wizyta · Cz. 1: Syn Mówi, że Tata Go Układa do Snu #creepy #horror",
+    "description": "Syn mówi, że tata układa go do snu co noc. Pracuję w nocy.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Ночной Гость · Ч. 1: Сын Говорит, Что Папа Укладывает Его #creepy #horror",
+    "description": "Сын говорит, что папа укладывает его каждую ночь. Я работаю по ночам.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Gece Ziyareti · Böl. 1: Oğlum Babasının Onu Yatırdığını Söylüyor #creepy #horror",
+    "description": "Oğlum babasının her gece onu yatırdığını söylüyor. Ben gece çalışıyorum.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "زيارة ليلية · ج1: ابني يقول إن أباه يغطّيه. أنا أعمل ليلاً #creepy #horror",
+    "description": "ابني يقول إن أباه يغطّيه كل ليلة. أنا أعمل في الليل.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "夜の訪問 Pt1：息子は「パパが寝かせる」と言う。私は夜勤 #creepy #horror",
+    "description": "息子は毎晩パパが寝かしつけると言う。私は夜勤だ。\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "한밤의 방문 Pt 1: 아들이 아빠가 재워준대요. 나는 야간근무 #creepy #horror",
+    "description": "아들은 매일 밤 아빠가 재워준다고 한다. 나는 야간 근무다.\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "夜访 Pt 1：儿子说爸爸每晚哄他睡。我上夜班 #creepy #horror",
+    "description": "儿子说爸爸每晚都来哄他睡觉。我上夜班。\n\nWould you burst in? Tell me in the comments 👇\n📤 Send this to the friend whose partner works night shifts 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Night Visit",
+  "part": 1,
+  "of": 2,
+  "episode": "My Son Says Dad Tucks Him In. I Work Nights"
+ }
+}
