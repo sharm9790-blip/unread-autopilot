@@ -1,14 +1,14 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-11",
  "order": [
   "papa-birthday",
   "visit-p1",
   "visit-p2"
  ],
  "schedule": {
-  "papa-birthday": "2026-12-06T12:30:00+05:30",
-  "visit-p1": "2026-12-06T18:00:00+05:30",
-  "visit-p2": "2026-12-06T19:30:00+05:30"
+  "papa-birthday": "2026-12-11T12:30:00+05:30",
+  "visit-p1": "2026-12-11T18:00:00+05:30",
+  "visit-p2": "2026-12-11T19:30:00+05:30"
  },
  "clips": {
   "papa-birthday": [
@@ -77,5 +77,6 @@
     "fallback": "dark figure doorway"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-06"
 }

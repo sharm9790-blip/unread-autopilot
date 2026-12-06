@@ -1,0 +1,50 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Aarav sitting up in bed in a dark bedroom, staring at the bedroom door with a faint warm glow beneath it, wall clock showing midnight",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the glow under the door flickers as Aarav slowly pulls the blanket up",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "A pair of old brown rubber slippers on a dark hallway floor outside a bedroom door, warm light under the door, low angle",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the slippers slowly shuffle one step closer to the door",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A steel knife resting on a white plate beside a small chocolate cake on a dark wooden table, amber light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the knife trembles slightly on the plate",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A single birthday candle on a small cake in a dark room, close-up, teal shadows",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Papa, a thin old man in a white kurta, standing in the dark bedroom doorway seen from behind, Aarav in bed in the foreground",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.88, next video bytedance 6s $0.132)"
+ },
+ "clip6.mp4": {
+  "id": 4358506,
+  "user": "13117514",
+  "query": "shadow wall dark",
+  "tags": "bike, grass, nature, tree, wall, shadow",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/bike-grass-tree-wall-shadow-4358506/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.88, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

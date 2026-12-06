@@ -575,5 +575,36 @@
   "end": 23.48,
   "asset": "7rFqoE5MosM.mp4",
   "series": null
+ },
+ "6oIpq3N6Flg": {
+  "title": "Night Visit · Pt 1: My Son Says Dad Tucks Him In. I Work Nights",
+  "publish_at": "2026-12-11T18:00:00+05:30",
+  "end": 18.9,
+  "asset": "6oIpq3N6Flg.mp4",
+  "series": {
+   "name": "Night Visit",
+   "part": 1,
+   "of": 2,
+   "episode": "My Son Says Dad Tucks Him In. I Work Nights"
+  }
+ },
+ "O4KNZQOmLAA": {
+  "title": "Night Visit · Pt 2: Two Dads in the Doorway. My Son Pointed at Me",
+  "publish_at": "2026-12-11T19:30:00+05:30",
+  "end": 22.53,
+  "asset": "O4KNZQOmLAA.mp4",
+  "series": {
+   "name": "Night Visit",
+   "part": 2,
+   "of": 2,
+   "episode": "Two Dads in the Doorway. My Son Pointed at Me"
+  }
+ },
+ "HffoQIWVEXY": {
+  "title": "Papa Wished Me Happy Birthday at Midnight. He Died in June",
+  "publish_at": "2026-12-11T12:30:00+05:30",
+  "end": 20.49,
+  "asset": "HffoQIWVEXY.mp4",
+  "series": null
  }
 }

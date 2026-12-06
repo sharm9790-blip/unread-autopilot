@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 380272,
+  "user": "WhiteHatDesigner",
+  "query": "dark window night house",
+  "tags": "cabin, lake, fog, mist, night, dark, forest, wooden house, boathouse, mysterious, moody, trees, water, glowing window, nature, solitude, eerie, spooky, fantasy, rustic, pine forest, boat, moonlight, cinematic"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A lit child's bedroom window seen from the dark garden outside, a man's silhouette bending over a small bed inside, warm amber glow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Inside a child's dark bedroom, a man in a grey shirt bending over a small boy asleep in bed, face hidden in shadow, warm lamp light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the man slowly bends lower and the boy's blanket shifts",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

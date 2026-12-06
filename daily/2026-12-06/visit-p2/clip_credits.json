@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 248156,
+  "user": "Ian5152",
+  "query": "dark door breaking",
+  "tags": "waves, aerial view, drone view, sea, ocean, splash, spray, breaking waves, surf, foam, scenery, tide, wave action, dark water, gloomy, nature"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A small boy sitting up in a dark bed, wide eyes looking at a doorway, blanket clutched, warm lamp glow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A man in a grey shirt standing in a bedroom doorway smiling, his identical double standing beside the child's bed, both faces half in shadow",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the smiling man slowly tilts his head toward the other man",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}
