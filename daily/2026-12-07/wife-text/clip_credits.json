@@ -1,0 +1,43 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Raj on a sofa in a dark living room staring at his glowing phone, the front door in the background, a staircase leading up",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the phone screen glows brighter as Raj slowly looks toward the front door",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera asleep in a bed upstairs seen from the dark bedroom doorway, her back to the camera, moonlight on the blanket",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the blanket rises and falls with slow breathing",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A brass front door lock close-up, a key slowly turning from the outside, hallway lit amber from behind",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the lock handle turns slowly by itself",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Raj standing frozen at the closed front door in a dark hallway, a woman's silhouette visible behind the frosted glass, amber porch light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "id": 20114,
+  "user": "PublicDomainPictures",
+  "query": "dark figure bedroom",
+  "tags": "statue, dark, priest, religion, stone, gothic, sculpture, mystery, spooky, medieval, disguise, hood, statue, statue, priest, priest, priest, priest, priest, medieval, medieval, medieval, hood",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/statue-dark-priest-religion-stone-20114/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.87, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

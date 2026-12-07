@@ -1,0 +1,114 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-07/wife-text/clip4_ai.jpg daily/2026-12-07/wife-text/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-07/wife-text/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-07/wife-text/clip5_photo.jpg daily/2026-12-07/wife-text/clip5.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-07/wife-text/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-07/wife-text --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=40  spoken=24.0s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-07/wife-text
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5cafd1c8d380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5cafd1d9c940] Error muxing a packet
+[out#0/rawvideo @ 0x5cafd1d9c940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5cafd1d9c940] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5cafd1d9c940] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5cafd1d9c940] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-07/wife-text
+done daily/2026-12-07/wife-text/short.mp4  27.0s  112 MB
+
+[vost#0:0/rawvideo @ 0x6459bdff5380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6459be104940] Error muxing a packet
+[out#0/rawvideo @ 0x6459be104940] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x580b3f3c8a80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x580b3f3c8280] Error muxing a packet
+[out#0/rawvideo @ 0x580b3f3c8280] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x580b3f3c8280] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5e4e707b2840] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5e4e707b24c0] Error muxing a packet
+[out#0/rawvideo @ 0x5e4e707b24c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e4e707b24c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56673052c240] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56673052bec0] Error muxing a packet
+[out#0/rawvideo @ 0x56673052bec0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56673052bec0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6459be104940] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x556575c391c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x556575cc9d40] Error muxing a packet
+[out#0/rawvideo @ 0x556575cc9d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x556575cc9d40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e4e707b24c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5e4e707b24c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x556575cc9d40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x556575cc9d40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6459be104940] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6459be104940] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x56673052bec0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56673052bec0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x580b3f3c8280] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x580b3f3c8280] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-07/wife-text --publish-at 2026-12-12T12:30:00+05:30
+uploading 7%
+uploading 14%
+uploading 22%
+uploading 29%
+uploading 37%
+uploading 44%
+uploading 52%
+uploading 59%
+uploading 67%
+uploading 74%
+uploading 82%
+uploading 89%
+uploading 97%
+{
+ "id": "RkkNAAMbejY",
+ "url": "https://youtube.com/shorts/RkkNAAMbejY",
+ "privacy": "private",
+ "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

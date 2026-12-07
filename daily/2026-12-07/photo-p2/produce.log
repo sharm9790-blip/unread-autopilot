@@ -1,0 +1,81 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-07/photo-p2/clip2_ai.jpg daily/2026-12-07/photo-p2/clip2.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_ai.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-07/photo-p2/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-07/photo-p2 --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=44  spoken=21.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-07/photo-p2
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x632fa9ecb280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x632fa9ecaf00] Error muxing a packet
+[out#0/rawvideo @ 0x632fa9ecaf00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x632fa9ecaf00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x632fa9ecaf00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x632fa9ecaf00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-07/photo-p2
+done daily/2026-12-07/photo-p2/short.mp4  24.4s  101 MB
+
+[vost#0:0/rawvideo @ 0x5f47389d8280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f47389d7f00] Error muxing a packet
+[out#0/rawvideo @ 0x5f47389d7f00] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x586978b7bb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x586978b7b800] Error muxing a packet
+[out#0/rawvideo @ 0x586978b7b800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x586978b7b800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x61a7f283b440] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x61a7f283ac40] Error muxing a packet
+[out#0/rawvideo @ 0x61a7f283ac40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x61a7f283ac40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f47389d7f00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x61a7f283ac40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x61a7f283ac40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x586978b7b800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x586978b7b800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5f47389d7f00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f47389d7f00] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-07/photo-p2 --publish-at 2026-12-12T19:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 24%
+uploading 33%
+uploading 41%
+uploading 49%
+uploading 58%
+uploading 66%
+uploading 74%
+uploading 83%
+uploading 91%
+uploading 99%
+{
+ "id": "KgskS6w2QB0",
+ "url": "https://youtube.com/shorts/KgskS6w2QB0",
+ "privacy": "private",
+ "title": "Class Photo \u00b7 Pt 2: She Said: Thank You for Keeping Her Warm #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

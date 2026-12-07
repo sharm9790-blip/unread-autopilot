@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 14025,
+  "user": "Templune",
+  "query": "old photo album pages",
+  "tags": "seo, marketing, video marketing, web design, web page, digital, digital marketing, responsive, websites, design, computer, improvement, web navigator, photo, web positioning, web browsers, positioning, browsers, mobile, web, seo positioning, laptop, cloud, pc, icon, job, networks, page, illustration, logo, relax, online marketing, colour"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "An old school class photo of children in rows, a tall woman in a green saree standing behind one small girl, slightly blurred, aged paper",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small girl in school uniform walking home along a dusty lane at dusk with a tall woman in a green saree walking silently a step behind her, seen from afar",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the woman in green slowly places her hand on the girl's shoulder",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 230248,
+  "user": "Matthias_Groeneveld",
+  "query": "school gate afternoon",
+  "tags": "sunset, canal, city, light, afternoon, houses, urban, traffic"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Outside a school gate at pickup time, a small girl in uniform running with open arms toward a tall woman in a green saree, a mother standing frozen behind in the foreground",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A tall woman in a green saree holding a small girl, looking back over her shoulder toward the camera, face half in shadow, dusk light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the woman slowly turns her head and her smile widens",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

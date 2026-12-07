@@ -246,5 +246,36 @@
   "end": 20.49,
   "asset": "HffoQIWVEXY.mp4",
   "series": null
+ },
+ "9juGvYqoud8": {
+  "title": "Class Photo · Pt 1: A Woman Stands Behind My Daughter. Every Year.",
+  "publish_at": "2026-12-12T18:00:00+05:30",
+  "end": 23.59,
+  "asset": "9juGvYqoud8.mp4",
+  "series": {
+   "name": "Class Photo",
+   "part": 1,
+   "of": 2,
+   "episode": "A Woman Stands Behind My Daughter. Every Year."
+  }
+ },
+ "KgskS6w2QB0": {
+  "title": "Class Photo · Pt 2: She Said: Thank You for Keeping Her Warm",
+  "publish_at": "2026-12-12T19:30:00+05:30",
+  "end": 19.47,
+  "asset": "KgskS6w2QB0.mp4",
+  "series": {
+   "name": "Class Photo",
+   "part": 2,
+   "of": 2,
+   "episode": "She Said: Thank You for Keeping Her Warm"
+  }
+ },
+ "RkkNAAMbejY": {
+  "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs.",
+  "publish_at": "2026-12-12T12:30:00+05:30",
+  "end": 21.86,
+  "asset": "RkkNAAMbejY.mp4",
+  "series": null
  }
 }
