@@ -1,0 +1,248 @@
+{
+ "title": "Class Photo · Pt 2: She Said: Thank You for Keeping Her Warm",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "ran"
+ ],
+ "glitch": [
+  "smiled",
+  "warm"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "pickup"
+  },
+  {
+   "type": "sting",
+   "at": "smiled"
+  },
+  {
+   "type": "sting",
+   "at": "warm"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "pickup-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiled-0.2"
+  },
+  {
+   "type": "title",
+   "start": "warm-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "I KEPT HER",
+     "at": "warm-0.1",
+     "delay": 0
+    },
+    {
+     "text": "WARM FOR",
+     "at": "warm-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "SOMEONE ELSE.",
+     "at": "warm-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER WAVE BACK",
+   "AT THE AUNTY"
+  ],
+  "sub": "thank you for keeping her warm"
+ },
+ "question": "Whose child is she?",
+ "hook": {
+  "lines": [
+   "NEVER WAVE BACK",
+   "AT THE AUNTY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Class Photo · Pt 2: She Said: Thank You for Keeping Her Warm #creepy #horror",
+  "playlist": "scary",
+  "description": "At school pickup my daughter ran past me into the arms of the woman in green. She thanked me.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "क्लास फोटो · भाग 2: उसने कहा: उसे गर्म रखने का शुक्रिया #creepy #horror",
+    "description": "स्कूल से लेने गई तो बेटी मुझे छोड़ एक अजनबी की बाँहों में दौड़ गई।\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "வகுப்பு புகைப்படம் · பகுதி 2: அவள் சொன்னாள்: அவளை சூடாக வைத்ததற்கு நன்றி #creepy #horror",
+    "description": "பள்ளியில் மகள் என்னைத் தாண்டி ஒரு அந்நியப் பெண்ணிடம் ஓடினாள்.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "క్లాస్ ఫోటో · భాగం 2: ఆమె అంది: ఆమెను వెచ్చగా ఉంచినందుకు థాంక్స్ #creepy #horror",
+    "description": "స్కూల్ దగ్గర నా కూతురు నన్ను దాటి ఒక అపరిచితురాలి చేతుల్లోకి పరుగెత్తింది.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "ক্লাস ফটো · পর্ব ২: সে বলল: ওকে গরম রাখার জন্য ধন্যবাদ #creepy #horror",
+    "description": "স্কুলে আমার মেয়ে আমাকে পেরিয়ে এক অচেনা নারীর কোলে ছুটে গেল।\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "क्लास फोटो · भाग २: ती म्हणाली: तिला उबदार ठेवल्याबद्दल धन्यवाद #creepy #horror",
+    "description": "शाळेतून घ्यायला गेले तर मुलगी मला ओलांडून एका अनोळखी बाईच्या मिठीत धावली.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "کلاس فوٹو · حصہ 2: اس نے کہا: اسے گرم رکھنے کا شکریہ #creepy #horror",
+    "description": "اسکول میں میری بیٹی مجھے چھوڑ کر ایک اجنبی عورت کی بانہوں میں دوڑ گئی۔\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Class Photo · Pt 2: Sabi Niya: Salamat sa Pag-aalaga sa Kanya #creepy #horror",
+    "description": "Sa sundo, tumakbo ang anak ko sa bisig ng isang estranghero.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Foto Kelas · Bag. 2: Katanya: Terima Kasih Sudah Menjaganya Hangat #creepy #horror",
+    "description": "Saat dijemput, putriku berlari melewatiku ke pelukan orang asing.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Gambar Kelas · Bhg 2: Katanya: Terima Kasih Jaga Dia Tetap Hangat #creepy #horror",
+    "description": "Ketika mengambilnya, anak saya berlari melepasi saya ke pelukan orang asing.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အတန်းဓာတ်ပုံ · အပိုင်း ၂- သူပြောတယ်- သူ့ကို နွေးထွေးအောင်ထားလို့ ကျေးဇူး #creepy #horror",
+    "description": "ကျောင်းကြိုချိန် သမီးက ကျွန်မကိုကျော်ပြီး လူစိမ်းတစ်ယောက်ရဲ့ ရင်ခွင်ထဲ ပြေးဝင်သွားတယ်။\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "รูปหมู่ประจำชั้น · ตอน 2: เธอบอก: ขอบคุณที่ดูแลเธอให้อุ่น #creepy #horror",
+    "description": "ตอนรับกลับ ลูกสาววิ่งผ่านผมไปเข้าอ้อมแขนคนแปลกหน้า\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Ảnh Lớp · Phần 2: Bà Nói: Cảm Ơn Đã Giữ Ấm Cho Con Bé #creepy #horror",
+    "description": "Lúc đón, con gái tôi chạy qua tôi vào vòng tay người lạ.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Foto de Clase · Pt 2: Dijo: Gracias por Mantenerla Calentita #creepy #horror",
+    "description": "A la salida, mi hija corrió hacia los brazos de una extraña.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Foto da Turma · Pt 2: Ela Disse: Obrigada por Mantê-la Aquecida #creepy #horror",
+    "description": "Na saída, minha filha correu para os braços de uma estranha.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Photo de Classe · Pt 2 : Merci de l'Avoir Gardée au Chaud #creepy #horror",
+    "description": "À la sortie, ma fille a couru dans les bras d'une inconnue.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Klassenfoto · Teil 2: Sie Sagte: Danke fürs Warmhalten #creepy #horror",
+    "description": "Bei der Abholung rannte meine Tochter in die Arme einer Fremden.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Foto di Classe · Pt 2: Ha Detto: Grazie per Averla Tenuta al Caldo #creepy #horror",
+    "description": "All'uscita, mia figlia è corsa tra le braccia di una sconosciuta.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Klasfoto · Deel 2: Ze Zei: Bedankt voor het Warm Houden #creepy #horror",
+    "description": "Bij het ophalen rende mijn dochter in de armen van een vreemde.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Klassfoto · Del 2: Hon Sa: Tack för att Du Höll Henne Varm #creepy #horror",
+    "description": "Vid hämtningen sprang min dotter förbi mig in i en främlings famn.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Zdjęcie Klasowe · Cz. 2: Powiedziała: Dziękuję za Ogrzanie Jej #creepy #horror",
+    "description": "Przy odbiorze córka przebiegła obok mnie w ramiona obcej kobiety.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Фото Класса · Ч. 2: Она Сказала: Спасибо, Что Согрели Её #creepy #horror",
+    "description": "На выходе из школы дочь пробежала мимо меня в объятия незнакомки.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Sınıf Fotoğrafı · Böl. 2: Dedi ki: Onu Sıcak Tuttuğun İçin Sağ Ol #creepy #horror",
+    "description": "Okul çıkışında kızım yanımdan geçip bir yabancının kollarına koştu.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "صورة الصف · ج2: قالت: شكرًا لأنك أبقيتها دافئة #creepy #horror",
+    "description": "عند الاستلام ركضت ابنتي من جانبي إلى أحضان غريبة.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "集合写真 Pt 2: 女は言った「あの子を温めてくれてありがとう」 #creepy #horror",
+    "description": "お迎えで、娘は私を素通りして見知らぬ女の腕へ走った。\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "단체 사진 · 2부: 그녀가 말했다: 그 애를 따뜻하게 지켜줘서 고마워 #creepy #horror",
+    "description": "하교 때 딸은 나를 지나쳐 낯선 여자의 품으로 달려갔다.\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "班级合照 · 第2部分：她说：谢谢你替我把她捂暖 #creepy #horror",
+    "description": "接孩子时，女儿从我身边跑过，扑进陌生女人怀里。\n\nWhose child is she? Tell me in the comments 👇\n📤 Send this to the friend who picks their kids up from school 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Class Photo",
+  "part": 2,
+  "of": 2,
+  "episode": "She Said: Thank You for Keeping Her Warm"
+ }
+}

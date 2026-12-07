@@ -1,0 +1,257 @@
+{
+ "title": "Class Photo · Pt 1: A Woman Stands Behind My Daughter. Every Year.",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "walks"
+ ],
+ "glitch": [
+  "hand",
+  "walks"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "check"
+  },
+  {
+   "type": "heartbeat",
+   "at": "behind"
+  },
+  {
+   "type": "buzz",
+   "at": "grade"
+  },
+  {
+   "type": "sting",
+   "at": "walks"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "behind-0.2"
+  },
+  {
+   "type": "card",
+   "start": "grade-0.2",
+   "avatar": "!",
+   "title": "Class photo · Grade 4",
+   "lines": [
+    "Same woman.",
+    "Closer."
+   ]
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "walks-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Class Photo continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "CHECK YOUR KID'S",
+   "CLASS PHOTOS"
+  ],
+  "sub": "a woman in green, every year"
+ },
+ "question": "Would you check your photos?",
+ "hook": {
+  "lines": [
+   "CHECK YOUR KID'S",
+   "CLASS PHOTOS"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Class Photo · Pt 1: A Woman Stands Behind My Daughter. Every Year. #creepy #horror",
+  "playlist": "scary",
+  "description": "Check your child's old class photos. A woman in green stands behind my daughter. Every year, closer.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "क्लास फोटो · भाग 1: मेरी बेटी के पीछे एक औरत। हर साल #creepy #horror",
+    "description": "हर क्लास फोटो में मेरी बेटी के पीछे हरी साड़ी वाली औरत खड़ी है।\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "வகுப்பு புகைப்படம் · பகுதி 1: மகள் பின்னால் ஒரு பெண். ஒவ்வொரு வருடமும் #creepy #horror",
+    "description": "ஒவ்வொரு வகுப்பு புகைப்படத்திலும் என் மகள் பின்னால் பச்சை உடை பெண் நிற்கிறாள்.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "క్లాస్ ఫోటో · భాగం 1: నా కూతురి వెనుక ఒక స్త్రీ. ప్రతి సంవత్సరం #creepy #horror",
+    "description": "ప్రతి క్లాస్ ఫోటోలో నా కూతురి వెనుక ఆకుపచ్చ చీర స్త్రీ నిలబడి ఉంది.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "ক্লাস ফটো · পর্ব ১: মেয়ের পেছনে এক নারী। প্রতি বছর #creepy #horror",
+    "description": "প্রতিটি ক্লাস ফটোতে আমার মেয়ের পেছনে সবুজ শাড়ির এক নারী দাঁড়িয়ে।\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "क्लास फोटो · भाग १: मुलीच्या मागे एक बाई. दरवर्षी #creepy #horror",
+    "description": "प्रत्येक क्लास फोटोत माझ्या मुलीच्या मागे हिरव्या साडीतली बाई उभी आहे.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "کلاس فوٹو · حصہ 1: میری بیٹی کے پیچھے ایک عورت۔ ہر سال #creepy #horror",
+    "description": "ہر کلاس فوٹو میں میری بیٹی کے پیچھے سبز ساڑھی والی عورت کھڑی ہے۔\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Class Photo · Pt 1: May Babae sa Likod ng Anak Ko. Taon-taon #creepy #horror",
+    "description": "Sa bawat class photo, may babaeng naka-berde sa likod ng anak ko.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Foto Kelas · Bag. 1: Ada Wanita di Belakang Putriku. Tiap Tahun #creepy #horror",
+    "description": "Di setiap foto kelas, wanita berbaju hijau berdiri di belakang putriku.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Gambar Kelas · Bhg 1: Ada Wanita di Belakang Anak Saya. Setiap Tahun #creepy #horror",
+    "description": "Dalam setiap gambar kelas, wanita berbaju hijau berdiri di belakang anak saya.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အတန်းဓာတ်ပုံ · အပိုင်း ၁- သမီးနောက်မှာ အမျိုးသမီးတစ်ယောက်။ နှစ်တိုင်း #creepy #horror",
+    "description": "အတန်းဓာတ်ပုံတိုင်းမှာ သမီးနောက်မှာ အစိမ်းရောင်ဝတ်အမျိုးသမီး ရပ်နေတယ်။\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "รูปหมู่ประจำชั้น · ตอน 1: ผู้หญิงยืนหลังลูกสาวผม ทุกปี #creepy #horror",
+    "description": "ในรูปหมู่ประจำชั้นทุกปี มีผู้หญิงชุดเขียวยืนอยู่หลังลูกสาวผม\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Ảnh Lớp · Phần 1: Có Người Phụ Nữ Sau Lưng Con Gái Tôi. Mỗi Năm #creepy #horror",
+    "description": "Trong mọi tấm ảnh lớp, một người phụ nữ áo xanh đứng sau con gái tôi.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Foto de Clase · Pt 1: Una Mujer Detrás de Mi Hija. Cada Año #creepy #horror",
+    "description": "En cada foto de clase, una mujer de verde está detrás de mi hija.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Foto da Turma · Pt 1: Uma Mulher Atrás da Minha Filha. Todo Ano #creepy #horror",
+    "description": "Em toda foto da turma, uma mulher de verde fica atrás da minha filha.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Photo de Classe · Pt 1 : Une Femme Derrière Ma Fille. Chaque Année #creepy #horror",
+    "description": "Sur chaque photo de classe, une femme en vert se tient derrière ma fille.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Klassenfoto · Teil 1: Eine Frau Hinter Meiner Tochter. Jedes Jahr #creepy #horror",
+    "description": "Auf jedem Klassenfoto steht eine Frau in Grün hinter meiner Tochter.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Foto di Classe · Pt 1: Una Donna Dietro Mia Figlia. Ogni Anno #creepy #horror",
+    "description": "In ogni foto di classe, una donna in verde sta dietro mia figlia.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Klasfoto · Deel 1: Een Vrouw Achter Mijn Dochter. Elk Jaar #creepy #horror",
+    "description": "Op elke klasfoto staat een vrouw in het groen achter mijn dochter.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Klassfoto · Del 1: En Kvinna Bakom Min Dotter. Varje År #creepy #horror",
+    "description": "På varje klassfoto står en kvinna i grönt bakom min dotter.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Zdjęcie Klasowe · Cz. 1: Kobieta za Moją Córką. Co Roku #creepy #horror",
+    "description": "Na każdym zdjęciu klasowym kobieta w zieleni stoi za moją córką.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Фото Класса · Ч. 1: Женщина За Спиной Моей Дочери. Каждый Год #creepy #horror",
+    "description": "На каждом фото класса за спиной моей дочери стоит женщина в зелёном.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Sınıf Fotoğrafı · Böl. 1: Kızımın Arkasında Bir Kadın. Her Yıl #creepy #horror",
+    "description": "Her sınıf fotoğrafında kızımın arkasında yeşilli bir kadın duruyor.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "صورة الصف · ج1: امرأة خلف ابنتي. كل عام #creepy #horror",
+    "description": "في كل صورة صف تقف امرأة بالأخضر خلف ابنتي.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "集合写真 Pt 1: 娘の後ろに女がいる。毎年 #creepy #horror",
+    "description": "クラスの集合写真の毎年、緑の服の女が娘の後ろに立っている。\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "단체 사진 · 1부: 딸 뒤에 한 여자가 있다. 매년 #creepy #horror",
+    "description": "학급 단체 사진마다 초록 옷의 여자가 딸 뒤에 서 있다.\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "班级合照 · 第1部分：女儿身后站着一个女人。每一年 #creepy #horror",
+    "description": "每张班级合照里，一个穿绿衣的女人都站在我女儿身后。\n\nWould you check your photos? Tell me in the comments 👇\n📤 Send this to the friend whose kid has a school photo on the fridge 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Class Photo",
+  "part": 1,
+  "of": 2,
+  "episode": "A Woman Stands Behind My Daughter. Every Year."
+ }
+}

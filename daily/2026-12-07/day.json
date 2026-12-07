@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-07",
+ "order": [
+  "wife-text",
+  "photo-p1",
+  "photo-p2"
+ ],
+ "schedule": {
+  "wife-text": "2026-12-07T12:30:00+05:30",
+  "photo-p1": "2026-12-07T18:00:00+05:30",
+  "photo-p2": "2026-12-07T19:30:00+05:30"
+ },
+ "clips": {
+  "wife-text": [
+   {
+    "ai": "Raj on a sofa in a dark living room staring at his glowing phone, the front door in the background, a staircase leading up",
+    "key": true,
+    "motion": "the phone screen glows brighter as Raj slowly looks toward the front door",
+    "move": "dolly-in",
+    "fallback": "phone screen dark room"
+   },
+   {
+    "ai": "Meera asleep in a bed upstairs seen from the dark bedroom doorway, her back to the camera, moonlight on the blanket",
+    "motion": "the blanket rises and falls with slow breathing",
+    "move": "pan-left",
+    "fallback": "dark bedroom sleeping"
+   },
+   {
+    "ai": "A brass front door lock close-up, a key slowly turning from the outside, hallway lit amber from behind",
+    "motion": "the lock handle turns slowly by itself",
+    "move": "dolly-in",
+    "fallback": "door lock dark"
+   },
+   {
+    "ai": "Raj standing frozen at the closed front door in a dark hallway, a woman's silhouette visible behind the frosted glass, amber porch light",
+    "motion": "the silhouette behind the glass slowly leans closer to the door",
+    "move": "dolly-out",
+    "fallback": "dark door silhouette"
+   },
+   {
+    "ai": "Meera sitting bolt upright in bed upstairs, eyes open, facing the doorway, her face in shadow, teal moonlight",
+    "key": true,
+    "motion": "Meera's head slowly turns toward the stairs",
+    "move": "rise",
+    "fallback": "dark figure bedroom"
+   }
+  ],
+  "photo-p1": [
+   "old photo album pages",
+   {
+    "ai": "An old school class photo of children in rows, a tall woman in a green saree standing behind one small girl, slightly blurred, aged paper",
+    "move": "dolly-in",
+    "fallback": "old school photograph"
+   },
+   {
+    "ai": "A small girl in school uniform walking home along a dusty lane at dusk with a tall woman in a green saree walking silently a step behind her, seen from afar",
+    "motion": "the woman in green slowly places her hand on the girl's shoulder",
+    "fallback": "child walking lane dusk"
+   }
+  ],
+  "photo-p2": [
+   "school gate afternoon",
+   {
+    "ai": "Outside a school gate at pickup time, a small girl in uniform running with open arms toward a tall woman in a green saree, a mother standing frozen behind in the foreground",
+    "move": "dolly-in",
+    "fallback": "school gate children"
+   },
+   {
+    "ai": "A tall woman in a green saree holding a small girl, looking back over her shoulder toward the camera, face half in shadow, dusk light",
+    "motion": "the woman slowly turns her head and her smile widens",
+    "fallback": "dark figure dusk"
+   }
+  ]
+ }
+}

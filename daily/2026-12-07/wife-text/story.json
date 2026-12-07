@@ -1,0 +1,271 @@
+{
+ "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs.",
+ "format": "text-story",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "key"
+ ],
+ "glitch": [
+  "honey",
+  "stopped"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "my"
+  },
+  {
+   "type": "heartbeat",
+   "at": "upstairs"
+  },
+  {
+   "type": "knock",
+   "at": "key"
+  },
+  {
+   "type": "sting",
+   "at": "stopped"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "upstairs-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "key-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "honey-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "snoring-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "WHO WAS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "AT THE",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "DOOR?",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you open it?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "WIFE TEXTED:",
+   "LOCK THE DOOR"
+  ],
+  "sub": "she was asleep upstairs"
+ },
+ "question": "Open the door or not?",
+ "hook": {
+  "lines": [
+   "WIFE TEXTED:",
+   "LOCK THE DOOR"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs. #creepy #horror",
+  "playlist": "scary",
+  "description": "My wife texted: lock the door, I'm outside. She was upstairs asleep. Then a key turned.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पत्नी ने मैसेज किया: दरवाज़ा बंद कर दो। वह ऊपर सो रही थी #creepy #horror",
+    "description": "पत्नी ने मैसेज किया: दरवाज़ा बंद कर दो। वह ऊपर सो रही थी।\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மனைவி மெசேஜ் செய்தாள்: கதவைப் பூட்டு. அவள் மேலே தூங்கினாள் #creepy #horror",
+    "description": "மனைவி மெசேஜ் செய்தாள்: கதவைப் பூட்டு. ஆனால் அவள் மேலே தூங்கிக்கொண்டிருந்தாள்.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "భార్య మెసేజ్ చేసింది: తలుపు వేసేయ్. ఆమె పైన నిద్రపోతోంది #creepy #horror",
+    "description": "భార్య మెసేజ్ చేసింది: తలుపు వేసేయ్. కానీ ఆమె పైన నిద్రపోతోంది.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "স্ত্রী মেসেজ করল: দরজা বন্ধ করো। সে ওপরে ঘুমিয়ে ছিল #creepy #horror",
+    "description": "স্ত্রী মেসেজ করল: দরজা বন্ধ করো। অথচ সে ওপরে ঘুমিয়ে ছিল।\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "बायकोचा मेसेज: दार लावून घे. ती वर झोपली होती #creepy #horror",
+    "description": "बायकोचा मेसेज आला: दार लावून घे. पण ती वर झोपली होती.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیوی نے میسج کیا: دروازہ بند کر لو۔ وہ اوپر سو رہی تھی #creepy #horror",
+    "description": "بیوی نے میسج کیا: دروازہ بند کر لو۔ مگر وہ اوپر سو رہی تھی۔\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Nag-text si Misis: Isara ang Pinto. Tulog Siya sa Taas #creepy #horror",
+    "description": "Nag-text si Misis: Isara ang pinto. Pero tulog siya sa taas.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Istriku Kirim Pesan: Kunci Pintu. Dia Tidur di Atas #creepy #horror",
+    "description": "Istriku mengirim pesan: kunci pintu. Padahal dia tidur di atas.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Isteri Hantar Mesej: Kunci Pintu. Dia Tidur di Atas #creepy #horror",
+    "description": "Isteri saya hantar mesej: kunci pintu. Padahal dia tidur di atas.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ဇနီးက စာပို့တယ်- တံခါးပိတ်ပါ။ သူက အပေါ်ထပ်မှာ အိပ်နေတယ် #creepy #horror",
+    "description": "ဇနီးက \"တံခါးပိတ်ပါ\" ဆိုပြီး စာပို့တယ်။ ဒါပေမဲ့ သူ အပေါ်ထပ်မှာ အိပ်နေတာ။\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ภรรยาส่งข้อความ: ล็อกประตู แต่เธอหลับอยู่ข้างบน #creepy #horror",
+    "description": "ภรรยาส่งข้อความว่า ล็อกประตู แต่เธอหลับอยู่ชั้นบน\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Vợ Nhắn: Khóa Cửa Lại. Cô Ấy Đang Ngủ Trên Lầu #creepy #horror",
+    "description": "Vợ nhắn tin: khóa cửa lại. Nhưng cô ấy đang ngủ trên lầu.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Esposa Escribió: Cierra la Puerta. Dormía Arriba #creepy #horror",
+    "description": "Mi esposa escribió: cierra la puerta. Pero dormía arriba.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Esposa Mandou: Tranque a Porta. Ela Dormia Lá em Cima #creepy #horror",
+    "description": "Minha esposa mandou: tranque a porta. Mas ela dormia lá em cima.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Femme a Écrit : Verrouille la Porte. Elle Dormait en Haut #creepy #horror",
+    "description": "Ma femme a écrit : verrouille la porte. Mais elle dormait en haut.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Frau Schrieb: Schließ die Tür ab. Sie Schlief Oben #creepy #horror",
+    "description": "Meine Frau schrieb: Schließ die Tür ab. Doch sie schlief oben.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Moglie Ha Scritto: Chiudi a Chiave. Dormiva di Sopra #creepy #horror",
+    "description": "Mia moglie ha scritto: chiudi a chiave. Ma dormiva di sopra.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Vrouw Appte: Doe de Deur Op Slot. Ze Sliep Boven #creepy #horror",
+    "description": "Mijn vrouw appte: doe de deur op slot. Maar ze sliep boven.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Fru Skrev: Lås Dörren. Hon Sov Däruppe #creepy #horror",
+    "description": "Min fru skrev: lås dörren. Men hon sov däruppe.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Żona Napisała: Zamknij Drzwi. Spała na Górze #creepy #horror",
+    "description": "Żona napisała: zamknij drzwi. Ale spała na górze.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Жена Написала: Закрой Дверь. Она Спала Наверху #creepy #horror",
+    "description": "Жена написала: закрой дверь. Но она спала наверху.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Karım Yazdı: Kapıyı Kilitle. O Üst Katta Uyuyordu #creepy #horror",
+    "description": "Karım yazdı: kapıyı kilitle. Ama o üst katta uyuyordu.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "زوجتي كتبت: أقفل الباب. كانت نائمة في الطابق العلوي #creepy #horror",
+    "description": "زوجتي كتبت: أقفل الباب. لكنها كانت نائمة في الطابق العلوي.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "妻から「ドアの鍵を閉めて」。妻は二階で寝ていた #creepy #horror",
+    "description": "妻から「鍵を閉めて」とメッセージ。でも妻は二階で寝ていた。\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "아내가 문자했다: 문 잠가. 아내는 위층에서 자고 있었다 #creepy #horror",
+    "description": "아내가 문 잠그라고 문자했다. 하지만 아내는 위층에서 자고 있었다.\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "妻子发消息：锁好门。她明明在楼上睡觉 #creepy #horror",
+    "description": "妻子发来消息：锁好门。可她正在楼上睡觉。\n\nOpen the door or not? Tell me in the comments 👇\n📤 Send this to the friend who always forgets to lock the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Raj: Indian man, 32, short black hair, blue shirt. Meera: Indian woman, 30, long black hair, white nightdress."
+}
