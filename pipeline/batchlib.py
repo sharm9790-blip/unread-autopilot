@@ -72,10 +72,13 @@ def series(name, part, of, episode):
 
 # The recurring cast (since 2026-12-09): every Short is a night in Meera's life. Pictures are drawn from
 # state/character/cast_ref.jpg so the faces stay identical day to day. Keep this text in sync with that sheet.
-CAST = ("Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind "
-        "eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card. "
-        "Pihu: her daughter, 6, short black bob with a fringe, big eyes, yellow nightdress with white stars, worn pink "
-        "rabbit toy. Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell.")
+CAST_PARTS = {
+    "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired "
+             "kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+    "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow "
+            "nightdress with white stars, worn pink rabbit toy.",
+    "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."}
+CAST = " ".join(CAST_PARTS.values())
 
 
 class Day:
@@ -125,7 +128,7 @@ class Day:
                             "tags": TAG_LIST}}
         if look == "2d":  # fully animated Short: every clip is an AI picture of the recurring cast, then animated
             story["look"], story["cast"] = "2d", True
-            story["characters"] = (CAST + " " + characters).strip()
+            story["characters"], story["cast_parts"] = characters.strip(), CAST_PARTS
         if langs:  # {"hi": {"title": ..., "hook": ...}, ...}: localized title + description (rest stays English)
             rest = story["upload"]["description"].split("\n\n", 1)[1]
             story["upload"]["localizations"] = {

@@ -156,11 +156,18 @@ def fetch_ai(spec, dest, i, log=None, story=None):
     look = story.get("look", "cinematic")
     prompt = spec["ai"]
     ref = None
-    if look == "2d" and story.get("characters"):  # same characters in every picture
-        prompt = f"{prompt}. Characters (draw them exactly like this): {story['characters']}"
+    parts = story.get("cast_parts") or {}
+    named = [k for k in parts if k.lower() in prompt.lower()]  # only the cast members this picture names
+    if look == "2d" and named:
         cast = os.path.join(HERE, "..", "state", "character", "cast_ref.jpg")
-        if story.get("cast") and spec.get("cast", True) and os.path.exists(cast):
-            ref = cast  # recurring Meera / Pihu / Kaali: FLUX.2 edit from the reference sheet
+        others = [k for k in parts if k not in named]
+        prompt = (f"{prompt}. ONLY {' and '.join(named)} from the reference appear in this picture"
+                  + (f"; {', '.join(others)} must NOT appear" if others else "") + ". "
+                  + " ".join(parts[k] for k in named))
+        if spec.get("cast", True) and os.path.exists(cast):
+            ref = cast  # recurring cast: FLUX.2 edit from the reference sheet keeps faces identical
+    if look == "2d" and story.get("characters"):  # one-off extra characters of this story
+        prompt = f"{prompt} Other characters (draw them exactly like this): {story['characters']}"
     try:
         # 2D Shorts: FLUX.2 for the hook + twist pictures ("key": true), cheap FLUX schnell for the rest
         im = falgen.image(prompt, img, look=look, fast=(look == "2d" and not spec.get("key")), ref=ref)
