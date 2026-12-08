@@ -4,7 +4,7 @@
     image(prompt, out_jpg)                    FLUX.2 dev still, 1080x1920, house horror style added
     video(image_url, motion, out_mp4, dur=6)  Seedance Pro Fast 720p clip animated from that still
 
-Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 1.20).
+Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 1.30).
 Every charge is logged in state/fal_spend.json (committed by the workflow), so the cap holds across runs.
 Raises Unavailable when there is no key, the cap would be crossed, or fal fails, so callers can fall back
 to free Pixabay footage + parallax and the daily run never breaks.
@@ -27,6 +27,7 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 IMAGE_MODEL = os.environ.get("FAL_IMAGE_MODEL", "fal-ai/flux-2")
 VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/kling-video/v2.5-turbo/standard/image-to-video")  # best animation in the 2026-11-29 test; 1 Short/day from Dec 9. Was Seedance Pro Fast  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
 # fallback prices if the pricing API is unreachable (USD); deliberately on the high side
+EDIT_IMAGE_MODEL = "fal-ai/flux-2/edit"  # same character every day: draws from the cast reference sheet
 FAST_IMAGE_MODEL = os.environ.get("FAL_FAST_IMAGE_MODEL", "fal-ai/flux/schnell")  # cheap in-between 2D pictures
 FALLBACK = {"fal-ai/flux-2": ("megapixels", 0.015), "creatify/boreal": ("seconds", 0.012),
             "fal-ai/minimax/hailuo-02-fast/image-to-video": ("seconds", 0.017),
@@ -124,7 +125,7 @@ def spent_today():
 
 
 def cap():
-    return float(os.environ.get("FAL_DAILY_CAP", "1.20"))
+    return float(os.environ.get("FAL_DAILY_CAP", "1.30"))
 
 
 def _reserve(usd, what):
@@ -178,17 +179,28 @@ def _download(url, out):
     open(out, "wb").write(data)
 
 
-def image(prompt, out, w=1088, h=1920, style=True, look="cinematic", fast=False):
+def _data_uri(path):
+    import base64
+    return "data:image/jpeg;base64," + base64.b64encode(open(path, "rb").read()).decode()
+
+
+def image(prompt, out, w=1088, h=1920, style=True, look="cinematic", fast=False, ref=None):
     """FLUX.2 dev still -> out (jpeg). Returns {"url", "usd", "model"}. 1088 wide (multiple of 16); parallax crops.
     look="2d" -> STYLE_2D; fast=True -> FLUX schnell (~1/7 the price) for in-between pictures."""
-    model = FAST_IMAGE_MODEL if fast else IMAGE_MODEL
-    usd = cost(model, megapixels=w * h / 1e6)
+    model = EDIT_IMAGE_MODEL if ref else FAST_IMAGE_MODEL if fast else IMAGE_MODEL
+    usd = 0.012 * (1 + w * h / 1e6) if ref else cost(model, megapixels=w * h / 1e6)
     _reserve(usd, f"image {model}")
     sty = STYLE_2D if look == "2d" else STYLE
     try:
-        r = _run(model, {"prompt": f"{prompt.strip()}. {sty}" if style else prompt,
-                               "image_size": {"width": w, "height": h}, "num_images": 1,
-                               "output_format": "jpeg", "enable_safety_checker": True}, timeout=300)
+        args = {"prompt": f"{prompt.strip()}. {sty}" if style else prompt,
+                "image_size": {"width": w, "height": h}, "num_images": 1,
+                "output_format": "jpeg", "enable_safety_checker": True}
+        if ref:  # keep the recurring characters identical: same faces, hair, clothes and colours as the sheet
+            args["prompt"] = ("Use the reference image only for what the characters look like (same faces, hair, clothes, "
+                              "colours, cat). Draw a NEW full scene, not a character sheet, no plain background. "
+                              + args["prompt"])
+            args["image_urls"] = [_data_uri(ref)]
+        r = _run(model, args, timeout=300)
         if any(r.get("has_nsfw_concepts") or []):
             raise Unavailable("image flagged by fal safety checker")
         url = r["images"][0]["url"]

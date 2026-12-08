@@ -155,11 +155,15 @@ def fetch_ai(spec, dest, i, log=None, story=None):
     story = story or {}
     look = story.get("look", "cinematic")
     prompt = spec["ai"]
+    ref = None
     if look == "2d" and story.get("characters"):  # same characters in every picture
         prompt = f"{prompt}. Characters (draw them exactly like this): {story['characters']}"
+        cast = os.path.join(HERE, "..", "state", "character", "cast_ref.jpg")
+        if story.get("cast") and spec.get("cast", True) and os.path.exists(cast):
+            ref = cast  # recurring Meera / Pihu / Kaali: FLUX.2 edit from the reference sheet
     try:
         # 2D Shorts: FLUX.2 for the hook + twist pictures ("key": true), cheap FLUX schnell for the rest
-        im = falgen.image(prompt, img, look=look, fast=(look == "2d" and not spec.get("key")))
+        im = falgen.image(prompt, img, look=look, fast=(look == "2d" and not spec.get("key")), ref=ref)
     except falgen.Unavailable as e:
         words = spec.get("fallback") or " ".join(w for w in spec["ai"].split()[:4])
         info = fetch_photo({**{k: v for k, v in spec.items() if k in ("move", "dur", "strength", "fog", "dust")},

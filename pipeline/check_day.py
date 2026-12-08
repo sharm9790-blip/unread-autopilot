@@ -144,8 +144,8 @@ def check(day_dir):
         ai = [q for q in clips_l if isinstance(q, dict) and "ai" in q]
         is_2d = st.get("look") == "2d"
         if is_2d:  # 2D illustrated + 2.5D parallax Short (the 12:30 standalone)
-            if not str(st.get("characters", "")).strip():
-                p("2D Short needs characters='...' (one fixed description of each character, reused in every picture)")
+            if "meera" not in open(os.path.join(ep, "narration.txt")).read().lower():
+                p("the Short must be a Meera story: name Meera in the narration (third person - the narrator is a man)")
             if len(ai) != len(clips_l) or not 4 <= len(ai) <= 5:
                 p(f"2D Short needs 4-5 clips and every one an AI picture with 'motion' (a ~6 s AI video each), has {len(ai)}/{len(clips_l)}")
             keys = sum(1 for q in ai if q.get("key"))
