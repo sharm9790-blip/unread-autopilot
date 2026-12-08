@@ -1,0 +1,12 @@
+name: make-cast
+on: { workflow_dispatch: {} }
+jobs:
+  cast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env: { FAL_KEY: "${{ secrets.FAL_KEY }}", FAL_DAILY_CAP: "1.30" }
+        run: python3 pipeline/make_cast.py
+      - uses: actions/upload-artifact@v4
+        with: { name: cast, path: "cast_*.jpg" }
