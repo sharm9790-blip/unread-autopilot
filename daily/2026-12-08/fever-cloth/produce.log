@@ -1,0 +1,112 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-08/fever-cloth/clip4_ai.jpg daily/2026-12-08/fever-cloth/clip4.mp4 --move dolly-out --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_ai.depth.png); move dolly-out, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-08/fever-cloth/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-08/fever-cloth/clip5_photo.jpg daily/2026-12-08/fever-cloth/clip5.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip5_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-08/fever-cloth/clip5.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-08/fever-cloth --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=42  spoken=22.3s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-08/fever-cloth
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x62773c0e29c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x62773c0e21c0] Error muxing a packet
+[out#0/rawvideo @ 0x62773c0e21c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x62773c0e21c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x62773c0e21c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x62773c0e21c0] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-08/fever-cloth
+done daily/2026-12-08/fever-cloth/short.mp4  25.3s  99 MB
+
+[vost#0:0/rawvideo @ 0x5910db86b9c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5910db86b1c0] Error muxing a packet
+[out#0/rawvideo @ 0x5910db86b1c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5910db86b1c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5b711e8d35c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5b711e8d3240] Error muxing a packet
+[out#0/rawvideo @ 0x5b711e8d3240] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5b711e8d3240] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x63b974df74c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x63b974df73c0] Error muxing a packet
+[out#0/rawvideo @ 0x63b974df73c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63b974df73c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x63202320db80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x63202320d800] Error muxing a packet
+[out#0/rawvideo @ 0x63202320d800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63202320d800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a065ba82740] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a065ba82100] Error muxing a packet
+[out#0/rawvideo @ 0x5a065ba82100] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a065ba82100] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x63202320d800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x63202320d800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5910db86b1c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5910db86b1c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5b711e8d3240] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5b711e8d3240] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x63b974df73c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x63b974df73c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5a065ba82100] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5a065ba82100] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-08/fever-cloth --publish-at 2026-12-13T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 25%
+uploading 33%
+uploading 42%
+uploading 50%
+uploading 59%
+uploading 67%
+uploading 76%
+uploading 84%
+uploading 92%
+{
+ "id": "SQq0511lg-o",
+ "url": "https://youtube.com/shorts/SQq0511lg-o",
+ "privacy": "private",
+ "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

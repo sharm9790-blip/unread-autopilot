@@ -1,14 +1,14 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-13",
  "order": [
   "fever-cloth",
   "bells-p1",
   "bells-p2"
  ],
  "schedule": {
-  "fever-cloth": "2026-12-08T12:30:00+05:30",
-  "bells-p1": "2026-12-08T18:00:00+05:30",
-  "bells-p2": "2026-12-08T19:30:00+05:30"
+  "fever-cloth": "2026-12-13T12:30:00+05:30",
+  "bells-p1": "2026-12-13T18:00:00+05:30",
+  "bells-p2": "2026-12-13T19:30:00+05:30"
  },
  "clips": {
   "fever-cloth": [
@@ -71,5 +71,6 @@
     "fallback": "dark figure doorway"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-08"
 }

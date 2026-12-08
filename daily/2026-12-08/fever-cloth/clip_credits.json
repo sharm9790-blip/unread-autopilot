@@ -1,0 +1,43 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Raj sitting on a child's bed in a dim room holding a small girl's hands, a damp cloth on a bowl on the bedside table, amber lamp light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "a damp cloth on the girl's forehead lifts off by itself and moves slowly across",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Riya, a small girl asleep with flushed cheeks and damp hair on a pillow, a thermometer on the bedside table, teal night light",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "Riya's chest rises with shallow breaths and her eyes flutter",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A wet white cloth hovering over a girl's forehead with no hand holding it, dim bedroom, amber lamp glow",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the cloth slowly moves down across the girl's forehead",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "Riya half awake in bed looking toward a dark corner beside the bed, smiling faintly, her father holding her hands in the foreground",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.009,
+  "fallback": "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)"
+ },
+ "clip5.mp4": {
+  "id": 875617,
+  "user": "Leroy_Skalstad",
+  "query": "dark figure behind man",
+  "tags": "people, hoodie, male, person, man, young, portrait, one, lifestyle, adult, black, dark, urban, guy, fashion, hood, attractive, human, casual, model, hooded, confident, men, style, shirt, expression, black city, black fashion, black model, black portrait, black dark, black human, men, men, men, men, men",
+  "kind": "photo-parallax",
+  "page": "https://pixabay.com/photos/people-hoodie-male-person-man-875617/",
+  "fallback": "fal: daily cap $0.90 reached (spent $0.87, next image fal-ai/flux-2 $0.036)",
+  "usd": 0
+ }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "fever-cloth",
+  "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her.",
+  "usd": 0.459,
+  "ai": 4,
+  "fallbacks": [
+   "clip: daily cap $0.90 reached (spent $0.87, next video bytedance 6s $0.132)",
+   "fal: daily cap $0.90 reached (spent $0.87, next image fal-ai/flux-2 $0.036)"
+  ],
+  "speed": 1.0,
+  "seconds": 25.3,
+  "at": "2026-12-13T12:30:00+05:30",
+  "url": "https://youtube.com/shorts/SQq0511lg-o",
+  "ok": true,
+  "ig": true
+ },
+ {
+  "slug": "bells-p1",
+  "title": "Anklet Bells · Pt 1: Our Baby's Cradle Rocks. Nobody's There",
+  "usd": 0.204,
+  "ai": 2,
+  "fallbacks": [],
+  "speed": 1.108,
+  "seconds": 29.5,
+  "at": "2026-12-13T18:00:00+05:30",
+  "url": "https://youtube.com/shorts/9OPjJ3Z_UaY",
+  "ok": true,
+  "ig": true
+ },
+ {
+  "slug": "bells-p2",
+  "title": "Anklet Bells · Pt 2: I Took It Off Our Baby. It Was on My Wife",
+  "usd": 0.204,
+  "ai": 2,
+  "fallbacks": [],
+  "speed": 1.0,
+  "seconds": 26.8,
+  "at": "2026-12-13T19:30:00+05:30",
+  "url": "https://youtube.com/shorts/wW80SiVC72w",
+  "ok": true,
+  "ig": true
+ }
+]

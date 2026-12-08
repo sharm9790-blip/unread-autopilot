@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 61298,
+  "user": "Engin_Akyurt",
+  "query": "phone camera night room",
+  "tags": "man, phone, camera, selfie, smart phone, mobile phone, male, model, human, portrait, expression, adult, face, person, contact, internet"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A man's hands unclasping a tiny silver anklet from a sleeping baby's ankle in a dark nursery, close-up, cold teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A woman standing in a dark bedroom doorway barefoot, a silver anklet with bells glinting on her ankle, face in shadow, smiling, amber hallway light behind",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the woman slowly tilts her head and her smile widens",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}

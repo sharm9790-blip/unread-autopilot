@@ -1,0 +1,22 @@
+{
+ "clip.mp4": {
+  "id": 10212,
+  "user": "Rick_Coyle",
+  "query": "dark nursery night",
+  "tags": "flat image, drone, aerial, gopro, protune, 4k, farms, farm, farmlands, farm land, trees, nursery, country road, country, tractors, farming"
+ },
+ "clip2.mp4": {
+  "kind": "ai-image-parallax",
+  "prompt": "A wooden baby cradle in a dark bedroom rocking gently, a thin ribbon of amber light from the doorway, nobody beside it",
+  "model": "fal-ai/flux-2",
+  "usd": 0.036
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A small silver anklet with tiny bells lying inside a baby cradle on a white blanket, one bell glinting, dim teal light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.168,
+  "motion": "the tiny bells tremble and the cradle sways slowly",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ }
+}
