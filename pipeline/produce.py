@@ -179,7 +179,8 @@ def fetch_ai(spec, dest, i, log=None, story=None):
     info = {"kind": "ai-image-parallax", "prompt": spec["ai"], "model": im["model"], "usd": im["usd"]}
     if spec.get("motion"):
         try:
-            v = falgen.video(im["url"], spec["motion"], dest, float(spec.get("clip_dur", 6)), look=look)
+            v = falgen.video(im["url"], spec["motion"], dest, float(spec.get("clip_dur", 6)), look=look,
+                            model=(falgen.KEY_VIDEO_MODEL if spec.get("key") or look != "2d" else falgen.FILL_VIDEO_MODEL))
             return {**info, "kind": "ai-video", "motion": spec["motion"], "video_model": v["model"],
                     "usd": round(im["usd"] + v["usd"], 4)}
         except falgen.Unavailable as e:

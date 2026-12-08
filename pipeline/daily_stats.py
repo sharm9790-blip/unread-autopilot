@@ -149,7 +149,7 @@ def costs_line():
         y = (datetime.datetime.now(IST) - datetime.timedelta(days=1)).date().isoformat()
         last7 = sum(v["usd"] for d_, v in led.items() if d_ >= (datetime.date.today() - datetime.timedelta(days=7)).isoformat())
         out.append(f"🎨 fal.ai: ${led.get(y, {}).get('usd', 0):.2f} yesterday · ${last7:.2f} last 7 days "
-                   f"(cap ${float(os.environ.get('FAL_DAILY_CAP', '1.30')):.2f}/day)")
+                   f"(cap ${float(os.environ.get('FAL_DAILY_CAP', '0.90')):.2f}/day)")
     except Exception:  # noqa: BLE001
         pass
     return out
