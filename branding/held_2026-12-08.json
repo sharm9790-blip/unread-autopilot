@@ -1,0 +1,17 @@
+{
+ "held_part1": {
+  "uBuFUTAKML8": "2026-12-09T12:30:00Z",
+  "fseFRUZDyII": "2026-12-10T12:30:00Z",
+  "6oIpq3N6Flg": "2026-12-11T12:30:00Z",
+  "9juGvYqoud8": "2026-12-12T12:30:00Z",
+  "9OPjJ3Z_UaY": "2026-12-13T12:30:00Z"
+ },
+ "note": "to undo: set status.publishAt back to these times (privacyStatus private) via videos.update",
+ "p2_description_edits": {
+  "a800Vz1JROc": true,
+  "-3EvmUaaQ-I": true,
+  "O4KNZQOmLAA": true,
+  "KgskS6w2QB0": true,
+  "wW80SiVC72w": true
+ }
+}
