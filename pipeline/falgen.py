@@ -4,7 +4,7 @@
     image(prompt, out_jpg)                    FLUX.2 dev still, 1080x1920, house horror style added
     video(image_url, motion, out_mp4, dur=6)  Seedance Pro Fast 720p clip animated from that still
 
-Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 1.30).
+Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 0.90).
 Every charge is logged in state/fal_spend.json (committed by the workflow), so the cap holds across runs.
 Raises Unavailable when there is no key, the cap would be crossed, or fal fails, so callers can fall back
 to free Pixabay footage + parallax and the daily run never breaks.
@@ -25,7 +25,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "..", "state", "fal_spend.json")
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 IMAGE_MODEL = os.environ.get("FAL_IMAGE_MODEL", "fal-ai/flux-2")
-VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/kling-video/v2.5-turbo/standard/image-to-video")  # best animation in the 2026-11-29 test; 1 Short/day from Dec 9. Was Seedance Pro Fast  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
+KEY_VIDEO_MODEL = "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"  # hook + twist: best motion ($0.21/5 s)
+FILL_VIDEO_MODEL = "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"   # in-between clips ($0.132/6 s)
+VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", KEY_VIDEO_MODEL)  # best animation in the 2026-11-29 test; 1 Short/day from Dec 9. Was Seedance Pro Fast  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
 # fallback prices if the pricing API is unreachable (USD); deliberately on the high side
 EDIT_IMAGE_MODEL = "fal-ai/flux-2/edit"  # same character every day: draws from the cast reference sheet
 FAST_IMAGE_MODEL = os.environ.get("FAL_FAST_IMAGE_MODEL", "fal-ai/flux/schnell")  # cheap in-between 2D pictures
@@ -125,7 +127,7 @@ def spent_today():
 
 
 def cap():
-    return float(os.environ.get("FAL_DAILY_CAP", "1.30"))
+    return float(os.environ.get("FAL_DAILY_CAP", "0.90"))
 
 
 def _reserve(usd, what):
@@ -211,17 +213,18 @@ def image(prompt, out, w=1088, h=1920, style=True, look="cinematic", fast=False,
     return {"url": url, "usd": round(usd, 4), "model": model}
 
 
-def video(image_url, motion, out, dur=6.0, look="cinematic"):
+def video(image_url, motion, out, dur=6.0, look="cinematic", model=None):
     """AI clip (Seedance Pro Fast 720p by default; Hailuo still supported) that starts on image_url. motion = what moves."""
-    seedance, kling = "seedance" in VIDEO_MODEL, "kling" in VIDEO_MODEL
+    model = model or VIDEO_MODEL
+    seedance, kling = "seedance" in model, "kling" in model
     if seedance:
         secs = str(max(3, min(10, round(float(dur)))))
     elif kling:
         secs = "10" if float(dur) > 7.5 else "5"
     else:
         secs = "10" if float(dur) > 8 else "6"
-    usd = cost(VIDEO_MODEL, seconds=int(secs))
-    _reserve(usd, f"video {VIDEO_MODEL.split('/')[1]} {secs}s")
+    usd = cost(model, seconds=int(secs))
+    _reserve(usd, f"video {model.split('/')[1]} {secs}s")
     style = ("Keep the exact 2D hand-painted illustration style, colours and characters of the first frame; "
              "animate it like a dark storybook animation." if look == "2d" else
              "Slow, subtle, realistic motion; keep the scene, lighting and composition of the first frame.")
@@ -236,12 +239,12 @@ def video(image_url, motion, out, dur=6.0, look="cinematic"):
     else:
         payload["prompt_optimizer"] = False
     try:
-        r = _run(VIDEO_MODEL, payload)
+        r = _run(model, payload)
         _download(r["video"]["url"], out)
     except Exception as e:
         _refund(usd, "video")
         raise e if isinstance(e, Unavailable) else Unavailable(f"video failed: {e}")
-    return {"url": r["video"]["url"], "usd": round(usd, 4), "model": VIDEO_MODEL}
+    return {"url": r["video"]["url"], "usd": round(usd, 4), "model": model}
 
 
 if __name__ == "__main__":

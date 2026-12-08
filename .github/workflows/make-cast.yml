@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - env: { FAL_KEY: "${{ secrets.FAL_KEY }}", FAL_DAILY_CAP: "1.30" }
+      - env: { FAL_KEY: "${{ secrets.FAL_KEY }}", FAL_DAILY_CAP: "0.90" }
         run: python3 pipeline/${{ github.event.inputs.script || 'make_cast.py' }}
       - uses: actions/upload-artifact@v4
         with:

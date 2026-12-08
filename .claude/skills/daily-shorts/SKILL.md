@@ -32,9 +32,9 @@ You need no API keys. Never upload, never touch secrets.
    "In <place>, if ... at night" for Indian/Filipino settings; Grandma's one warning).
    **Vary the idea:** don't repeat yesterday's opening word, setting or twist type (repetitive ideas get skipped).
 3. Write `daily/<date>/make_day.py` with exactly **1 episode**: the 12:30 fully AI-animated 2D Short (see its
-   section below). From 2026-12-09 the channel posts ONE Short a day, animated with Kling (the best motion in our test):
+   section below). From 2026-12-09 the channel posts ONE Short a day, fully animated (Kling for hook + twist, Seedance between):
    reach collapsed on Dec 3 while we posted 3/day of one template, so every day is now one carefully made Short.
-   No footage Shorts and no series. Spend the effort on the story, the hook and 4-5 clear, cinematic motions.
+   No footage Shorts and no series. Spend the effort on the story, the hook and 4 clear, cinematic motions.
    **Every episode needs `kind=`** (lint enforces the rotation):
    | kind | what it is |
    |---|---|
@@ -87,27 +87,27 @@ You need no API keys. Never upload, never touch secrets.
 
 ## The 12:30 standalone is a fully AI-animated 2D Short (from 2026-11-30)
 Why: the 2D Shorts hold viewers longest (58-68% watched vs ~48% for footage). Since Nov 30 every picture is turned
-into a real 5 s AI animation (Kling 2.5 Turbo since Dec 9), not a 2.5D camera move.
+into a real AI animation: the 2 `key` pictures (hook + twist) with Kling 2.5 Turbo (best motion), the other 2 with Seedance - fits the $0.90/day budget.
 - Pass `look="2d"` and `characters="..."` to its `day.ep(...)`.
-- **Exactly 4-5 clips, every one an AI picture with `"motion"`** (one ~5 s shot per clip, each on the line it shows):
+- **Exactly 4 clips, every one an AI picture with `"motion"`** (one ~5 s shot per clip, each on the line it shows):
   `{"ai": "<what this picture shows>", "motion": "<what moves: who does what, slowly>", "move": "dolly-in", "fallback": "<2-4 pixabay words>"}`.
   No real footage. `motion` = one simple action that fits 6 s ("Mom slowly turns her head toward the camera",
   "the door creaks open a few centimetres", "the child pulls the blanket over her face"). The art style is added
   automatically (dark 2D storybook illustration, navy/teal/amber), so describe only the content: who, where, what, framing, light.
   `move` is only the free fallback if the animation can't be paid for.
-- **`"key": True` on exactly 2 pictures: the first one (the hook) and the twist.** Put the important detail in them.
+- **`"key": True` on exactly 2 pictures: the first one (the hook) and the twist.** They get Kling, the best animation: put the important detail and the strongest motion in them.
 - Name the cast in each picture ("Meera stands in the doorway..."); see "The recurring cast" above.
 - Give every picture its own `clip(start, file="clipN.mp4")` scene; first scene has no start. Spread the starts so
-  each scene is ~5 s (an animation is 5 s; a longer scene holds its last frame).
+  each scene is ~5-6 s (an animation is 5 s; a longer scene holds its last frame).
 - **Pick the topic from a rising search** in `state/vidiq_research.md` / `state/viral.json` when one fits (Nov 22
   "Mom Said Goodnight Twice" = rising search -> 1,330 views, the best Short of the month).
 - Example:
   ```python
   day.ep("cat-door", "rules", narration, [
-      clip(),                                   # clip.mp4  - hook picture
-      clip("tonight-0.2", file="clip2.mp4"), clip("door-0.2", file="clip3.mp4"),
-      clip("meera-0.2", file="clip4.mp4"),
-      clip("behind-0.2", file="clip5.mp4"),     # clip5.mp4 - the twist
+      clip(),                                   # clip.mp4  - hook picture (Kling)
+      clip("tonight-0.2", file="clip2.mp4"),    # Seedance
+      clip("door-0.2", file="clip3.mp4"),       # Seedance
+      clip("behind-0.2", file="clip4.mp4"),     # clip4.mp4 - the twist (Kling)
       title3("smiled-0.3", "THAT", "WASN'T", "MEERA.", "Would you open it?", ("open", 0.4))], ...,
       clips=[{"ai": "Kaali frozen in a dark hallway, fur on end, staring at the closed front door", "key": True,
               "motion": "Kaali's fur rises and she slowly backs away from the door, her bell trembling", "move": "dolly-in", "fallback": "black cat dark"},
@@ -118,7 +118,7 @@ into a real 5 s AI animation (Kling 2.5 Turbo since Dec 9), not a 2.5D camera mo
               "motion": "Meera's head tilts slowly to one side as her smile widens", "move": "rise", "fallback": "dark figure hallway"}],
       look="2d", kind="pet-warning")
   ```
-- Cost ~$1.00-1.25 per Short (4-5 Kling animations at $0.21 + reference-sheet pictures at ~$0.037). Daily fal cap $1.30; if it runs out, the last
+- Cost ~$0.83 per Short (2 Kling at $0.21 + 2 Seedance at $0.132 + 4 cast pictures at ~$0.037). Daily fal cap $0.90; if it runs out, the last
   pictures fall back to free 2.5D moves automatically. `check_day.py` enforces all of this.
 
 ## The question (comments)
