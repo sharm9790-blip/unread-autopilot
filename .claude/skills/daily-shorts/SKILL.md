@@ -6,7 +6,7 @@ description: Write today's 4 UNREAD scary Shorts (stories + scenes + Pixabay sea
 # Daily UNREAD Shorts (story writer)
 
 You write the stories. GitHub Actions (`.github/workflows/produce.yml`) does everything else when you push:
-Pixabay clips → ElevenLabs voice → render → YouTube upload at 12:30 / 19:30 IST → Telegram report.
+Pixabay clips → ElevenLabs voice → render → YouTube upload at 12:30 IST → Telegram report.
 You need no API keys. Never upload, never touch secrets.
 
 ## Steps
@@ -31,11 +31,10 @@ You need no API keys. Never upload, never touch secrets.
    for at least one episode a day (e.g. a pet that warns a family member is an impostor; "Mom does X twice";
    "In <place>, if ... at night" for Indian/Filipino settings; Grandma's one warning).
    **Vary the idea:** don't repeat yesterday's opening word, setting or twist type (repetitive ideas get skipped).
-3. Write `daily/<date>/make_day.py` with exactly **2 standalone episodes** (batchlib assigns the slots):
-   - 12:30: the fully AI-animated 2D Short (see below). Make it the strongest story of the day.
-   - 19:30: a footage standalone with a hard twist in the title (Part-2-style: the twist is IN the title, e.g.
-     "Both Wristbands Said Baby Girl. I Had a Boy." - Part 2 titles like this beat Part 1s 2-4x).
-   **No series for now** (from 2026-12-09): reach collapsed on Dec 3 while we posted 3/day of one template.
+3. Write `daily/<date>/make_day.py` with exactly **1 episode**: the 12:30 fully AI-animated 2D Short (see its
+   section below). From 2026-12-09 the channel posts ONE Short a day, animated with Kling (the best motion in our test):
+   reach collapsed on Dec 3 while we posted 3/day of one template, so every day is now one carefully made Short.
+   No footage Shorts and no series. Spend the effort on the story, the hook and 4-5 clear, cinematic motions.
    **Every episode needs `kind=`** (lint enforces the rotation):
    | kind | what it is |
    |---|---|
@@ -45,13 +44,13 @@ You need no API keys. Never upload, never touch secrets.
    | `found-message` | a text, voice note, call log, photo or child's drawing that reveals the twist |
    | `pick-one` | the viewer must choose: door 1, 2 or 3 / which mom is real (comment the number) |
    | `doppelganger` | someone is here but is really somewhere else / dead. **Max 2 a week** - it's what made us repetitive |
-   The two episodes must be different kinds, and neither may repeat a kind from yesterday's folder.
+   It must not repeat yesterday's kind.
    **Titles must not use the "X does Y. X is somewhere else." shape** unless kind is doppelganger.
    Use the helpers in `pipeline/batchlib.py` (`Day`, `clip`, `title3`, `lines`, `card`, `lock`, `call`, `series`, `COOL`, `WARM`).
    Copy the structure of the example below.
 4. Run `python3 daily/<date>/make_day.py` then `python3 pipeline/check_day.py daily/<date>`. Fix every problem it lists and re-run until it prints `OK`.
-5. `git add daily/<date> && git commit -m "day <date>: <2 titles, short>" && git push origin claude/daily-shorts`. That push starts production.
-   Reply with the 2 titles, their kinds and slots.
+5. `git add daily/<date> && git commit -m "day <date>: <title, short>" && git push origin claude/daily-shorts`. That push starts production.
+   Reply with the title, its kind and slot.
 
 ## Languages (translated title + first description line; the voice stays English)
 - Every `day.ep(...)` gets `langs={...}` with **all 26 codes** in `pipeline/check_day.py` LANGS:
@@ -71,9 +70,9 @@ You need no API keys. Never upload, never touch secrets.
 
 ## The 12:30 standalone is a fully AI-animated 2D Short (from 2026-11-30)
 Why: the 2D Shorts hold viewers longest (58-68% watched vs ~48% for footage). Since Nov 30 every picture is turned
-into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
-- Pass `look="2d"` and `characters="..."` to its `day.ep(...)`. The 19:30 Short stays on footage as above.
-- **Exactly 4-5 clips, every one an AI picture with `"motion"`** (one ~5-6 s shot per clip, each on the line it shows):
+into a real 5 s AI animation (Kling 2.5 Turbo since Dec 9), not a 2.5D camera move.
+- Pass `look="2d"` and `characters="..."` to its `day.ep(...)`.
+- **Exactly 4-5 clips, every one an AI picture with `"motion"`** (one ~5 s shot per clip, each on the line it shows):
   `{"ai": "<what this picture shows>", "motion": "<what moves: who does what, slowly>", "move": "dolly-in", "fallback": "<2-4 pixabay words>"}`.
   No real footage. `motion` = one simple action that fits 6 s ("Mom slowly turns her head toward the camera",
   "the door creaks open a few centimetres", "the child pulls the blanket over her face"). The art style is added
@@ -85,7 +84,7 @@ into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
   `"Mom: Indian woman, 35, long black braid, green cotton saree. Riya: girl, 8, two short braids, yellow nightdress."`
   In each picture just name them ("Mom stands in the doorway..."). Keep faces in shadow, mid-shot or from behind.
 - Give every picture its own `clip(start, file="clipN.mp4")` scene; first scene has no start. Spread the starts so
-  each scene is ~5 s (an animation is 6 s; a longer scene holds its last frame).
+  each scene is ~5 s (an animation is 5 s; a longer scene holds its last frame).
 - **Pick the topic from a rising search** in `state/vidiq_research.md` / `state/viral.json` when one fits (Nov 22
   "Mom Said Goodnight Twice" = rising search -> 1,330 views, the best Short of the month).
 - Example:
@@ -105,7 +104,7 @@ into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
               "motion": "Mom's head tilts slowly to one side as her smile widens", "move": "rise", "fallback": "dark figure hallway"}],
       look="2d", characters="Mom: Indian woman, 35, long black braid, green cotton saree. Riya: girl, 8, two short braids, yellow nightdress.")
   ```
-- Cost ~$0.65 per 2D Short (4-5 animations at ~$0.132 + pictures). Daily fal cap $0.90; if it runs out, the last
+- Cost ~$1.00-1.15 per Short (4-5 Kling animations at $0.21 + pictures). Daily fal cap $1.20; if it runs out, the last
   pictures fall back to free 2.5D moves automatically. `check_day.py` enforces all of this.
 
 ## The question (comments)
@@ -153,7 +152,7 @@ into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
   Stop Staring at Her". Use baby, child, spouse, parent, pet, your own bed / room / phone.
 - **Avoid** (79-190 views): number puzzles and abstract setups ("30 Desks. 31 Students.", "3 Elevators Open at 3 AM"),
   transit and public places with no one you love in them ("The Train Said: Passenger in Car 4"), chores or objects
-  ("My Cleaner Cleaned 4 Rooms"). Each day, both titles use the winning formula.
+  ("My Cleaner Cleaned 4 Rooms"). Every title uses the winning formula.
 
 ## Scenes
 
@@ -172,7 +171,7 @@ into a real 6 s AI animation (Seedance Pro Fast, 720p), not a 2.5D camera move.
   A video query with no usable hit falls back to a photo clip automatically.
 - **AI clips (paid, fal.ai, ~$0.40/day budget):** story-specific shots that stock footage can't give. Per episode use
   **exactly 2 AI entries**: one hero clip on the scare beat and one AI still; any other clip stays a free Pixabay query.
-  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated (Seedance, 6 s) into a
+  - Hero: `{"ai": "<shot>", "motion": "<what moves>", "fallback": "<2-4 pixabay words>"}` → AI still animated (Kling, 5 s) into a
     6 s AI video. Motion must be small and slow: "the figure's head turns toward camera", "the door opens an inch",
     "the monitor screen flickers and a face appears". No fast action, no talking, no text on screen.
   - Still: `{"ai": "<shot>", "fallback": "<words>", "move": "dolly-in"}` → AI still with the free parallax camera move.
@@ -240,8 +239,8 @@ day.ep("bus-tag", "story",   # the 19:30 footage standalone: twist in the title,
                  "toward camera", "fallback": "bus interior dark"}],
    kind="found-message")
 
-# Footage episodes need exactly these 2 AI entries (check_day.py rejects the day otherwise). The 12:30 episode is the
-# 2D animated one (see its section): 2 episodes a day total, different kinds, no series.
+# NOTE (from 2026-12-09): only ONE episode a day, the 12:30 2D animated Short (copy the example in its section).
+# These footage examples show the day.ep() shape only.
 day.save()
 ```
 
