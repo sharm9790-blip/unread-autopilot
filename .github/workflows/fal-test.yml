@@ -11,7 +11,7 @@ jobs:
       - name: Prices + test generation
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
-          FAL_DAILY_CAP: "1.20"
+          FAL_DAILY_CAP: "1.30"
         run: |
           python3 pipeline/falgen.py --prices
           python3 pipeline/falgen.py --test "Dark 2D storybook illustration: a young Indian mother in a green saree standing in a dim hallway at night, facing a half-open bedroom door, amber lamp light"

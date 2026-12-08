@@ -70,6 +70,14 @@ def series(name, part, of, episode):
     return {"name": name, "part": part, "of": of, "episode": episode}
 
 
+# The recurring cast (since 2026-12-09): every Short is a night in Meera's life. Pictures are drawn from
+# state/character/cast_ref.jpg so the faces stay identical day to day. Keep this text in sync with that sheet.
+CAST = ("Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind "
+        "eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card. "
+        "Pihu: her daughter, 6, short black bob with a fringe, big eyes, yellow nightdress with white stars, worn pink "
+        "rabbit toy. Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell.")
+
+
 class Day:
     def __init__(self, file):
         self.dir = os.path.dirname(os.path.abspath(file))
@@ -98,7 +106,7 @@ class Day:
             if s["type"] == "lock":
                 s["date"] = self.date.strftime("%A, %B ") + str(self.date.day)
         p1 = series and series["part"] < series["of"]
-        end_text = f"PART {series['part'] + 1} ON THE CHANNEL" if p1 else "NEW SCARY STORY EVERY NIGHT"
+        end_text = f"PART {series['part'] + 1} ON THE CHANNEL" if p1 else ("MEERA'S NEXT NIGHT: TOMORROW" if look == "2d" else "NEW SCARY STORY EVERY NIGHT")
         more = ("The next part is already on the channel. Watch it next 👉 UNREAD" if p1 else
                 "Missed the earlier part? It's on the channel." if series else "More scary stories every night on UNREAD.")
         story = {"title": title, "format": fmt, "speed": speed, "tail": 3.0, "transitions": "fade",
@@ -115,8 +123,9 @@ class Day:
                                            f"Subscribe to UNREAD for a new scary story every night.\n\n"
                                            f"Footage: Pixabay · Voice: AI narration\n\n{TAGS}{extra_tags}",
                             "tags": TAG_LIST}}
-        if look == "2d":  # 2D illustrated + 2.5D parallax Short: every clip is an AI picture in one style
-            story["look"], story["characters"] = "2d", characters
+        if look == "2d":  # fully animated Short: every clip is an AI picture of the recurring cast, then animated
+            story["look"], story["cast"] = "2d", True
+            story["characters"] = (CAST + " " + characters).strip()
         if langs:  # {"hi": {"title": ..., "hook": ...}, ...}: localized title + description (rest stays English)
             rest = story["upload"]["description"].split("\n\n", 1)[1]
             story["upload"]["localizations"] = {
