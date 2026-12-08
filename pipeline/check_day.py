@@ -35,6 +35,30 @@ def find(words, spec, after):
 
 # translated title + hook on every Short: UNREAD's viewer countries (IN 26%, PH 16%, MY 7%, ID 6%, SE, DE, IT, MM...)
 # plus YouTube's largest language markets. Codes from youtube i18nLanguages (83 supported).
+# story types: rotate so the channel doesn't look mass-produced (every title was "X is here. X is elsewhere" until Dec 8)
+KINDS = {"rules": "a list of rules / a warning to obey (night shift, hostel, grandma's rule)",
+         "pet-warning": "a pet or baby reacts to something the adults can't see",
+         "local-legend": "an Indian / Filipino / South-East Asian folk legend or place ('In Kerala, if...')",
+         "found-message": "a text, voice note, call log, photo or drawing that reveals the twist",
+         "doppelganger": "a family member is here but is really somewhere else / dead (max 2 a week)",
+         "pick-one": "the viewer must choose: door 1, 2 or 3 / which mom is real"}
+
+
+def recent_kinds(day_dir, days):
+    """kinds used by the previous `days` daily folders (by folder date)."""
+    import datetime
+    base = os.path.dirname(day_dir)
+    d0 = datetime.date.fromisoformat(os.path.basename(day_dir))
+    out = []
+    for i in range(1, days + 1):
+        dd = os.path.join(base, (d0 - datetime.timedelta(days=i)).isoformat())
+        for f in sorted(os.listdir(dd)) if os.path.isdir(dd) else []:
+            sj = os.path.join(dd, f, "story.json")
+            if os.path.exists(sj):
+                out.append(json.load(open(sj)).get("kind") or "")
+    return out
+
+
 LANGS = ["hi", "ta", "te", "bn", "mr", "ur",          # India / South Asia
          "fil", "id", "ms", "my", "th", "vi",          # South-East Asia
          "es", "pt", "fr", "de", "it", "nl", "sv", "pl", "ru", "tr",  # Europe / Americas
@@ -46,11 +70,23 @@ def check(day_dir):
     index = json.load(open(os.path.join(ROOT, "stories_index.json")))
     used = {t.lower() for t in index["titles"]}
     problems = []
-    if len(day["order"]) != 3:
-        problems.append(f"expected 3 episodes (1 standalone + a 2-part series), got {len(day['order'])}")
+    if len(day["order"]) != 2:
+        problems.append(f"expected 2 standalone episodes (12:30 animated + 19:30 footage), got {len(day['order'])}")
     times = sorted(t[11:16] for t in day["schedule"].values())
-    if times != ["12:30", "18:00", "19:30"]:
-        problems.append(f"slots {times}: need the 12:30 standalone and the series at 18:00 / 19:30")
+    if times != ["12:30", "19:30"]:
+        problems.append(f"slots {times}: need two standalones at 12:30 and 19:30 (no series for now)")
+    kinds = [json.load(open(os.path.join(day_dir, sl, "story.json"))).get("kind") for sl in day["order"]]
+    for sl, kd in zip(day["order"], kinds):
+        if kd not in KINDS:
+            problems.append(f"{sl}: kind={kd!r} - pass kind= one of: {', '.join(KINDS)}")
+    if len(set(kinds)) != len(kinds):
+        problems.append(f"both episodes have kind {kinds[0]!r} - use two different story types")
+    yday = set(recent_kinds(day_dir, 1))
+    if yday & set(kinds):
+        problems.append(f"kind(s) {sorted(yday & set(kinds))} were used yesterday - rotate to a different type")
+    dop = recent_kinds(day_dir, 6).count("doppelganger") + kinds.count("doppelganger")
+    if dop > 2:
+        problems.append(f"'doppelganger' used {dop} times in 7 days (max 2) - it's what made the channel repetitive")
     looks = {slug: json.load(open(os.path.join(day_dir, slug, "story.json"))).get("look") for slug in day["order"]}
     two_d = [sl for sl, lk in looks.items() if lk == "2d"]
     if len(two_d) != 1 or day["schedule"][two_d[0]][11:16] != "12:30":
@@ -60,8 +96,8 @@ def check(day_dir):
         st = json.load(open(os.path.join(ep, "story.json")))
         words = clean_words(open(os.path.join(ep, "narration.txt")).read())
         p = lambda msg: problems.append(f"{slug}: {msg}")
-        if not 36 <= len(words) <= 50:
-            p(f"{len(words)} words (keep 40-48: the voice reads ~1.75 words/s, and Shorts over 30 s get a third of the views)")
+        if not 28 <= len(words) <= 40:
+            p(f"{len(words)} words (keep 32-38: target 20-24 s; 0-24 s Shorts get ~3x the views of 25-30 s ones)")
         if "subscribe" not in words:
             p("narration has no 'Subscribe...' line")
         else:  # loop: the closing tag line echoes the hook so the replay connects
@@ -75,6 +111,8 @@ def check(day_dir):
         for ln in st.get("thumbnail", {}).get("lines", []):
             if len(ln) > 16:
                 p(f"thumb/hook card line {ln!r} is {len(ln)} chars (max 16, it is read at frame 1)")
+        if st.get("series"):
+            p("no series for now (Dec 2026 reach test): two standalones a day")
         if st["title"].lower() in used:
             p(f"title already used: {st['title']}")
         prev = 0
@@ -110,8 +148,8 @@ def check(day_dir):
         if is_2d:  # 2D illustrated + 2.5D parallax Short (the 12:30 standalone)
             if not str(st.get("characters", "")).strip():
                 p("2D Short needs characters='...' (one fixed description of each character, reused in every picture)")
-            if len(ai) != len(clips_l) or not 5 <= len(ai) <= 6:
-                p(f"2D Short needs 5-6 clips and every one an AI picture with 'motion' (a ~6 s AI video each), has {len(ai)}/{len(clips_l)}")
+            if len(ai) != len(clips_l) or not 4 <= len(ai) <= 5:
+                p(f"2D Short needs 4-5 clips and every one an AI picture with 'motion' (a ~6 s AI video each), has {len(ai)}/{len(clips_l)}")
             keys = sum(1 for q in ai if q.get("key"))
             if keys != 2:
                 p(f"2D Short needs exactly 2 'key': True pictures (the hook = first clip, and the twist), has {keys}")

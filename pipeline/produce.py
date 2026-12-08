@@ -177,7 +177,7 @@ def fetch_ai(spec, dest, i, log=None, story=None):
     return info
 
 
-TARGET_S, MAX_SPEED = 29.5, 1.15  # Shorts <=30 s get ~3x the median views of 31-44 s ones (LEARNINGS.md)
+TARGET_S, MAX_SPEED = 24.5, 1.15  # 0-24 s Shorts: median 366 views vs 129 for 25-30 s (weekly deep-dive, Nov 29)
 
 
 def fit_length(ep):
