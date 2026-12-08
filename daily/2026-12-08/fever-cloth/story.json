@@ -1,0 +1,271 @@
+{
+ "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her.",
+ "format": "second-person",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "thanks"
+ ],
+ "glitch": [
+  "thanks",
+  "moved"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "someone"
+  },
+  {
+   "type": "heartbeat",
+   "at": "fever"
+  },
+  {
+   "type": "sting",
+   "at": "thanks"
+  },
+  {
+   "type": "sting",
+   "at": "moved"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "fever-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "cloth-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "thanks-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip5.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "moved-0.2"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE WIPED",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "MY FACE",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "TOO.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you look up?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SOMEONE WIPED",
+   "HER FOREHEAD"
+  ],
+  "sub": "i was holding both her hands"
+ },
+ "question": "Look up or stay still?",
+ "hook": {
+  "lines": [
+   "SOMEONE WIPED",
+   "HER FOREHEAD"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her. #creepy #horror",
+  "playlist": "scary",
+  "description": "Someone wiped my daughter's forehead at 3 AM. I was holding both her hands. Then she thanked her.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बुखार में बेटी का माथा किसी ने पोंछा। मैं उसे थामे थी #creepy #horror",
+    "description": "रात 3 बजे किसी ने मेरी बेटी का माथा पोंछा। मैंने उसके दोनों हाथ पकड़े थे।\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "காய்ச்சலில் மகள் நெற்றியை யாரோ துடைத்தார்கள். நான் பிடித்திருந்தேன் #creepy #horror",
+    "description": "அதிகாலை 3 மணிக்கு யாரோ என் மகளின் நெற்றியைத் துடைத்தார்கள். நான் அவள் கைகளைப் பிடித்திருந்தேன்.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "జ్వరంలో కూతురి నుదురు ఎవరో తుడిచారు. నేను పట్టుకున్నాను #creepy #horror",
+    "description": "తెల్లవారుజామున 3కి ఎవరో నా కూతురి నుదురు తుడిచారు. నేను ఆమె చేతులు పట్టుకుని ఉన్నాను.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "জ্বরে মেয়ের কপাল কেউ মুছে দিল। আমি তাকে ধরে ছিলাম #creepy #horror",
+    "description": "রাত ৩টেয় কেউ আমার মেয়ের কপাল মুছে দিল। আমি তার দু'হাত ধরে ছিলাম।\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "तापात मुलीचं कपाळ कुणीतरी पुसलं. मी तिला धरलं होतं #creepy #horror",
+    "description": "पहाटे ३ वाजता कुणीतरी माझ्या मुलीचं कपाळ पुसलं. मी तिचे दोन्ही हात धरले होते.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بخار میں بیٹی کا ماتھا کسی نے پونچھا۔ میں اسے تھامے تھا #creepy #horror",
+    "description": "رات 3 بجے کسی نے میری بیٹی کا ماتھا پونچھا۔ میں نے اس کے دونوں ہاتھ پکڑ رکھے تھے۔\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "May Nagpunas sa Noo ng Anak Kong May Lagnat. Hawak Ko Siya #creepy #horror",
+    "description": "Alas-3 ng madaling-araw, may nagpunas ng noo ng anak ko. Hawak ko ang dalawang kamay niya.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Seseorang Menyeka Dahi Putriku yang Demam. Aku Memegangnya #creepy #horror",
+    "description": "Jam 3 pagi seseorang menyeka dahi putriku. Aku memegang kedua tangannya.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Seseorang Lap Dahi Anak Saya yang Demam. Saya Memegangnya #creepy #horror",
+    "description": "Pukul 3 pagi seseorang mengelap dahi anak saya. Saya memegang kedua-dua tangannya.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "အဖျားရှိတဲ့သမီးနဖူးကို တစ်ယောက်ယောက်သုတ်ခဲ့တယ်။ ကျွန်တော်ကိုင်ထားတယ် #creepy #horror",
+    "description": "မနက် ၃ နာရီမှာ တစ်ယောက်ယောက်က သမီးနဖူးကို သုတ်ခဲ့တယ်။ သူ့လက်နှစ်ဖက်ကို ကျွန်တော်ကိုင်ထားတယ်။\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "มีคนเช็ดหน้าผากลูกสาวที่ไข้ขึ้น ฉันกอดเธออยู่ #creepy #horror",
+    "description": "ตี 3 มีคนเช็ดหน้าผากลูกสาวฉัน ฉันจับมือเธอทั้งสองข้างไว้\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Ai Đó Lau Trán Con Gái Đang Sốt. Tôi Đang Ôm Con #creepy #horror",
+    "description": "3 giờ sáng, ai đó lau trán con gái tôi. Tôi đang nắm cả hai tay con.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Alguien Secó la Frente de Mi Hija con Fiebre. Yo la Sostenía #creepy #horror",
+    "description": "A las 3 a. m. alguien secó la frente de mi hija. Yo le sostenía las dos manos.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Alguém Enxugou a Testa da Minha Filha com Febre. Eu a Segurava #creepy #horror",
+    "description": "Às 3 da manhã alguém enxugou a testa da minha filha. Eu segurava as duas mãos dela.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Quelqu'un a Essuyé le Front de Ma Fille Fiévreuse. Je la Tenais #creepy #horror",
+    "description": "À 3 h du matin, quelqu'un a essuyé le front de ma fille. Je tenais ses deux mains.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Jemand Wischte Die Stirn Meiner Fiebernden Tochter. Ich Hielt Sie #creepy #horror",
+    "description": "Um 3 Uhr nachts wischte jemand die Stirn meiner Tochter. Ich hielt ihre beiden Hände.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Qualcuno Asciugò la Fronte a Mia Figlia con la Febbre. La Tenevo #creepy #horror",
+    "description": "Alle 3 di notte qualcuno asciugò la fronte di mia figlia. Le tenevo entrambe le mani.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Iemand Veegde het Voorhoofd van Mijn Zieke Dochter. Ik Hield Haar Vast #creepy #horror",
+    "description": "Om 3 uur 's nachts veegde iemand het voorhoofd van mijn dochter af. Ik hield haar handen vast.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Någon Torkade Pannan på Min Febriga Dotter. Jag Höll Henne #creepy #horror",
+    "description": "Klockan 3 på natten torkade någon pannan på min dotter. Jag höll båda hennes händer.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Ktoś Otarł Czoło Mojej Gorączkującej Córki. Trzymałem Ją #creepy #horror",
+    "description": "O 3 w nocy ktoś otarł czoło mojej córki. Trzymałem obie jej ręce.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Кто-то Вытер Лоб Моей Больной Дочери. Я Держала Её #creepy #horror",
+    "description": "В 3 ночи кто-то вытер лоб моей дочери. Я держал обе её руки.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Biri Ateşli Kızımın Alnını Sildi. Ben Onu Tutuyordum #creepy #horror",
+    "description": "Gece 3'te biri kızımın alnını sildi. İki elini de ben tutuyordum.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "مسح أحدهم جبين ابنتي المحمومة. وكنت أمسك بها #creepy #horror",
+    "description": "في الثالثة فجرًا مسح أحدهم جبين ابنتي. وكنت أمسك يديها معًا.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "熱のある娘の額を誰かが拭いた。私はその手を握っていた #creepy #horror",
+    "description": "午前3時、誰かが娘の額を拭いた。私は娘の両手を握っていた。\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "열나는 딸의 이마를 누군가 닦았다. 나는 딸을 안고 있었다 #creepy #horror",
+    "description": "새벽 3시, 누군가 딸의 이마를 닦았다. 나는 딸의 두 손을 잡고 있었다.\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "有人擦了发烧女儿的额头。我正握着她的手 #creepy #horror",
+    "description": "凌晨3点，有人擦了我女儿的额头。我正握着她的两只手。\n\nLook up or stay still? Tell me in the comments 👇\n📤 Send this to the friend who stays up with their sick kid 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "characters": "Raj: Indian man, 34, short black hair, grey t-shirt. Riya: girl, 6, two short braids, yellow nightdress."
+}

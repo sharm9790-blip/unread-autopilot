@@ -1,0 +1,248 @@
+{
+ "title": "Anklet Bells · Pt 2: I Took It Off Our Baby. It Was on My Wife",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "unclasped"
+ ],
+ "glitch": [
+  "rang",
+  "thank"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "filmed"
+  },
+  {
+   "type": "sting",
+   "at": "rang"
+  },
+  {
+   "type": "sting",
+   "at": "thank"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "NEW SCARY STORY EVERY NIGHT"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.8,
+    "desat": 0.3,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "unclasped-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "rang-0.2"
+  },
+  {
+   "type": "title",
+   "start": "thank-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE WAS",
+     "at": "thank-0.1",
+     "delay": 0
+    },
+    {
+     "text": "WAITING FOR",
+     "at": "thank-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "AN ANKLE.",
+     "at": "thank-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Part 1 is on the channel",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER TAKE OFF",
+   "BABY'S ANKLET"
+  ],
+  "sub": "then the bells rang on my wife"
+ },
+ "question": "Would you unclasp it?",
+ "hook": {
+  "lines": [
+   "NEVER TAKE OFF",
+   "BABY'S ANKLET"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Anklet Bells · Pt 2: I Took It Off Our Baby. It Was on My Wife #creepy #horror",
+  "playlist": "scary",
+  "description": "I took the anklet off our baby. The bells stopped. Then they rang again from my wife's ankle.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पायल की घंटियाँ · भाग 2: बच्चे की पायल पत्नी के पैर में #creepy #horror",
+    "description": "मैंने बच्चे की पायल उतारी। घंटियाँ मेरी पत्नी के पैर में बजने लगीं।\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கொலுசு மணிகள் · பகுதி 2: குழந்தையின் கொலுசு மனைவி காலில் #creepy #horror",
+    "description": "குழந்தையின் கொலுசைக் கழற்றினேன். மணிகள் என் மனைவியின் காலில் ஒலித்தன.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "గజ్జెల గంటలు · భాగం 2: పాప గజ్జె భార్య కాలికి #creepy #horror",
+    "description": "పాప గజ్జె తీసేశాను. గంటలు నా భార్య కాలిలో మోగాయి.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "নূপুরের ঘণ্টি · পর্ব ২: বাচ্চার নূপুর স্ত্রীর পায়ে #creepy #horror",
+    "description": "বাচ্চার নূপুর খুলে নিলাম। ঘণ্টিগুলো আমার স্ত্রীর পায়ে বেজে উঠল।\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पैंजणाच्या घंटा · भाग २: बाळाचं पैंजण बायकोच्या पायात #creepy #horror",
+    "description": "मी बाळाचं पैंजण काढलं. घंटा माझ्या बायकोच्या पायात वाजू लागल्या.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "پازیب کی گھنٹیاں · حصہ 2: بچے کی پازیب بیوی کے پاؤں میں #creepy #horror",
+    "description": "میں نے بچے کی پازیب اتاری۔ گھنٹیاں میری بیوی کے پاؤں میں بجنے لگیں۔\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Mga Kampanilya ng Alahas · Bahagi 2: Nasa Paa na ng Asawa Ko #creepy #horror",
+    "description": "Tinanggal ko ang alahas sa paa ng baby. Tumunog ito sa paa ng asawa ko.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Lonceng Gelang Kaki · Bagian 2: Gelang Bayi di Kaki Istriku #creepy #horror",
+    "description": "Kulepas gelang kaki bayi kami. Loncengnya berbunyi di kaki istriku.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Loceng Gelang Kaki · Bahagian 2: Gelang Bayi di Kaki Isteri #creepy #horror",
+    "description": "Saya tanggalkan gelang kaki bayi. Loceng berbunyi di kaki isteri saya.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ခြေချင်းဝါခေါင်းလောင်း · အပိုင်း ၂: ကလေးခြေကျင်း ဇနီးခြေမှာ #creepy #horror",
+    "description": "ကလေးခြေကျင်းကို ချွတ်လိုက်တယ်။ ခေါင်းလောင်းတွေ ဇနီးခြေမှာ မြည်တယ်။\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "กระพรวนข้อเท้า · ตอนที่ 2: กำไลลูกไปอยู่ที่ภรรยา #creepy #horror",
+    "description": "ฉันถอดกำไลข้อเท้าลูกออก กระดิ่งไปดังที่เท้าภรรยาแทน\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Chuông Lắc Chân · Phần 2: Lắc Chân Của Bé Ở Chân Vợ #creepy #horror",
+    "description": "Tôi tháo lắc chân của bé. Tiếng chuông vang lên ở chân vợ tôi.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Cascabeles · Parte 2: La Tobillera del Bebé Estaba en Mi Esposa #creepy #horror",
+    "description": "Le quité la tobillera al bebé. Los cascabeles sonaron en el tobillo de mi esposa.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Guizos · Parte 2: A Tornozeleira do Bebê Estava na Minha Esposa #creepy #horror",
+    "description": "Tirei a tornozeleira do bebê. Os guizos tocaram no tornozelo da minha esposa.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Grelots · Partie 2 : Le Bracelet du Bébé Était sur Ma Femme #creepy #horror",
+    "description": "J'ai retiré le bracelet du bébé. Les grelots ont sonné à la cheville de ma femme.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Fußkettchen · Teil 2: Das Babykettchen War an Meiner Frau #creepy #horror",
+    "description": "Ich nahm dem Baby das Fußkettchen ab. Die Glöckchen klangen am Fuß meiner Frau.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Campanelli · Parte 2: La Cavigliera del Bebè Era su Mia Moglie #creepy #horror",
+    "description": "Ho tolto la cavigliera al bebè. I campanelli hanno suonato alla caviglia di mia moglie.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Belletjes · Deel 2: Het Enkelbandje van de Baby Zat aan Mijn Vrouw #creepy #horror",
+    "description": "Ik deed het enkelbandje van de baby af. De belletjes klonken aan de enkel van mijn vrouw.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Fotkedjan · Del 2: Babyns Fotkedja Satt på Min Fru #creepy #horror",
+    "description": "Jag tog av fotkedjan från bebisen. Klockorna ringde på min frus fot.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Dzwoneczki · Część 2: Bransoletka Dziecka Była u Mojej Żony #creepy #horror",
+    "description": "Zdjąłem dziecku bransoletkę. Dzwoneczki zadzwoniły na kostce mojej żony.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Колокольчики · Часть 2: Браслет Малыша Оказался на Жене #creepy #horror",
+    "description": "Я снял браслет с малыша. Колокольчики зазвенели на ноге жены.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Halhal Çanları · Bölüm 2: Bebeğin Halhalı Eşimin Ayağında #creepy #horror",
+    "description": "Bebeğin halhalını çıkardım. Çanlar eşimin ayağında çaldı.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "أجراس الخلخال · الجزء 2: خلخال الطفل ظهر على زوجتي #creepy #horror",
+    "description": "خلعت خلخال الطفل. ثم رنّت الأجراس في كاحل زوجتي.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "足首の鈴 · 第2話：赤ちゃんの足飾りが妻の足に #creepy #horror",
+    "description": "赤ちゃんの足飾りを外した。鈴は妻の足首で鳴り始めた。\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "발찌 방울 · 2부: 아기 발찌가 아내 발목에 #creepy #horror",
+    "description": "아기 발찌를 풀었다. 방울 소리가 아내 발목에서 울렸다.\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "脚铃 · 第2集：宝宝的脚铃跑到了妻子脚上 #creepy #horror",
+    "description": "我摘下宝宝的脚铃。铃声在我妻子的脚踝上响了起来。\n\nWould you unclasp it? Tell me in the comments 👇\n📤 Send this to the friend who never takes off their baby's anklet 👀\nMissed the earlier part? It's on the channel.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Anklet Bells",
+  "part": 2,
+  "of": 2,
+  "episode": "I Took It Off Our Baby. It Was on My Wife"
+ }
+}

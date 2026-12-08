@@ -1,0 +1,247 @@
+{
+ "title": "Anklet Bells · Pt 1: Our Baby's Cradle Rocks. Nobody's There",
+ "format": "series",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "ninth"
+ ],
+ "glitch": [
+  "ninth",
+  "inside"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "rocks"
+  },
+  {
+   "type": "buzz",
+   "at": "counted"
+  },
+  {
+   "type": "sting",
+   "at": "ninth"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "PART 2 ON THE CHANNEL"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.9,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "rocks-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "ninth-0.2"
+  },
+  {
+   "type": "title",
+   "start": "part-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PART 2",
+     "at": "part-0.1",
+     "delay": 0
+    },
+    {
+     "text": "ON THE",
+     "at": "part-0.1",
+     "delay": 0.5
+    },
+    {
+     "text": "CHANNEL.",
+     "at": "part-0.1",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Anklet Bells continues",
+    "at": "channel",
+    "delay": 0.3
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER COUNT",
+   "ANKLET BELLS"
+  ],
+  "sub": "the ninth rang inside the cradle"
+ },
+ "question": "Would you count the bells?",
+ "hook": {
+  "lines": [
+   "NEVER COUNT",
+   "ANKLET BELLS"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Anklet Bells · Pt 1: Our Baby's Cradle Rocks. Nobody's There #creepy #horror",
+  "playlist": "scary",
+  "description": "Never count anklet bells after midnight. Our baby's cradle rocks every night. My wife wears none.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पायल की घंटियाँ · भाग 1: झूला अपने आप हिलता है #creepy #horror",
+    "description": "हमारे बच्चे का झूला रोज़ रात पायल की आवाज़ के साथ हिलता है। पत्नी पायल नहीं पहनती।\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கொலுசு மணிகள் · பகுதி 1: தொட்டில் தானாக ஆடுகிறது #creepy #horror",
+    "description": "எங்கள் குழந்தையின் தொட்டில் இரவில் கொலுசு ஒலியுடன் ஆடுகிறது. என் மனைவி கொலுசு அணிவதில்லை.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "గజ్జెల గంటలు · భాగం 1: ఊయల దానంతట అదే ఊగుతోంది #creepy #horror",
+    "description": "మా పాప ఊయల రాత్రి గజ్జెల శబ్దంతో ఊగుతుంది. నా భార్య గజ్జెలు పెట్టదు.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "নূপুরের ঘণ্টি · পর্ব ১: দোলনা নিজে থেকেই দোলে #creepy #horror",
+    "description": "আমাদের বাচ্চার দোলনা রোজ রাতে নূপুরের শব্দে দোলে। আমার স্ত্রী নূপুর পরে না।\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पैंजणाच्या घंटा · भाग १: पाळणा आपोआप हलतो #creepy #horror",
+    "description": "आमच्या बाळाचा पाळणा रात्री पैंजणाच्या आवाजाने हलतो. माझी बायको पैंजण घालत नाही.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "پازیب کی گھنٹیاں · حصہ 1: جھولا خود ہلتا ہے #creepy #horror",
+    "description": "ہمارے بچے کا جھولا رات کو پازیب کی آواز سے ہلتا ہے۔ میری بیوی پازیب نہیں پہنتی۔\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Mga Kampanilya ng Alahas · Bahagi 1: Umuuga ang Duyan Mag-isa #creepy #horror",
+    "description": "Umuuga ang duyan ng baby namin gabi-gabi na may tunog ng kampanilya. Walang suot ang asawa ko.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Lonceng Gelang Kaki · Bagian 1: Ayunan Bergoyang Sendiri #creepy #horror",
+    "description": "Ayunan bayi kami bergoyang tiap malam dengan bunyi lonceng. Istriku tidak memakai gelang kaki.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Loceng Gelang Kaki · Bahagian 1: Buaian Bergoyang Sendiri #creepy #horror",
+    "description": "Buaian bayi kami bergoyang setiap malam dengan bunyi loceng. Isteri saya tidak memakai gelang kaki.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ခြေချင်းဝါခေါင်းလောင်း · အပိုင်း ၁: ပုခက်ကိုယ်တိုင်ရွေ့တယ် #creepy #horror",
+    "description": "ကျွန်တော်တို့ကလေးပုခက် ညတိုင်း ခေါင်းလောင်းသံနဲ့ လှုပ်တယ်။ ဇနီးက ခြေကျင်းမဝတ်ပါ။\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "กระพรวนข้อเท้า · ตอนที่ 1: เปลไกวเอง #creepy #horror",
+    "description": "เปลของลูกเรากระดิ่งดังและไกวทุกคืน ภรรยาฉันไม่ใส่กำไลข้อเท้า\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Chuông Lắc Chân · Phần 1: Chiếc Nôi Tự Đung Đưa #creepy #horror",
+    "description": "Nôi con chúng tôi đung đưa mỗi đêm cùng tiếng chuông. Vợ tôi không đeo lắc chân.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Cascabeles · Parte 1: La Cuna Se Mece Sola #creepy #horror",
+    "description": "La cuna de nuestro bebé se mece cada noche con cascabeles. Mi esposa no usa tobillera.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Guizos · Parte 1: O Berço Balança Sozinho #creepy #horror",
+    "description": "O berço do nosso bebê balança toda noite com guizos. Minha esposa não usa tornozeleira.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Grelots · Partie 1 : Le Berceau Se Balance Seul #creepy #horror",
+    "description": "Le berceau de notre bébé se balance chaque nuit avec des grelots. Ma femme n'a pas de bracelet.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Fußkettchen · Teil 1: Die Wiege Schaukelt von Allein #creepy #horror",
+    "description": "Die Wiege unseres Babys schaukelt jede Nacht mit Glöckchen. Meine Frau trägt kein Fußkettchen.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Campanelli · Parte 1: La Culla Dondola da Sola #creepy #horror",
+    "description": "La culla del nostro bebè dondola ogni notte con dei campanelli. Mia moglie non porta cavigliere.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Belletjes · Deel 1: De Wieg Schommelt Vanzelf #creepy #horror",
+    "description": "De wieg van onze baby schommelt elke nacht met belletjes. Mijn vrouw draagt geen enkelbandje.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Fotkedjan · Del 1: Vaggan Gungar av Sig Själv #creepy #horror",
+    "description": "Vaggan gungar varje natt med små klockor. Min fru bär ingen fotkedja.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Dzwoneczki · Część 1: Kołyska Kołysze się Sama #creepy #horror",
+    "description": "Kołyska naszego dziecka kołysze się co noc z dzwoneczkami. Moja żona nie nosi bransoletki.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Колокольчики · Часть 1: Колыбель Качается Сама #creepy #horror",
+    "description": "Колыбель нашего малыша качается каждую ночь под звон колокольчиков. Жена не носит браслет.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Halhal Çanları · Bölüm 1: Beşik Kendi Kendine Sallanıyor #creepy #horror",
+    "description": "Bebeğimizin beşiği her gece çan sesiyle sallanıyor. Eşim halhal takmıyor.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "أجراس الخلخال · الجزء 1: المهد يهتز وحده #creepy #horror",
+    "description": "مهد طفلنا يهتز كل ليلة مع صوت أجراس. زوجتي لا تلبس خلخالًا.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "足首の鈴 · 第1話：ゆりかごが勝手に揺れる #creepy #horror",
+    "description": "うちの赤ちゃんのゆりかごは毎晩、鈴の音とともに揺れる。妻は足飾りをつけない。\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "발찌 방울 · 1부: 요람이 혼자 흔들린다 #creepy #horror",
+    "description": "우리 아기 요람은 매일 밤 방울 소리와 함께 흔들린다. 아내는 발찌를 하지 않는다.\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "脚铃 · 第1集：摇篮自己在晃 #creepy #horror",
+    "description": "我们宝宝的摇篮每晚伴着铃声摇晃。我妻子从不戴脚铃。\n\nWould you count the bells? Tell me in the comments 👇\n📤 Send this to the friend with a newborn at home 👀\nThe next part is already on the channel. Watch it next 👉 UNREAD\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "series": {
+  "name": "Anklet Bells",
+  "part": 1,
+  "of": 2,
+  "episode": "Our Baby's Cradle Rocks. Nobody's There"
+ }
+}

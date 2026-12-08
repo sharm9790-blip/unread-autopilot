@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-08",
+ "order": [
+  "fever-cloth",
+  "bells-p1",
+  "bells-p2"
+ ],
+ "schedule": {
+  "fever-cloth": "2026-12-08T12:30:00+05:30",
+  "bells-p1": "2026-12-08T18:00:00+05:30",
+  "bells-p2": "2026-12-08T19:30:00+05:30"
+ },
+ "clips": {
+  "fever-cloth": [
+   {
+    "ai": "Raj sitting on a child's bed in a dim room holding a small girl's hands, a damp cloth on a bowl on the bedside table, amber lamp light",
+    "key": true,
+    "motion": "a damp cloth on the girl's forehead lifts off by itself and moves slowly across",
+    "move": "dolly-in",
+    "fallback": "child bed night lamp"
+   },
+   {
+    "ai": "Riya, a small girl asleep with flushed cheeks and damp hair on a pillow, a thermometer on the bedside table, teal night light",
+    "motion": "Riya's chest rises with shallow breaths and her eyes flutter",
+    "move": "pan-left",
+    "fallback": "sick child bed night"
+   },
+   {
+    "ai": "A wet white cloth hovering over a girl's forehead with no hand holding it, dim bedroom, amber lamp glow",
+    "motion": "the cloth slowly moves down across the girl's forehead",
+    "move": "dolly-in",
+    "fallback": "wet cloth dark room"
+   },
+   {
+    "ai": "Riya half awake in bed looking toward a dark corner beside the bed, smiling faintly, her father holding her hands in the foreground",
+    "motion": "Riya turns her head and her lips move to whisper",
+    "move": "dolly-out",
+    "fallback": "dark corner bedroom"
+   },
+   {
+    "ai": "Raj's face in shadow close to the camera, a pale cloth hovering near his forehead held by a tall shadowy figure behind him, teal and amber light",
+    "key": true,
+    "motion": "the pale cloth slowly lowers toward Raj's forehead as he freezes",
+    "move": "rise",
+    "fallback": "dark figure behind man"
+   }
+  ],
+  "bells-p1": [
+   "dark nursery night",
+   {
+    "ai": "A wooden baby cradle in a dark bedroom rocking gently, a thin ribbon of amber light from the doorway, nobody beside it",
+    "move": "dolly-in",
+    "fallback": "baby cradle dark"
+   },
+   {
+    "ai": "A small silver anklet with tiny bells lying inside a baby cradle on a white blanket, one bell glinting, dim teal light",
+    "motion": "the tiny bells tremble and the cradle sways slowly",
+    "fallback": "dark nursery cradle"
+   }
+  ],
+  "bells-p2": [
+   "phone camera night room",
+   {
+    "ai": "A man's hands unclasping a tiny silver anklet from a sleeping baby's ankle in a dark nursery, close-up, cold teal light",
+    "move": "dolly-in",
+    "fallback": "baby feet blanket night"
+   },
+   {
+    "ai": "A woman standing in a dark bedroom doorway barefoot, a silver anklet with bells glinting on her ankle, face in shadow, smiling, amber hallway light behind",
+    "motion": "the woman slowly tilts her head and her smile widens",
+    "fallback": "dark figure doorway"
+   }
+  ]
+ }
+}
