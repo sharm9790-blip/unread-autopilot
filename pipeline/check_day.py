@@ -70,17 +70,15 @@ def check(day_dir):
     index = json.load(open(os.path.join(ROOT, "stories_index.json")))
     used = {t.lower() for t in index["titles"]}
     problems = []
-    if len(day["order"]) != 2:
-        problems.append(f"expected 2 standalone episodes (12:30 animated + 19:30 footage), got {len(day['order'])}")
+    if len(day["order"]) != 1:
+        problems.append(f"expected exactly 1 episode (the 12:30 fully animated Short), got {len(day['order'])}")
     times = sorted(t[11:16] for t in day["schedule"].values())
-    if times != ["12:30", "19:30"]:
-        problems.append(f"slots {times}: need two standalones at 12:30 and 19:30 (no series for now)")
+    if times != ["12:30"]:
+        problems.append(f"slots {times}: one Short a day at 12:30")
     kinds = [json.load(open(os.path.join(day_dir, sl, "story.json"))).get("kind") for sl in day["order"]]
     for sl, kd in zip(day["order"], kinds):
         if kd not in KINDS:
             problems.append(f"{sl}: kind={kd!r} - pass kind= one of: {', '.join(KINDS)}")
-    if len(set(kinds)) != len(kinds):
-        problems.append(f"both episodes have kind {kinds[0]!r} - use two different story types")
     yday = set(recent_kinds(day_dir, 1))
     if yday & set(kinds):
         problems.append(f"kind(s) {sorted(yday & set(kinds))} were used yesterday - rotate to a different type")
@@ -112,7 +110,7 @@ def check(day_dir):
             if len(ln) > 16:
                 p(f"thumb/hook card line {ln!r} is {len(ln)} chars (max 16, it is read at frame 1)")
         if st.get("series"):
-            p("no series for now (Dec 2026 reach test): two standalones a day")
+            p("no series: one standalone animated Short a day")
         if st["title"].lower() in used:
             p(f"title already used: {st['title']}")
         prev = 0

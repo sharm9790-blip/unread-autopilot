@@ -4,7 +4,7 @@
     image(prompt, out_jpg)                    FLUX.2 dev still, 1080x1920, house horror style added
     video(image_url, motion, out_mp4, dur=6)  Seedance Pro Fast 720p clip animated from that still
 
-Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 0.90).
+Key: env FAL_KEY, else ~/.config/fal/key. Cap: env FAL_DAILY_CAP (USD per IST day, default 1.20).
 Every charge is logged in state/fal_spend.json (committed by the workflow), so the cap holds across runs.
 Raises Unavailable when there is no key, the cap would be crossed, or fal fails, so callers can fall back
 to free Pixabay footage + parallax and the daily run never breaks.
@@ -25,12 +25,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "..", "state", "fal_spend.json")
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 IMAGE_MODEL = os.environ.get("FAL_IMAGE_MODEL", "fal-ai/flux-2")
-VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video")  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
+VIDEO_MODEL = os.environ.get("FAL_VIDEO_MODEL", "fal-ai/kling-video/v2.5-turbo/standard/image-to-video")  # best animation in the 2026-11-29 test; 1 Short/day from Dec 9. Was Seedance Pro Fast  # 720p; picked over Hailuo/Kling in a side-by-side test 2026-11-29 (Boreal was removed from fal on 2026-11-25)
 # fallback prices if the pricing API is unreachable (USD); deliberately on the high side
 FAST_IMAGE_MODEL = os.environ.get("FAL_FAST_IMAGE_MODEL", "fal-ai/flux/schnell")  # cheap in-between 2D pictures
 FALLBACK = {"fal-ai/flux-2": ("megapixels", 0.015), "creatify/boreal": ("seconds", 0.012),
             "fal-ai/minimax/hailuo-02-fast/image-to-video": ("seconds", 0.017),
-            "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video": ("seconds", 0.022),  # billed in tokens: 720p 6 s ~ $0.124
+            "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video": ("seconds", 0.022),
+            "fal-ai/kling-video/v2.5-turbo/standard/image-to-video": ("seconds", 0.042),  # $0.21 per 5 s  # billed in tokens: 720p 6 s ~ $0.124
             "fal-ai/flux/schnell": ("megapixels", 0.003)}
 STYLE = ("Realistic cinematic horror film still, vertical 9:16 frame, dark low-key lighting, deep shadows, "
          "muted desaturated colors, subtle 35mm film grain, shallow depth of field, photographic, eerie and quiet. "
@@ -123,7 +124,7 @@ def spent_today():
 
 
 def cap():
-    return float(os.environ.get("FAL_DAILY_CAP", "0.90"))
+    return float(os.environ.get("FAL_DAILY_CAP", "1.20"))
 
 
 def _reserve(usd, what):
@@ -200,8 +201,13 @@ def image(prompt, out, w=1088, h=1920, style=True, look="cinematic", fast=False)
 
 def video(image_url, motion, out, dur=6.0, look="cinematic"):
     """AI clip (Seedance Pro Fast 720p by default; Hailuo still supported) that starts on image_url. motion = what moves."""
-    seedance = "seedance" in VIDEO_MODEL
-    secs = str(max(3, min(10, round(float(dur))))) if seedance else ("10" if float(dur) > 8 else "6")
+    seedance, kling = "seedance" in VIDEO_MODEL, "kling" in VIDEO_MODEL
+    if seedance:
+        secs = str(max(3, min(10, round(float(dur)))))
+    elif kling:
+        secs = "10" if float(dur) > 7.5 else "5"
+    else:
+        secs = "10" if float(dur) > 8 else "6"
     usd = cost(VIDEO_MODEL, seconds=int(secs))
     _reserve(usd, f"video {VIDEO_MODEL.split('/')[1]} {secs}s")
     style = ("Keep the exact 2D hand-painted illustration style, colours and characters of the first frame; "
@@ -210,7 +216,13 @@ def video(image_url, motion, out, dur=6.0, look="cinematic"):
     prompt = (f"{motion.strip()}. {style} Keep the lighting exactly as dark as the first frame - do not brighten "
               f"the room or change colours. The camera moves slowly. Dark, quiet horror mood.")
     payload = {"prompt": prompt, "image_url": image_url, "duration": secs}
-    payload.update({"resolution": "720p", "aspect_ratio": "9:16"} if seedance else {"prompt_optimizer": False})
+    if seedance:
+        payload.update({"resolution": "720p", "aspect_ratio": "9:16"})
+    elif kling:
+        payload.update({"negative_prompt": "blur, distort, low quality, morphing face, extra limbs, text, watermark, "
+                                           "bright daylight", "cfg_scale": 0.6})
+    else:
+        payload["prompt_optimizer"] = False
     try:
         r = _run(VIDEO_MODEL, payload)
         _download(r["video"]["url"], out)

@@ -18,7 +18,7 @@ import re
 COOL, WARM, CCTV = [0.82, 0.88, 1.12], [1.05, 0.92, 0.82], [0.78, 1.05, 0.82]
 # 4/day (fewer posts per day did better; 14:30 dropped for volume, not proven weak). Standalones take the day slots, the 2-part
 # series takes the evening: Part 1 at 18:00, Part 2 at 19:30 (Part 1s at 14:30 got 44-139; at 18:00, 959).
-SOLO_SLOTS, SERIES_SLOTS = ["12:30", "19:30"], ["18:00", "19:30"]  # 2 standalones/day from 2026-12-09 (reach collapsed Dec 3 at 3/day of one template)
+SOLO_SLOTS, SERIES_SLOTS = ["12:30"], ["18:00", "19:30"]  # ONE fully animated Short a day from 2026-12-09 (reach collapsed Dec 3)
 SLOTS = sorted(SOLO_SLOTS + SERIES_SLOTS)
 TAGS = "#shorts #scarystories #horror #creepy #horrorstory #scary"
 TAG_LIST = ("scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, "
