@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-09",
+ "order": [
+  "rabbit-breath"
+ ],
+ "schedule": {
+  "rabbit-breath": "2026-12-09T12:30:00+05:30"
+ },
+ "clips": {
+  "rabbit-breath": [
+   {
+    "ai": "Kaali, the black cat, on a dark bedroom floor with fur on end and ears flat, hissing at a small girl asleep in bed hugging a pink rabbit, amber night light",
+    "key": true,
+    "motion": "Kaali's fur rises and she hisses, her red collar bell trembling",
+    "move": "dolly-in",
+    "fallback": "black cat hissing dark"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan smiling tiredly in a dim bedroom doorway, looking at Kaali, Pihu asleep in the background",
+    "motion": "Meera shakes her head and laughs softly",
+    "move": "pan-left",
+    "fallback": "dark bedroom doorway"
+   },
+   {
+    "ai": "A wet pink toy rabbit hanging from a clothesline on a night balcony, dripping, city lights in the distance, teal moonlight",
+    "motion": "the wet rabbit sways gently on the line, dripping",
+    "move": "dolly-out",
+    "fallback": "balcony night clothesline"
+   },
+   {
+    "ai": "Pihu asleep in her yellow star nightdress hugging a pink rabbit close to her chest, the rabbit's chest rising and falling, Meera frozen at the edge of the frame, teal and amber light",
+    "key": true,
+    "motion": "the rabbit's chest slowly rises and falls and its head turns toward Meera",
+    "move": "rise",
+    "fallback": "child bed toy dark"
+   }
+  ]
+ }
+}

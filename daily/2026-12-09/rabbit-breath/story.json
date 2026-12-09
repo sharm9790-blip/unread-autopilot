@@ -1,0 +1,264 @@
+{
+ "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It.",
+ "format": "story",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "breathing"
+ ],
+ "glitch": [
+  "balcony",
+  "breathing"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "kaali"
+  },
+  {
+   "type": "heartbeat",
+   "at": "washed"
+  },
+  {
+   "type": "sting",
+   "at": "balcony"
+  },
+  {
+   "type": "sting",
+   "at": "breathing"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "laughed-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "balcony-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "breathing-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "THE RABBIT",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "WAS",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "BREATHING.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you pick it up?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "KAALI HISSED",
+   "AT THE RABBIT"
+  ],
+  "sub": "i had just washed it"
+ },
+ "question": "Pick it up or leave it?",
+ "kind": "pet-warning",
+ "hook": {
+  "lines": [
+   "KAALI HISSED",
+   "AT THE RABBIT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It. #creepy #horror",
+  "playlist": "scary",
+  "description": "Kaali hissed at Pihu's pink rabbit. Meera had washed it that day. It was drying on the balcony.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "हमारी बिल्ली ने बेटी के खरगोश पर फुफकारा। मैंने उसे धोया था #creepy #horror",
+    "description": "काली ने पिहू के गुलाबी खरगोश पर फुफकारा।\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "எங்கள் பூனை மகளின் முயல் பொம்மையைப் பார்த்துச் சீறியது #creepy #horror",
+    "description": "காளி பிஹூவின் இளஞ்சிவப்பு முயலைப் பார்த்துச் சீறியது.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "మా పిల్లి కూతురి కుందేలు బొమ్మను చూసి బుసకొట్టింది #creepy #horror",
+    "description": "కాళి పిహూ గులాబీ కుందేలు బొమ్మపై బుసకొట్టింది.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "আমাদের বিড়াল মেয়ের খরগোশ দেখে ফোঁস করল। আমি ওটা ধুয়েছিলাম #creepy #horror",
+    "description": "কালী পিহুর গোলাপি খরগোশকে দেখে ফোঁস করল।\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "आमची मांजर मुलीच्या ससा बाहुलीवर गुरगुरली. मी ती धुतली होती #creepy #horror",
+    "description": "काळीने पिहूच्या गुलाबी सशावर फुत्कार टाकला.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "ہماری بلی نے بیٹی کے خرگوش پر غرّایا۔ میں نے اسے دھویا تھا #creepy #horror",
+    "description": "کالی نے پیہو کے گلابی خرگوش پر غرّایا۔\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Sinitsitan ng Pusa Namin ang Kuneho ng Anak Ko. Nilabhan Ko Iyon #creepy #horror",
+    "description": "Sinitsitan ni Kaali ang pink na kuneho ni Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kucing Kami Mendesis pada Kelinci Putriku. Baru Saja Kucuci #creepy #horror",
+    "description": "Kaali mendesis pada kelinci merah muda milik Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Kucing Kami Mendesis pada Patung Arnab Anakku. Baru Dibasuh #creepy #horror",
+    "description": "Kaali mendesis pada patung arnab merah jambu Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကျွန်မတို့ကြောင်က သမီးရဲ့ယုန်ရုပ်ကို ရှူးခဲ့တယ်။ ဒါကို ဘာမှမလုပ်ရသေး #creepy #horror",
+    "description": "ကာလီက ပီဟူရဲ့ ပန်းရောင်ယုန်ရုပ်ကို ရှူးခဲ့တယ်။\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "แมวเราขู่ตุ๊กตากระต่ายของลูกสาว ฉันเพิ่งซักมันเมื่อกี้ #creepy #horror",
+    "description": "กาลีขู่ตุ๊กตากระต่ายสีชมพูของปิหู\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Mèo Nhà Tôi Rít Lên Với Thỏ Bông Của Con Gái. Tôi Vừa Giặt Nó #creepy #horror",
+    "description": "Kaali rít lên với chú thỏ bông hồng của Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Nuestra Gata Siseó al Conejo de Mi Hija. Lo Acababa de Lavar #creepy #horror",
+    "description": "Kaali siseó al conejo rosa de Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Nossa Gata Sibilou pro Coelho da Minha Filha. Eu Tinha Acabado de Lavá-lo #creepy #horror",
+    "description": "Kaali sibilou para o coelho rosa da Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Notre Chatte a Craché sur le Lapin de Ma Fille. Je Venais de le Laver #creepy #horror",
+    "description": "Kaali a craché sur le lapin rose de Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Unsere Katze Fauchte den Hasen Meiner Tochter An. Ich Hatte Ihn Gewaschen #creepy #horror",
+    "description": "Kaali fauchte Pihus rosa Hasen an.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Nostra Gatta Soffiava al Coniglio di Mia Figlia. L'Avevo Appena Lavato #creepy #horror",
+    "description": "Kaali soffiava al coniglio rosa di Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Onze Kat Siste naar het Konijn van Mijn Dochter. Ik Had Het Net Gewassen #creepy #horror",
+    "description": "Kaali siste naar Pihu's roze konijn.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Vår Katt Fräste åt Min Dotters Kanin. Jag Hade Precis Tvättat Den #creepy #horror",
+    "description": "Kaali fräste åt Pihus rosa kanin.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Nasza Kotka Syczała na Królika Mojej Córki. Dopiero Go Wyprałam #creepy #horror",
+    "description": "Kaali syczała na różowego królika Pihu.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Наша кошка шипела на кролика дочери. Я только что его постирала #creepy #horror",
+    "description": "Кали шипела на розового кролика Пиху.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kedimiz Kızımın Tavşanına Tısladı. Onu Az Önce Yıkamıştım #creepy #horror",
+    "description": "Kaali, Pihu'nun pembe tavşanına tısladı.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "قطتنا فحّت على أرنب ابنتي. كنت قد غسلته للتو #creepy #horror",
+    "description": "فحّت كالي على أرنب بيهو الوردي.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "うちの猫が娘のうさぎに威嚇した。さっき洗ったばかりなのに #creepy #horror",
+    "description": "カーリーはピフのピンクのうさぎに威嚇した。\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "우리 고양이가 딸의 토끼 인형에게 하악질했다. 방금 빨았는데 #creepy #horror",
+    "description": "칼리가 피후의 분홍 토끼 인형에게 하악질했다.\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "我们的猫对女儿的兔子哈气。我刚洗过它 #creepy #horror",
+    "description": "卡莉对皮胡的粉色兔子哈气。\n\nPick it up or leave it? Tell me in the comments 👇\n📤 Send this to the friend whose cat stares at their kid's toys 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
