@@ -1,0 +1,67 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-09/rabbit-breath --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=33  spoken=18.0s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-09/rabbit-breath
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x6098658326c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x609865832340] Error muxing a packet
+[out#0/rawvideo @ 0x609865832340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x609865832340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x609865832340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x609865832340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-09/rabbit-breath
+done daily/2026-12-09/rabbit-breath/short.mp4  21.0s  82 MB
+
+[vost#0:0/rawvideo @ 0x5ec1bcb2c6c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ec1bcb2c340] Error muxing a packet
+[out#0/rawvideo @ 0x5ec1bcb2c340] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5ca6c04da200] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ca6c0588600] Error muxing a packet
+[out#0/rawvideo @ 0x5ca6c0588600] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55a9d37e9500] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x5af7c207b380] [out#0/rawvideo @ 0x55a9d37e9180] Error muxing a packet
+Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x55a9d37e9180] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ca6c0588600] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5af7c2117d40] Error muxing a packet
+[out#0/rawvideo @ 0x5af7c2117d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a9d37e9180] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ec1bcb2c340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5af7c2117d40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a9d37e9180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a9d37e9180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5af7c2117d40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5af7c2117d40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5ca6c0588600] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ca6c0588600] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5ec1bcb2c340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ec1bcb2c340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-09/rabbit-breath --publish-at 2026-12-14T12:30:00+05:30
+uploading 10%
+uploading 20%
+uploading 30%
+uploading 40%
+uploading 51%
+uploading 61%
+uploading 71%
+uploading 81%
+uploading 92%
+{
+ "id": "k0aJwXEnZmI",
+ "url": "https://youtube.com/shorts/k0aJwXEnZmI",
+ "privacy": "private",
+ "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

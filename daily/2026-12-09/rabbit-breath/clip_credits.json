@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Kaali, the black cat, on a dark bedroom floor with fur on end and ears flat, hissing at a small girl asleep in bed hugging a pink rabbit, amber night light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "Kaali's fur rises and she hisses, her red collar bell trembling",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan smiling tiredly in a dim bedroom doorway, looking at Kaali, Pihu asleep in the background",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Meera shakes her head and laughs softly",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A wet pink toy rabbit hanging from a clothesline on a night balcony, dripping, city lights in the distance, teal moonlight",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the wet rabbit sways gently on the line, dripping",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "Pihu asleep in her yellow star nightdress hugging a pink rabbit close to her chest, the rabbit's chest rising and falling, Meera frozen at the edge of the frame, teal and amber light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the rabbit's chest slowly rises and falls and its head turns toward Meera",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}
