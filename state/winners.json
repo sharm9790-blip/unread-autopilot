@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-08 19:04 IST",
- "median_views": 75,
+ "updated": "2026-12-09 20:46 IST",
+ "median_views": 69,
  "n": 35,
  "top": [
   {
    "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
-   "views": 1025,
-   "x_median": 13.7,
+   "views": 1024,
+   "x_median": 14.8,
    "published": "2026-12-04 18:00"
   },
   {
    "title": "My Daughter Drew Dad With No Face. Dad Is Abroad.",
    "views": 856,
-   "x_median": 11.4,
+   "x_median": 12.4,
    "published": "2026-11-29 12:30"
   },
   {
    "title": "My Sister Is Knocking to Come In. Her Funeral Was Today.",
    "views": 770,
-   "x_median": 10.3,
+   "x_median": 11.2,
    "published": "2026-12-01 12:30"
   },
   {
    "title": "Voice Note · Pt 2: Mom's Real Voice Said: Don't Look Beside You",
-   "views": 733,
-   "x_median": 9.8,
+   "views": 734,
+   "x_median": 10.6,
    "published": "2026-12-01 19:30"
   },
   {
    "title": "Second Baby · Pt 2: Both Wristbands Said Baby A. 'Mama, Choose.'",
    "views": 626,
-   "x_median": 8.3,
+   "x_median": 9.1,
    "published": "2026-12-02 19:30"
   },
   {
    "title": "My Son Made a Bed for His Imaginary Friend. It Was Slept In.",
-   "views": 560,
-   "x_median": 7.5,
+   "views": 562,
+   "x_median": 8.1,
    "published": "2026-11-30 12:30"
   }
  ],
  "bottom": [
+  {
+   "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years.",
+   "views": 1,
+   "x_median": 0.0,
+   "published": "2026-12-07 12:30"
+  },
   {
    "title": "My Daughter's Toy Phone Rang. The Caller Was Me.",
    "views": 2,
@@ -60,22 +66,16 @@
    "published": "2026-11-30 18:00"
   },
   {
+   "title": "School Bag · Pt 2: I Unzipped the Bag. My Real Son Was Inside.",
+   "views": 4,
+   "x_median": 0.1,
+   "published": "2026-12-07 19:30"
+  },
+  {
    "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths.",
    "views": 5,
    "x_median": 0.1,
    "published": "2026-12-06 18:00"
-  },
-  {
-   "title": "Mirror Rule · Pt 2: My Reflection Said: I'm Taking Care of Her.",
-   "views": 8,
-   "x_median": 0.1,
-   "published": "2026-11-28 19:30"
-  },
-  {
-   "title": "Dadi Answered the Landline at Midnight. Dadi Died Last Year.",
-   "views": 11,
-   "x_median": 0.1,
-   "published": "2026-12-03 12:30"
   }
  ]
 }
