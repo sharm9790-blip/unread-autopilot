@@ -1,0 +1,264 @@
+{
+ "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
+ "format": "found-message",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "hand"
+ ],
+ "glitch": [
+  "circled",
+  "hand"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "meeras"
+  },
+  {
+   "type": "heartbeat",
+   "at": "laughed"
+  },
+  {
+   "type": "sting",
+   "at": "circled"
+  },
+  {
+   "type": "sting",
+   "at": "hand"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "laughed-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "circled-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "hand-0.3"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "A HAND ON",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "HER",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "SHOULDER.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Which mommy is real?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SHE DREW",
+   "TWO MOMMIES"
+  ],
+  "sub": "one stands behind me"
+ },
+ "question": "Which mommy is real?",
+ "kind": "found-message",
+ "hook": {
+  "lines": [
+   "SHE DREW",
+   "TWO MOMMIES"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter Drew Two Moms. She Circled the One Behind Me. #creepy #horror",
+  "playlist": "scary",
+  "description": "Meera's daughter drew two mommies tonight. Pihu circled the one standing behind her.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेटी ने दो मम्मी बनाईं। एक को गोला किया, जो मेरे पीछे थी #creepy #horror",
+    "description": "पिहू ने आज रात दो मम्मी बनाईं।\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகள் இரண்டு அம்மாக்களை வரைந்தாள். என் பின்னால் இருந்தவளைச் சுற்றினாள் #creepy #horror",
+    "description": "பிஹூ இன்று இரவு இரண்டு அம்மாக்களை வரைந்தாள்.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురు ఇద్దరు అమ్మలను గీసింది. నా వెనుక ఉన్నామెను సర్కిల్ చేసింది #creepy #horror",
+    "description": "పిహూ ఈ రాత్రి ఇద్దరు అమ్మలను గీసింది.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ে দুই মাকে এঁকেছে। আমার পেছনেরটাকে গোল করেছে #creepy #horror",
+    "description": "পিহু আজ রাতে দুই মা এঁকেছে।\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलीने दोन आई काढल्या. माझ्या मागच्या आईभोवती गोल केला #creepy #horror",
+    "description": "पिहूने आज रात्री दोन आई काढल्या.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی نے دو مائیں بنائیں۔ میرے پیچھے والی پر گول لگایا #creepy #horror",
+    "description": "پیہو نے آج رات دو مائیں بنائیں۔\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Dalawang Nanay ang Drinowing ng Anak Ko. Nakabilog ang Nasa Likod Ko #creepy #horror",
+    "description": "Dalawang nanay ang drinowing ni Pihu ngayong gabi.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Putriku Menggambar Dua Ibu. Yang Dilingkari Ada di Belakangku #creepy #horror",
+    "description": "Pihu menggambar dua ibu malam ini.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anakku Lukis Dua Ibu. Dia Bulatkan yang Berdiri di Belakangku #creepy #horror",
+    "description": "Pihu melukis dua ibu malam ini.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးက မေမေနှစ်ယောက်ဆွဲတယ်။ ကျွန်မနောက်ကလူကို စက်ဝိုင်းဝိုင်းထားတယ် #creepy #horror",
+    "description": "ပီဟူက ဒီည မေမေနှစ်ယောက်ဆွဲခဲ့တယ်။\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาววาดแม่สองคน เธอวงกลมคนที่ยืนอยู่ข้างหลังฉัน #creepy #horror",
+    "description": "ปิหูวาดแม่สองคนคืนนี้\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Con Gái Vẽ Hai Người Mẹ. Con Khoanh Tròn Người Đứng Sau Tôi #creepy #horror",
+    "description": "Tối nay Pihu vẽ hai người mẹ.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Hija Dibujó Dos Mamás. Marcó a la Que Estaba Detrás de Mí #creepy #horror",
+    "description": "Pihu dibujó dos mamás esta noche.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Filha Desenhou Duas Mães. Circulou a Que Estava Atrás de Mim #creepy #horror",
+    "description": "Pihu desenhou duas mães esta noite.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Fille a Dessiné Deux Mamans. Elle a Entouré Celle Derrière Moi #creepy #horror",
+    "description": "Pihu a dessiné deux mamans ce soir.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Tochter Malte Zwei Mamas. Die Hinter Mir Hat Sie Eingekreist #creepy #horror",
+    "description": "Pihu hat heute Nacht zwei Mamas gemalt.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Figlia Ha Disegnato Due Mamme. Ha Cerchiato Quella Dietro di Me #creepy #horror",
+    "description": "Pihu ha disegnato due mamme stanotte.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Dochter Tekende Twee Mama's. Ze Omcirkelde Die Achter Mij #creepy #horror",
+    "description": "Pihu tekende vanavond twee mama's.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotter Ritade Två Mammor. Hon Ringade In Den Bakom Mig #creepy #horror",
+    "description": "Pihu ritade två mammor ikväll.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Córka Narysowała Dwie Mamy. Zakreśliła Tę Stojącą za Mną #creepy #horror",
+    "description": "Pihu narysowała dziś dwie mamy.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Дочь нарисовала двух мам. Обвела ту, что стоит за мной #creepy #horror",
+    "description": "Пиху нарисовала сегодня двух мам.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızım İki Anne Çizdi. Arkamda Duranı Daire İçine Aldı #creepy #horror",
+    "description": "Pihu bu gece iki anne çizdi.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "رسمت ابنتي أمّين. وضعت دائرة حول التي خلفي #creepy #horror",
+    "description": "رسمت بيهو أمّين الليلة.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘が母親を二人描いた。私の後ろにいる方を丸で囲んだ #creepy #horror",
+    "description": "ピフは今夜、ママを二人描いた。\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸이 엄마를 둘 그렸다. 내 뒤에 선 엄마에 동그라미를 쳤다 #creepy #horror",
+    "description": "피후는 오늘 밤 엄마를 둘 그렸다.\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿画了两个妈妈。她圈出了站在我身后的那个 #creepy #horror",
+    "description": "皮胡今晚画了两个妈妈。\n\nWhich mommy is real? Tell me in the comments 👇\n📤 Send this to the friend who never looks behind them 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
