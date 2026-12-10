@@ -1,10 +1,10 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-15",
  "order": [
   "two-mommies"
  ],
  "schedule": {
-  "two-mommies": "2026-12-10T12:30:00+05:30"
+  "two-mommies": "2026-12-15T12:30:00+05:30"
  },
  "clips": {
   "two-mommies": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure kitchen"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-10"
 }

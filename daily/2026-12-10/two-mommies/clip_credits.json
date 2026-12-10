@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Pihu in her yellow star nightdress sitting at a small table in a dim kitchen at night, drawing with crayons, a crayon drawing of two tall women on the paper, amber lamp light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "Pihu slowly draws a circle with a red crayon around one of the figures",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan standing in a dim kitchen holding a child's crayon drawing, smiling tiredly, Kaali the black cat at her feet",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Meera shakes her head and laughs softly, then looks closer at the paper",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Close-up of a child's crayon drawing of two women, one with a red circle around her standing behind the other, kitchen table, teal moonlight",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the red circle slowly seems to darken and the paper trembles slightly",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera frozen in a dark kitchen, a tall pale shadowy figure standing right behind her with one long hand on her shoulder, Kaali hissing at the floor, teal and amber light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the long pale hand slowly tightens on Meera's shoulder as she stands rigid",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}

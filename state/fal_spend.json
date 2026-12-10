@@ -1919,5 +1919,50 @@
     "at": "06:12"
    }
   ]
+ },
+ "2026-12-10": {
+  "usd": 0.8043,
+  "items": [
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:09"
+   },
+   {
+    "what": "video kling-video 5s",
+    "usd": 0.21,
+    "at": "06:10"
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:11"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:11"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:12"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:12"
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:12"
+   },
+   {
+    "what": "video kling-video 5s",
+    "usd": 0.21,
+    "at": "06:13"
+   }
+  ]
  }
 }

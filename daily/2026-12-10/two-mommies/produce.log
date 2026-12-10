@@ -1,0 +1,65 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-10/two-mommies --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=34  spoken=15.6s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-10/two-mommies
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5a4f5c847500] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a4f5c847180] Error muxing a packet
+[out#0/rawvideo @ 0x5a4f5c847180] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a4f5c847180] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a4f5c847180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5a4f5c847180] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-10/two-mommies
+done daily/2026-12-10/two-mommies/short.mp4  18.6s  66 MB
+
+[vost#0:0/rawvideo @ 0x5af06bced1c0] [vost#0:0/rawvideo @ 0x5f5097ac63c0] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x5e5e8b9e4500]     Last message repeated 1 times
+[out#0/rawvideo @ 0x5af06bd9b300] Error submitting a packet to the muxer: Broken pipe
+Error muxing a packet
+[out#0/rawvideo @ 0x5f5097b740c0] Error muxing a packet
+[out#0/rawvideo @ 0x5af06bd9b300] [out#0/rawvideo @ 0x5f5097b740c0] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5e5e8b9e4180] Error muxing a packet
+[out#0/rawvideo @ 0x5e5e8b9e4180] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x62744349a6c0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5af06bd9b300] Terminating thread with return code -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x62744349a340] Error muxing a packet
+[out#0/rawvideo @ 0x62744349a340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x62744349a340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f5097b740c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e5e8b9e4180] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e5e8b9e4180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5e5e8b9e4180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5af06bd9b300] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5af06bd9b300] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x62744349a340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x62744349a340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5f5097b740c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f5097b740c0] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-10/two-mommies --publish-at 2026-12-15T12:30:00+05:30
+uploading 12%
+uploading 25%
+uploading 38%
+uploading 50%
+uploading 63%
+uploading 76%
+uploading 88%
+{
+ "id": "TGrRWfc-9xE",
+ "url": "https://youtube.com/shorts/TGrRWfc-9xE",
+ "privacy": "private",
+ "title": "My Daughter Drew Two Moms. She Circled the One Behind Me. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
