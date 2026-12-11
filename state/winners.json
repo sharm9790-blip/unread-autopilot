@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-10 22:38 IST",
- "median_views": 57,
- "n": 35,
+ "updated": "2026-12-12 00:02 IST",
+ "median_views": 51,
+ "n": 34,
  "top": [
   {
    "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
-   "views": 1025,
-   "x_median": 18.0,
+   "views": 1027,
+   "x_median": 20.1,
    "published": "2026-12-04 18:00"
   },
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
-   "views": 955,
-   "x_median": 16.8,
+   "views": 954,
+   "x_median": 18.7,
    "published": "2026-12-08 19:30"
   },
   {
    "title": "My Daughter Drew Dad With No Face. Dad Is Abroad.",
    "views": 856,
-   "x_median": 15.0,
+   "x_median": 16.8,
    "published": "2026-11-29 12:30"
   },
   {
    "title": "My Sister Is Knocking to Come In. Her Funeral Was Today.",
    "views": 770,
-   "x_median": 13.5,
+   "x_median": 15.1,
    "published": "2026-12-01 12:30"
   },
   {
    "title": "Voice Note · Pt 2: Mom's Real Voice Said: Don't Look Beside You",
    "views": 735,
-   "x_median": 12.9,
+   "x_median": 14.4,
    "published": "2026-12-01 19:30"
   },
   {
    "title": "Second Baby · Pt 2: Both Wristbands Said Baby A. 'Mama, Choose.'",
-   "views": 626,
-   "x_median": 11.0,
+   "views": 627,
+   "x_median": 12.3,
    "published": "2026-12-02 19:30"
   }
  ],
@@ -66,16 +66,16 @@
    "published": "2026-12-06 12:30"
   },
   {
+   "title": "My Daughter Waved From Our Window. She Was in the Car.",
+   "views": 4,
+   "x_median": 0.1,
+   "published": "2026-12-09 12:30"
+  },
+  {
    "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths.",
    "views": 5,
    "x_median": 0.1,
    "published": "2026-12-06 18:00"
-  },
-  {
-   "title": "School Bag · Pt 2: I Unzipped the Bag. My Real Son Was Inside.",
-   "views": 5,
-   "x_median": 0.1,
-   "published": "2026-12-07 19:30"
   }
  ]
 }
