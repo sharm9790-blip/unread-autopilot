@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "A dark hallway at night with Pihu's bedroom door slightly ajar, a thin line of amber light under it, a small brass cat bell lying on the floor, teal shadows",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the small bell on the floor trembles and the door opens a few centimetres",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan sitting on a sofa in a dim living room, holding Kaali the black cat who purrs in her arms, warm amber lamp",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Meera strokes Kaali slowly, Kaali's amber eyes slowly turn toward the hallway",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Close-up of Kaali the black cat with a red collar and tiny bell, claws digging into Meera's grey cardigan sleeve, ears flat, teal light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Kaali's claws dig in and her ears flatten as she stares at the dark hallway",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "Pihu in her yellow star nightdress sitting up in bed hugging her pink rabbit, a tall thin shadowy woman silhouette standing just inside the doorway behind the door, a bell ringing near her hand, teal and amber light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "Pihu slowly turns her face toward the doorway as the tall shadow leans in from behind the door",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}

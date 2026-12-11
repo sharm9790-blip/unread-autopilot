@@ -1,7 +1,7 @@
 {
  "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
  "format": "rules",
- "speed": 1.0,
+ "speed": 1.15,
  "tail": 3.0,
  "transitions": "fade",
  "shake": [

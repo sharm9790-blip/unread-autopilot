@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-16",
  "order": [
   "follow-bell"
  ],
  "schedule": {
-  "follow-bell": "2026-12-11T12:30:00+05:30"
+  "follow-bell": "2026-12-16T12:30:00+05:30"
  },
  "clips": {
   "follow-bell": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure bedroom door"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-11"
 }
