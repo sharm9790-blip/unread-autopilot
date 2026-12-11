@@ -1,0 +1,259 @@
+{
+ "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
+ "format": "rules",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "rang"
+ ],
+ "glitch": [
+  "rang",
+  "whispered"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "purring"
+  },
+  {
+   "type": "sting",
+   "at": "rang"
+  },
+  {
+   "type": "sting",
+   "at": "whispered"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "purring-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "rang-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.3"
+  },
+  {
+   "type": "title",
+   "start": "again-0.1",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE'S HERE",
+     "at": "again-0.1",
+     "delay": 0
+    },
+    {
+     "text": "AGAIN.",
+     "at": "again-0.1",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Would you open the door?",
+    "at": "again",
+    "delay": 0.5
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER FOLLOW",
+   "A BELL AT NIGHT"
+  ],
+  "sub": "Kaali is in my arms"
+ },
+ "question": "Would you open the door?",
+ "kind": "rules",
+ "hook": {
+  "lines": [
+   "NEVER FOLLOW",
+   "A BELL AT NIGHT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi's rule: never follow a bell at night. Meera held Kaali in her arms. Then Kaali's bell rang outside Pihu's door.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बिल्ली मेरी गोद में थी। उसकी घंटी बेटी के दरवाज़े पर बजी #creepy #horror",
+    "description": "दादी कहती थीं: रात में घंटी के पीछे मत जाना।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பூனை என் மடியில் இருந்தது. அதன் மணி மகள் கதவருகே ஒலித்தது #creepy #horror",
+    "description": "பாட்டி சொன்னாள்: இரவில் மணியைப் பின்தொடராதே.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "పిల్లి నా చేతుల్లో ఉంది. దాని గంట కూతురి తలుపు దగ్గర మోగింది #creepy #horror",
+    "description": "నాన్నమ్మ చెప్పింది: రాత్రి గంట వెంట వెళ్లకు.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বিড়াল আমার কোলে ছিল। তার ঘণ্টা মেয়ের দরজায় বাজল #creepy #horror",
+    "description": "ঠাকুমা বলতেন: রাতে ঘণ্টার পিছু নিও না।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मांजर माझ्या मिठीत होती. तिची घंटा मुलीच्या दारापाशी वाजली #creepy #horror",
+    "description": "आजी म्हणायची: रात्री घंटेमागे जाऊ नको.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بلی میری گود میں تھی۔ اس کی گھنٹی بیٹی کے دروازے پر بجی #creepy #horror",
+    "description": "دادی کہتی تھیں: رات کو گھنٹی کے پیچھے مت جانا۔\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Nasa Bisig Ko ang Pusa. Tumunog ang Kuliling Niya sa Pinto ng Anak Ko #creepy #horror",
+    "description": "Sabi ni Lola: huwag susundan ang kuliling sa gabi.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kucingku di Pelukanku. Lonceng Itu Berbunyi di Pintu Putriku #creepy #horror",
+    "description": "Kata Nenek: jangan ikuti bunyi lonceng di malam hari.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Kucingku Dalam Pelukan. Loncengnya Berbunyi di Pintu Anakku #creepy #horror",
+    "description": "Kata Nenek: jangan ikut bunyi loceng pada waktu malam.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကြောင်က ကျွန်မလက်ထဲမှာ။ သူ့ခေါင်းလောင်းက သမီးတံခါးနားမှာ မြည်တယ် #creepy #horror",
+    "description": "အဖွားပြောတယ်၊ ညမှာ ခေါင်းလောင်းသံနောက် မလိုက်ရ။\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "แมวอยู่ในอ้อมแขนฉัน แต่กระดิ่งของมันดังที่ประตูลูกสาว #creepy #horror",
+    "description": "คุณยายบอกว่า อย่าตามเสียงกระดิ่งตอนกลางคืน\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Mèo Nằm Trong Tay Tôi. Chuông Của Nó Reo Ở Cửa Phòng Con Gái #creepy #horror",
+    "description": "Bà dặn: ban đêm đừng đi theo tiếng chuông.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Gata Estaba en Mis Brazos. Su Cascabel Sonó en la Puerta de Mi Hija #creepy #horror",
+    "description": "La abuela decía: nunca sigas un cascabel de noche.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Gata Estava no Meu Colo. O Guizo Dela Tocou na Porta da Minha Filha #creepy #horror",
+    "description": "A vovó dizia: nunca siga um guizo à noite.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Chatte Était dans Mes Bras. Son Grelot a Sonné à la Porte de Ma Fille #creepy #horror",
+    "description": "Grand-mère disait : ne suis jamais une clochette la nuit.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Katze Lag in Meinen Armen. Ihr Glöckchen Läutete an der Tür Meiner Tochter #creepy #horror",
+    "description": "Oma sagte: Folge nachts nie einem Glöckchen.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Mia Gatta Era tra le Mie Braccia. Il Suo Campanello Suonò alla Porta di Mia Figlia #creepy #horro",
+    "description": "La nonna diceva: di notte non seguire mai un campanello.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Kat Lag in Mijn Armen. Haar Belletje Rinkelde bij de Deur van Mijn Dochter #creepy #horror",
+    "description": "Oma zei: volg 's nachts nooit een belletje.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Katt Låg i Mina Armar. Hennes Bjällra Ringde vid Min Dotters Dörr #creepy #horror",
+    "description": "Mormor sa: följ aldrig en klocka på natten.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Kotka Była w Moich Ramionach. Jej Dzwonek Zadzwonił Pod Drzwiami Córki #creepy #horror",
+    "description": "Babcia mówiła: nigdy nie idź za dzwonkiem w nocy.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Кошка была у меня на руках. Её колокольчик звякнул у двери дочери #creepy #horror",
+    "description": "Бабушка говорила: ночью не иди на звон колокольчика.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kedim Kucağımdaydı. Çanı Kızımın Kapısında Çaldı #creepy #horror",
+    "description": "Babaanne derdi ki: geceleri asla bir çan sesini takip etme.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "كانت قطتي بين ذراعي. رنّ جرسها عند باب ابنتي #creepy #horror",
+    "description": "قالت جدتي: لا تتبع صوت الجرس ليلاً.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "猫は私の腕の中にいた。その鈴は娘の部屋の前で鳴った #creepy #horror",
+    "description": "祖母は言った。夜に鈴の音を追ってはいけない、と。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "고양이는 내 품에 있었다. 그 방울이 딸의 방문 앞에서 울렸다 #creepy #horror",
+    "description": "할머니는 말했다. 밤에 방울 소리를 따라가지 마라.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "猫在我怀里，它的铃铛却在女儿门口响了 #creepy #horror",
+    "description": "奶奶说过：夜里千万别跟着铃声走。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a bell on the door 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

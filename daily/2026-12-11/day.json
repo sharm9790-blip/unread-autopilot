@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-11",
+ "order": [
+  "follow-bell"
+ ],
+ "schedule": {
+  "follow-bell": "2026-12-11T12:30:00+05:30"
+ },
+ "clips": {
+  "follow-bell": [
+   {
+    "ai": "A dark hallway at night with Pihu's bedroom door slightly ajar, a thin line of amber light under it, a small brass cat bell lying on the floor, teal shadows",
+    "key": true,
+    "motion": "the small bell on the floor trembles and the door opens a few centimetres",
+    "move": "dolly-in",
+    "fallback": "dark hallway door"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan sitting on a sofa in a dim living room, holding Kaali the black cat who purrs in her arms, warm amber lamp",
+    "motion": "Meera strokes Kaali slowly, Kaali's amber eyes slowly turn toward the hallway",
+    "move": "pan-left",
+    "fallback": "woman cat sofa night"
+   },
+   {
+    "ai": "Close-up of Kaali the black cat with a red collar and tiny bell, claws digging into Meera's grey cardigan sleeve, ears flat, teal light",
+    "motion": "Kaali's claws dig in and her ears flatten as she stares at the dark hallway",
+    "move": "dolly-out",
+    "fallback": "black cat eyes dark"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress sitting up in bed hugging her pink rabbit, a tall thin shadowy woman silhouette standing just inside the doorway behind the door, a bell ringing near her hand, teal and amber light",
+    "key": true,
+    "motion": "Pihu slowly turns her face toward the doorway as the tall shadow leans in from behind the door",
+    "move": "rise",
+    "fallback": "dark figure bedroom door"
+   }
+  ]
+ }
+}
