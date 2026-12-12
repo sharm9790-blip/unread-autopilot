@@ -1,0 +1,259 @@
+{
+ "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
+ "format": "found-message",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "knocked"
+ ],
+ "glitch": [
+  "sound",
+  "knocked"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "pihus"
+  },
+  {
+   "type": "heartbeat",
+   "at": "watch"
+  },
+  {
+   "type": "sting",
+   "at": "tonight"
+  },
+  {
+   "type": "sting",
+   "at": "knocked"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "watch-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "tonight-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "sound-0.2"
+  },
+  {
+   "type": "title",
+   "start": "knocked-0.3",
+   "captions": true,
+   "lines": [
+    {
+     "text": "IT SOUNDED",
+     "at": "knocked-0.3",
+     "delay": 0
+    },
+    {
+     "text": "LIKE HER.",
+     "at": "knocked-0.3",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Would you open the door?",
+    "at": "knocked",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "VOICE NOTE",
+   "AT 3:07"
+  ],
+  "sub": "my watch says 2:58"
+ },
+ "question": "Would you open the door?",
+ "kind": "found-message",
+ "hook": {
+  "lines": [
+   "VOICE NOTE",
+   "AT 3:07"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked. #creepy #horror",
+  "playlist": "scary",
+  "description": "Pihu's voice note arrived at 3:07. Meera's watch said 2:58. Pihu whispered: don't open the door.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेटी के वॉइस नोट ने दस्तक से पहले चेताया। अभी तक किसी ने दस्तक नहीं दी थी #creepy #horror",
+    "description": "Pihu का वॉइस नोट 3:07 पर आया। घड़ी में 2:58 थे।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகளின் குரல் செய்தி தட்டலை முன்பே எச்சரித்தது. இன்னும் யாரும் தட்டவில்லை #creepy #horror",
+    "description": "பிஹுவின் குரல் செய்தி 3:07க்கு வந்தது. கடிகாரம் 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురి వాయిస్ నోట్ తట్టడాన్ని ముందే హెచ్చరించింది. ఇంకా ఎవరూ తట్టలేదు #creepy #horror",
+    "description": "పిహు వాయిస్ నోట్ 3:07కి వచ్చింది. గడియారం 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ের ভয়েস নোট কড়া নাড়ার আগেই সতর্ক করল। তখনও কেউ নাড়েনি #creepy #horror",
+    "description": "পিহুর ভয়েস নোট এল ৩:০৭-এ। ঘড়িতে ২:৫৮।\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "लेकीच्या व्हॉइस नोटने ठोठावण्याआधीच इशारा दिला. अजून कोणी ठोठावले नव्हते #creepy #horror",
+    "description": "पिहूची व्हॉइस नोट 3:07 ला आली. घड्याळात 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی کے وائس نوٹ نے دستک سے پہلے خبردار کیا۔ ابھی کسی نے دستک نہیں دی تھی #creepy #horror",
+    "description": "پیہو کا وائس نوٹ 3:07 پر آیا۔ گھڑی میں 2:58 تھے۔\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Binalaan Ako ng Voice Note ng Anak Ko sa Katok. Wala Pang Kumakatok #creepy #horror",
+    "description": "Dumating ang voice note ni Pihu nang 3:07. 2:58 pa lang.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Pesan Suara Putriku Memperingatkan Ketukan. Belum Ada yang Mengetuk #creepy #horror",
+    "description": "Pesan suara Pihu masuk pukul 3:07. Jam menunjukkan 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Mesej Suara Anakku Memberi Amaran Ketukan. Belum Ada Sesiapa Mengetuk #creepy #horror",
+    "description": "Mesej suara Pihu tiba pada 3:07. Jam menunjukkan 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးရဲ့ အသံမက်ဆေ့ချ်က ခေါက်သံကို ကြိုသတိပေးတယ်။ ဘယ်သူမှ မခေါက်သေးဘူး #creepy #horror",
+    "description": "ပီဟူ့အသံမက်ဆေ့ချ် ၃:၀၇ မှာ ရောက်တယ်။ နာရီက ၂:၅၈။\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ข้อความเสียงของลูกสาวเตือนเรื่องเสียงเคาะ แต่ยังไม่มีใครเคาะ #creepy #horror",
+    "description": "ข้อความเสียงของปิหูมาตอน 3:07 นาฬิกาบอก 2:58\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tin Nhắn Thoại Của Con Gái Cảnh Báo Tiếng Gõ Cửa. Chưa Ai Gõ Cả #creepy #horror",
+    "description": "Tin nhắn thoại của Pihu đến lúc 3:07. Đồng hồ chỉ 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "El Audio de Mi Hija Avisó de un Golpe en la Puerta. Nadie Había Llamado #creepy #horror",
+    "description": "El audio de Pihu llegó a las 3:07. El reloj decía 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "O Áudio da Minha Filha Avisou de uma Batida. Ninguém Tinha Batido #creepy #horror",
+    "description": "O áudio de Pihu chegou às 3:07. O relógio marcava 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Vocal de Ma Fille Annonçait un Coup à la Porte. Personne n'Avait Frappé #creepy #horror",
+    "description": "Le vocal de Pihu est arrivé à 3:07. La montre disait 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Die Sprachnachricht Meiner Tochter Warnte vor dem Klopfen. Noch Hatte Niemand Geklopft #creepy #horr",
+    "description": "Pihus Sprachnachricht kam um 3:07. Die Uhr zeigte 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Il Vocale di Mia Figlia Avvisava di un Bussare. Nessuno Aveva Bussato #creepy #horror",
+    "description": "Il vocale di Pihu è arrivato alle 3:07. L'orologio diceva 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Het Spraakbericht van Mijn Dochter Waarschuwde voor een Klop. Niemand Had Geklopt #creepy #horror",
+    "description": "Pihu's spraakbericht kwam om 3:07. Mijn horloge zei 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotters Röstmeddelande Varnade för en Knackning. Ingen Hade Knackat #creepy #horror",
+    "description": "Pihus röstmeddelande kom 3:07. Klockan var 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Wiadomość Głosowa Córki Ostrzegła przed Pukaniem. Nikt Jeszcze Nie Zapukał #creepy #horror",
+    "description": "Wiadomość głosowa Pihu przyszła o 3:07. Zegarek pokazywał 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Голосовое Дочери Предупредило о Стуке. Никто Ещё Не Стучал #creepy #horror",
+    "description": "Голосовое Пихи пришло в 3:07. На часах было 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızımın Sesli Mesajı Kapı Çalınacağını Söyledi. Henüz Kimse Çalmamıştı #creepy #horror",
+    "description": "Pihu'nun sesli mesajı 3:07'de geldi. Saat 2:58'di.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "رسالة ابنتي الصوتية حذّرتني من طرقة. لم يطرق أحد بعد #creepy #horror",
+    "description": "وصلت رسالة بيهو الصوتية عند 3:07. الساعة كانت 2:58.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘のボイスメモがノックを警告した。まだ誰もノックしていない #creepy #horror",
+    "description": "ピフのボイスメモは3:07に届いた。時計は2:58だった。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸의 음성 메시지가 노크를 경고했다. 아직 아무도 두드리지 않았다 #creepy #horror",
+    "description": "피후의 음성 메시지는 3:07에 왔다. 시계는 2:58이었다.\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿的语音警告有人敲门。可还没有人敲门 #creepy #horror",
+    "description": "皮胡的语音3:07到了，手表却显示2:58。\n\nWould you open the door? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

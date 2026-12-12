@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-12",
+ "order": [
+  "early-note"
+ ],
+ "schedule": {
+  "early-note": "2026-12-12T12:30:00+05:30"
+ },
+ "clips": {
+  "early-note": [
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing alone in a dim hospital corridor at night looking at her glowing phone, a voice note waveform on the screen, teal light",
+    "key": true,
+    "motion": "Meera slowly lifts the phone to her ear and her eyes widen",
+    "move": "dolly-in",
+    "fallback": "hospital corridor night"
+   },
+   {
+    "ai": "Close-up of a wristwatch showing 2:58 beside a phone screen showing 3:07, cold fluorescent light, blue scrubs sleeve",
+    "motion": "the watch second hand ticks while the phone screen glows brighter",
+    "move": "dolly-in",
+    "fallback": "wrist watch dark"
+   },
+   {
+    "ai": "A heavy hospital ward double door at night with a small round window, dark corridor, a thin line of amber light under it",
+    "motion": "the lights above flicker once and the door handle trembles slightly",
+    "move": "dolly-out",
+    "fallback": "dark door corridor"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan from behind facing the ward door, a small child-sized shadow visible in the round window of the door, teal and amber light",
+    "key": true,
+    "motion": "the small shadow in the door window slowly leans closer to the glass as Meera steps back",
+    "move": "rise",
+    "fallback": "dark figure door window"
+   }
+  ]
+ }
+}
