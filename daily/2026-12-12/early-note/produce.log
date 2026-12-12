@@ -1,0 +1,69 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-12/early-note --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=39  spoken=23.1s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-12/early-note
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x616cb59496c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x616cb5949340] Error muxing a packet
+[out#0/rawvideo @ 0x616cb5949340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x616cb5949340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x616cb5949340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x616cb5949340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-12/early-note
+done daily/2026-12-12/early-note/short.mp4  24.5s  99 MB
+
+[vost#0:0/rawvideo @ 0x6381d88203c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6381d8925880] Error muxing a packet
+[out#0/rawvideo @ 0x6381d8925880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6381d8925880] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5c9cea36a6c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5c9cea36a340] Error muxing a packet
+[out#0/rawvideo @ 0x5c9cea36a340] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58fc9e8a76c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58fc9e8a7340] Error muxing a packet
+[out#0/rawvideo @ 0x58fc9e8a7340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58fc9e8a7340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c9cea36a340] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56aa38ddf440] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56aa38ddec40] Error muxing a packet
+[out#0/rawvideo @ 0x56aa38ddec40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56aa38ddec40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56aa38ddec40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56aa38ddec40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5c9cea36a340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c9cea36a340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6381d8925880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6381d8925880] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x58fc9e8a7340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x58fc9e8a7340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-12/early-note --publish-at 2026-12-17T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 25%
+uploading 33%
+uploading 42%
+uploading 50%
+uploading 59%
+uploading 67%
+uploading 75%
+uploading 84%
+uploading 92%
+{
+ "id": "bAZVBvuhdmE",
+ "url": "https://youtube.com/shorts/bAZVBvuhdmE",
+ "privacy": "private",
+ "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

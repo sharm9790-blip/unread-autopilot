@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-17",
  "order": [
   "early-note"
  ],
  "schedule": {
-  "early-note": "2026-12-12T12:30:00+05:30"
+  "early-note": "2026-12-17T12:30:00+05:30"
  },
  "clips": {
   "early-note": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure door window"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-12"
 }

@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan standing alone in a dim hospital corridor at night looking at her glowing phone, a voice note waveform on the screen, teal light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "Meera slowly lifts the phone to her ear and her eyes widen",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Close-up of a wristwatch showing 2:58 beside a phone screen showing 3:07, cold fluorescent light, blue scrubs sleeve",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the watch second hand ticks while the phone screen glows brighter",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A heavy hospital ward double door at night with a small round window, dark corridor, a thin line of amber light under it",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the lights above flicker once and the door handle trembles slightly",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan from behind facing the ward door, a small child-sized shadow visible in the round window of the door, teal and amber light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the small shadow in the door window slowly leans closer to the glass as Meera steps back",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}

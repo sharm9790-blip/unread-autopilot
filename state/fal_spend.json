@@ -2009,5 +2009,50 @@
     "at": "06:13"
    }
   ]
+ },
+ "2026-12-12": {
+  "usd": 0.7762,
+  "items": [
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:04"
+   },
+   {
+    "what": "video kling-video 5s",
+    "usd": 0.21,
+    "at": "06:05"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:06"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:06"
+   },
+   {
+    "what": "image fal-ai/flux/schnell",
+    "usd": 0.009,
+    "at": "06:07"
+   },
+   {
+    "what": "video bytedance 6s",
+    "usd": 0.132,
+    "at": "06:07"
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:08"
+   },
+   {
+    "what": "video kling-video 5s",
+    "usd": 0.21,
+    "at": "06:08"
+   }
+  ]
  }
 }
