@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-13",
+ "order": [
+  "lullaby"
+ ],
+ "schedule": {
+  "lullaby": "2026-12-13T12:30:00+05:30"
+ },
+ "clips": {
+  "lullaby": [
+   {
+    "ai": "Kaali the black cat with amber eyes and red collar frozen in a dark hallway, staring at a child's bedroom door with a faint amber glow under it, teal shadows",
+    "key": true,
+    "motion": "Kaali's ears turn toward the door and her fur slowly rises, her bell trembling",
+    "move": "dolly-in",
+    "fallback": "dark hallway door"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan sitting on the sofa at night beside Pihu in a yellow star nightdress holding a pink rabbit, both listening, warm lamp light",
+    "motion": "Meera and Pihu slowly turn their heads toward the hallway",
+    "move": "pan-right",
+    "fallback": "dark living room night"
+   },
+   {
+    "ai": "Close-up of Meera's face in blue light, eyes wide, lips slightly parted as if humming, Pihu small beside her looking up",
+    "motion": "Meera's lips keep moving and her eyes slowly fill with fear",
+    "move": "dolly-in",
+    "fallback": "woman face dark"
+   },
+   {
+    "ai": "A child's bedroom door ajar in a dark hallway, a pink music box glowing on the floor inside, a tall thin shadow behind the door, Meera from behind in the corridor, teal and amber light",
+    "key": true,
+    "motion": "the door opens a few centimetres and the tall shadow behind it leans toward the gap",
+    "move": "rise",
+    "fallback": "dark door shadow"
+   }
+  ]
+ }
+}

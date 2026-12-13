@@ -1,0 +1,258 @@
+{
+ "title": "My Daughter Was Beside Me. A Lullaby Hummed From Her Room.",
+ "format": "local-legend",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "stopped"
+ ],
+ "glitch": [
+  "louder"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "pihus"
+  },
+  {
+   "type": "sting",
+   "at": "humming"
+  },
+  {
+   "type": "sting",
+   "at": "louder"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "realised-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "stopped-0.2"
+  },
+  {
+   "type": "title",
+   "start": "louder-0.3",
+   "captions": true,
+   "lines": [
+    {
+     "text": "\"LOUDER,",
+     "at": "louder-0.3",
+     "delay": 0
+    },
+    {
+     "text": "MAMA.\"",
+     "at": "louder-0.3",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Would you hum along?",
+    "at": "louder",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER HUM BACK",
+   "TO A LULLABY"
+  ],
+  "sub": "dadi's one rule"
+ },
+ "question": "Would you hum along?",
+ "kind": "local-legend",
+ "hook": {
+  "lines": [
+   "NEVER HUM BACK",
+   "TO A LULLABY"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter Was Beside Me. A Lullaby Hummed From Her Room. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi's rule: never hum back to a lullaby. Meera heard one inside Pihu's room. Pihu was beside her.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेटी मेरे पास थी। उसके कमरे से लोरी गूंज रही थी #creepy #horror",
+    "description": "दादी कहती थीं: लोरी के साथ कभी गुनगुनाना मत।\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகள் என் அருகில் இருந்தாள். அவள் அறையிலிருந்து தாலாட்டு கேட்டது #creepy #horror",
+    "description": "பாட்டி சொன்னாள்: தாலாட்டுடன் சேர்ந்து முணுமுணுக்காதே.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురు నా పక్కనే ఉంది. ఆమె గది నుంచి జోల పాట వినిపించింది #creepy #horror",
+    "description": "నానమ్మ చెప్పేది: జోల పాటతో కలిసి హమ్ చేయకు.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ে আমার পাশেই ছিল। ওর ঘর থেকে ঘুমপাড়ানি গান ভেসে এল #creepy #horror",
+    "description": "ঠাকুমা বলতেন: ঘুমপাড়ানি গানের সঙ্গে কখনো গুনগুন করবে না।\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "लेक माझ्या शेजारीच होती. तिच्या खोलीतून अंगाईचा आवाज आला #creepy #horror",
+    "description": "आजी म्हणायची: अंगाईसोबत कधीच गुणगुणू नकोस.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی میرے پاس تھی۔ اس کے کمرے سے لوری گونجی #creepy #horror",
+    "description": "دادی کہتی تھیں: لوری کے ساتھ کبھی گنگنانا مت۔\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Katabi Ko ang Anak Ko. May Humuni ng Oyayi sa Kuwarto Niya #creepy #horror",
+    "description": "Sabi ni Lola: huwag kang sasabay sa oyayi.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Putriku di Sampingku. Lagu Pengantar Tidur Terdengar dari Kamarnya #creepy #horror",
+    "description": "Kata Nenek: jangan pernah ikut bersenandung pada lagu nina bobo.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anakku di Sebelahku. Lagu Dodoi Berbunyi dari Biliknya #creepy #horror",
+    "description": "Kata Nenek: jangan sekali-kali menyanyi bersama lagu dodoi.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးက ကျွန်မဘေးမှာ။ သူ့အခန်းထဲက သီချင်းသံ ထွက်လာတယ် #creepy #horror",
+    "description": "အဖွားပြောတယ်: ကလေးအိပ်ရာသီချင်းနဲ့ အတူ မညည်းနဲ့။\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาวอยู่ข้างฉัน แต่เพลงกล่อมนอนดังจากห้องเธอ #creepy #horror",
+    "description": "คุณยายบอกว่า อย่าฮัมตามเพลงกล่อมนอนเด็ดขาด\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Con Gái Ở Ngay Cạnh Tôi. Tiếng Ru Vang Lên Từ Phòng Con #creepy #horror",
+    "description": "Bà dặn: đừng bao giờ ngân nga theo bài ru.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Hija Estaba a Mi Lado. Una Nana Sonó en Su Cuarto #creepy #horror",
+    "description": "La abuela decía: nunca tararees con una nana.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Filha Estava Ao Meu Lado. Uma Canção de Ninar Tocou no Quarto Dela #creepy #horror",
+    "description": "A avó dizia: nunca cantarole junto com uma canção de ninar.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Fille Était à Côté de Moi. Une Berceuse Venait de Sa Chambre #creepy #horror",
+    "description": "Grand-mère disait: ne fredonne jamais avec une berceuse.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Tochter Saß Neben Mir. Aus Ihrem Zimmer Kam ein Schlaflied #creepy #horror",
+    "description": "Oma sagte: Summe niemals bei einem Schlaflied mit.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Figlia Era Accanto a Me. Una Ninna Nanna Veniva dalla Sua Stanza #creepy #horror",
+    "description": "La nonna diceva: non canticchiare mai con una ninna nanna.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Dochter Zat Naast Me. Uit Haar Kamer Klonk een Slaapliedje #creepy #horror",
+    "description": "Oma zei: zoem nooit mee met een slaapliedje.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotter Satt Bredvid Mig. En Vaggvisa Hördes från Hennes Rum #creepy #horror",
+    "description": "Farmor sa: nynna aldrig med i en vaggvisa.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Córka Była Obok Mnie. Z Jej Pokoju Dobiegała Kołysanka #creepy #horror",
+    "description": "Babcia mówiła: nigdy nie nuć razem z kołysanką.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Дочь Была Рядом со Мной. Из Её Комнаты Звучала Колыбельная #creepy #horror",
+    "description": "Бабушка говорила: никогда не подпевай колыбельной.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızım Yanımdaydı. Odasından Bir Ninni Geldi #creepy #horror",
+    "description": "Babaanne derdi: ninniye asla eşlik etme.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "ابنتي كانت بجانبي. وهدهدة تصدح من غرفتها #creepy #horror",
+    "description": "كانت الجدة تقول: لا تدندن أبدًا مع الهدهدة.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘は隣にいた。なのに娘の部屋から子守唄が聞こえた #creepy #horror",
+    "description": "祖母は言った。子守唄に合わせて決してハミングしてはいけない。\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸은 내 옆에 있었다. 딸의 방에서 자장가가 들렸다 #creepy #horror",
+    "description": "할머니는 말했다. 자장가를 절대 따라 흥얼거리지 말라고.\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿就在我身边。她的房间里却传来摇篮曲 #creepy #horror",
+    "description": "奶奶说过：永远不要跟着摇篮曲哼唱。\n\nWould you hum along? Tell me in the comments 👇\n📤 Send this to the friend who hums when they're scared 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
