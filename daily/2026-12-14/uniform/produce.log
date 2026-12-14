@@ -1,0 +1,68 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-14/uniform --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=37  spoken=26.1s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-14/uniform
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x6482984796c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x648298479340] Error muxing a packet
+[out#0/rawvideo @ 0x648298479340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x648298479340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x648298479340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x648298479340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-14/uniform
+done daily/2026-12-14/uniform/short.mp4  25.7s  89 MB
+
+[vost#0:0/rawvideo @ 0x6076198d96c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6076198d9340] Error muxing a packet
+[out#0/rawvideo @ 0x6076198d9340] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5dbee47f7380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5dbee4903140] Error muxing a packet
+[out#0/rawvideo @ 0x5dbee4903140] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6076198d9340] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5ce250df16c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ce250df1340] Error muxing a packet
+[out#0/rawvideo @ 0x5ce250df1340] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56a716b46200] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56a716b45a00] Error muxing a packet
+[out#0/rawvideo @ 0x56a716b45a00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56a716b45a00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ce250df1340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5dbee4903140] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56a716b45a00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56a716b45a00] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6076198d9340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6076198d9340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5ce250df1340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ce250df1340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5dbee4903140] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5dbee4903140] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-14/uniform --publish-at 2026-12-19T12:30:00+05:30
+uploading 9%
+uploading 18%
+uploading 28%
+uploading 37%
+uploading 46%
+uploading 56%
+uploading 65%
+uploading 75%
+uploading 84%
+uploading 93%
+{
+ "id": "EZMoI9agHME",
+ "url": "https://youtube.com/shorts/EZMoI9agHME",
+ "privacy": "private",
+ "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

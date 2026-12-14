@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-19",
  "order": [
   "uniform"
  ],
  "schedule": {
-  "uniform": "2026-12-14T12:30:00+05:30"
+  "uniform": "2026-12-19T12:30:00+05:30"
  },
  "clips": {
   "uniform": [
@@ -35,5 +35,6 @@
     "fallback": "child bedroom night"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-14"
 }

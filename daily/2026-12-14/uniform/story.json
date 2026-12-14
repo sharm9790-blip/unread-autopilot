@@ -1,7 +1,7 @@
 {
  "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
  "format": "rules",
- "speed": 1.0,
+ "speed": 1.15,
  "tail": 3.0,
  "transitions": "fade",
  "shake": [
