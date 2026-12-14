@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-13 21:55 IST",
- "median_views": 36,
- "n": 30,
+ "updated": "2026-12-14 23:21 IST",
+ "median_views": 34,
+ "n": 28,
  "top": [
   {
    "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
    "views": 1028,
-   "x_median": 28.6,
+   "x_median": 30.2,
    "published": "2026-12-04 18:00"
   },
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
    "views": 953,
-   "x_median": 26.5,
+   "x_median": 28.0,
    "published": "2026-12-08 19:30"
   },
   {
    "title": "My Sister Is Knocking to Come In. Her Funeral Was Today.",
    "views": 770,
-   "x_median": 21.4,
+   "x_median": 22.6,
    "published": "2026-12-01 12:30"
   },
   {
    "title": "Voice Note · Pt 2: Mom's Real Voice Said: Don't Look Beside You",
-   "views": 735,
-   "x_median": 20.4,
+   "views": 736,
+   "x_median": 21.6,
    "published": "2026-12-01 19:30"
   },
   {
    "title": "Second Baby · Pt 2: Both Wristbands Said Baby A. 'Mama, Choose.'",
    "views": 627,
-   "x_median": 17.4,
+   "x_median": 18.4,
    "published": "2026-12-02 19:30"
   },
   {
-   "title": "My Son Made a Bed for His Imaginary Friend. It Was Slept In.",
-   "views": 562,
-   "x_median": 15.6,
-   "published": "2026-11-30 12:30"
+   "title": "Papa's Scooter Is Outside Our Gate. Papa Is Asleep on the Sofa.",
+   "views": 453,
+   "x_median": 13.3,
+   "published": "2026-12-02 12:30"
   }
  ],
  "bottom": [
@@ -60,12 +60,6 @@
    "published": "2026-12-09 12:30"
   },
   {
-   "title": "Fourth Chair · Pt 1: My Son Counts Four at Dinner. We're Three",
-   "views": 4,
-   "x_median": 0.1,
-   "published": "2026-11-30 18:00"
-  },
-  {
    "title": "My Daughter's Toy Phone Rang. The Caller Was Me.",
    "views": 4,
    "x_median": 0.1,
@@ -76,6 +70,12 @@
    "views": 5,
    "x_median": 0.1,
    "published": "2026-12-06 18:00"
+  },
+  {
+   "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away.",
+   "views": 6,
+   "x_median": 0.2,
+   "published": "2026-12-10 12:30"
   }
  ]
 }
