@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-14",
+ "order": [
+  "uniform"
+ ],
+ "schedule": {
+  "uniform": "2026-12-14T12:30:00+05:30"
+ },
+ "clips": {
+  "uniform": [
+   {
+    "ai": "A small school uniform shirt hanging on a balcony clothesline at dusk, Kaali the black cat with amber eyes and red collar hissing at it from the doorway, teal and amber light",
+    "key": true,
+    "motion": "the uniform sleeves sway though there is no wind and Kaali's fur rises",
+    "move": "dolly-in",
+    "fallback": "clothesline balcony dusk"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing in a dark living room, looking toward a balcony door, warm lamp behind her",
+    "motion": "Meera slowly turns toward the balcony door",
+    "move": "pan-right",
+    "fallback": "dark living room night"
+   },
+   {
+    "ai": "The shape of a small school uniform standing upright on a dark balcony, hollow and shadowy, no face, moonlight",
+    "motion": "the uniform's arms rise and wave slowly",
+    "move": "rise",
+    "fallback": "dark balcony night"
+   },
+   {
+    "ai": "Pihu in a yellow star nightdress half asleep in bed holding her pink rabbit, raising one small hand toward a dark window, cool blue light",
+    "key": true,
+    "motion": "Pihu's small hand lifts and waves slowly toward the window",
+    "move": "dolly-in",
+    "fallback": "child bedroom night"
+   }
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
+ "format": "rules",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "standing"
+ ],
+ "glitch": [
+  "waved"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "kaali"
+  },
+  {
+   "type": "sting",
+   "at": "standing"
+  },
+  {
+   "type": "sting",
+   "at": "waved"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "standing-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "pihu-0.2"
+  },
+  {
+   "type": "title",
+   "start": "pihu-0.3",
+   "captions": true,
+   "lines": [
+    {
+     "text": "PIHU",
+     "at": "pihu-0.3",
+     "delay": 0
+    },
+    {
+     "text": "WAVED",
+     "at": "pihu-0.3",
+     "delay": 0.5
+    },
+    {
+     "text": "BACK.",
+     "at": "pihu-0.3",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you wave back?",
+    "at": "pihu",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "CLOTHES OUTSIDE",
+   "AFTER SUNSET"
+  ],
+  "sub": "dadi's one rule"
+ },
+ "question": "Would you wave back?",
+ "kind": "rules",
+ "hook": {
+  "lines": [
+   "CLOTHES OUTSIDE",
+   "AFTER SUNSET"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi's rule: never leave clothes outside after sunset. Meera forgot Pihu's uniform. Kaali hissed at the balcony.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "शाम के बाद बेटी की यूनिफ़ॉर्म बाहर रह गई। उसने बेटी को हाथ हिलाया #creepy #horror",
+    "description": "दादी कहती थीं: सूरज ढलने के बाद कपड़े बाहर मत छोड़ना।\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகளின் சீருடை மாலைக்குப் பின் வெளியே இருந்தது. அது அவளைப் பார்த்து கை அசைத்தது #creepy #horror",
+    "description": "பாட்டி சொன்னாள்: சூரியன் மறைந்தபின் துணிகளை வெளியே விடாதே.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురి యూనిఫాం సాయంత్రం బయటే ఉండిపోయింది. అది ఆమెకు చేయి ఊపింది #creepy #horror",
+    "description": "నానమ్మ చెప్పేది: సూర్యాస్తమయం తర్వాత బట్టలు బయట ఉంచకు.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ের ইউনিফর্ম সন্ধ্যার পরও বাইরে ছিল। সেটা ওর দিকে হাত নাড়ল #creepy #horror",
+    "description": "ঠাকুমা বলতেন: সন্ধ্যার পর কাপড় বাইরে রাখবে না।\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "लेकीचा गणवेश संध्याकाळनंतर बाहेर राहिला. त्याने तिला हात हलवला #creepy #horror",
+    "description": "आजी म्हणायची: सूर्यास्तानंतर कपडे बाहेर ठेवू नकोस.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی کی یونیفارم شام کے بعد باہر رہ گئی۔ اس نے بیٹی کو ہاتھ ہلایا #creepy #horror",
+    "description": "دادی کہتی تھیں: غروب کے بعد کپڑے باہر مت چھوڑنا۔\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Naiwan sa Labas ang Uniporme ng Anak Ko Paglubog ng Araw. Kumaway Ito sa Kanya #creepy #horror",
+    "description": "Sabi ni Lola: huwag mag-iwan ng damit sa labas pagkatapos lumubog ang araw.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Seragam Putriku Tertinggal di Luar Saat Senja. Seragam Itu Melambai padanya #creepy #horror",
+    "description": "Kata Nenek: jangan tinggalkan pakaian di luar setelah matahari terbenam.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Uniform Anakku Tertinggal di Luar Waktu Senja. Ia Melambai Kepadanya #creepy #horror",
+    "description": "Kata Nenek: jangan tinggalkan pakaian di luar selepas matahari terbenam.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးရဲ့ကျောင်းဝတ်စုံ နေဝင်ချိန်မှာ အပြင်ကျန်ခဲ့တယ်။ သူ့ကို လက်ပြတယ် #creepy #horror",
+    "description": "အဖွားပြောတယ်: နေဝင်ပြီးရင် အဝတ်တွေ အပြင်မထားနဲ့။\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลืมชุดนักเรียนลูกไว้นอกบ้านตอนค่ำ มันโบกมือให้ลูก #creepy #horror",
+    "description": "คุณยายบอกว่า อย่าทิ้งเสื้อผ้าไว้นอกบ้านหลังพระอาทิตย์ตก\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tôi Quên Đồng Phục Của Con Ngoài Trời Lúc Hoàng Hôn. Nó Vẫy Tay Với Con #creepy #horror",
+    "description": "Bà dặn: đừng để quần áo bên ngoài sau khi mặt trời lặn.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Olvidé el Uniforme de Mi Hija Afuera al Atardecer. Le Hizo Señas #creepy #horror",
+    "description": "La abuela decía: nunca dejes ropa afuera después del atardecer.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Esqueci o Uniforme da Minha Filha Lá Fora ao Pôr do Sol. Ele Acenou Para Ela #creepy #horror",
+    "description": "A avó dizia: nunca deixe roupas do lado de fora depois do pôr do sol.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "J'ai Oublié l'Uniforme de Ma Fille Dehors au Coucher du Soleil. Il Lui a Fait Signe #creepy #horror",
+    "description": "Grand-mère disait: ne laisse jamais de linge dehors après le coucher du soleil.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Ich Ließ die Uniform Meiner Tochter nach Sonnenuntergang Draußen. Sie Winkte Ihr #creepy #horror",
+    "description": "Oma sagte: Lass nach Sonnenuntergang niemals Wäsche draußen.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Ho Dimenticato la Divisa di Mia Figlia Fuori al Tramonto. Le Ha Fatto Cenno #creepy #horror",
+    "description": "La nonna diceva: non lasciare mai i vestiti fuori dopo il tramonto.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Ik Liet het Uniform van Mijn Dochter Buiten Hangen na Zonsondergang. Het Zwaaide #creepy #horror",
+    "description": "Oma zei: laat na zonsondergang nooit kleren buiten hangen.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Jag Glömde Min Dotters Uniform Ute vid Solnedgången. Den Vinkade till Henne #creepy #horror",
+    "description": "Farmor sa: lämna aldrig kläder ute efter solnedgången.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Zostawiłam Mundurek Córki na Dworze po Zachodzie Słońca. Pomachał do Niej #creepy #horror",
+    "description": "Babcia mówiła: nigdy nie zostawiaj ubrań na dworze po zachodzie słońca.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Я Забыла Форму Дочери на Улице на Закате. Она Помахала Ей #creepy #horror",
+    "description": "Бабушка говорила: никогда не оставляй одежду на улице после заката.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızımın Üniformasını Gün Batımında Dışarıda Unuttum. Ona El Salladı #creepy #horror",
+    "description": "Babaanne derdi: gün battıktan sonra çamaşırı asla dışarıda bırakma.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "نسيت زي ابنتي في الخارج عند الغروب. لوّح لها #creepy #horror",
+    "description": "كانت الجدة تقول: لا تترك الملابس في الخارج بعد الغروب.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "日没後に娘の制服を外に出しっぱなしにした。制服は娘に手を振った #creepy #horror",
+    "description": "祖母は言った。日が沈んだら洗濯物を外に出してはいけない。\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "해 질 녘 딸의 교복을 밖에 두었다. 교복이 딸에게 손을 흔들었다 #creepy #horror",
+    "description": "할머니는 말했다. 해가 진 뒤엔 빨래를 밖에 두지 말라고.\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "日落后我把女儿的校服忘在外面。它向她招手 #creepy #horror",
+    "description": "奶奶说过：日落后永远不要把衣服留在外面。\n\nWould you wave back? Tell me in the comments 👇\n📤 Send this to the friend who still hangs clothes out at night 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
