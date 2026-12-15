@@ -1,10 +1,10 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "order": [
   "shadow"
  ],
  "schedule": {
-  "shadow": "2026-12-15T12:30:00+05:30"
+  "shadow": "2026-12-20T12:30:00+05:30"
  },
  "clips": {
   "shadow": [
@@ -35,5 +35,6 @@
     "fallback": "light switch dark"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-15"
 }

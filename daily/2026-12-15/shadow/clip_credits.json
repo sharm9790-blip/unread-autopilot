@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Kaali the black cat with amber eyes and red collar arched and hissing at a long shadow stretching across a dark bedroom wall, teal and amber light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "Kaali's fur rises and she slowly backs away, her bell trembling",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan standing in a dark hallway doorway, watching Pihu in a yellow star nightdress standing still holding a pink rabbit, hallway lamp behind",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Meera slowly lifts a hand to her mouth",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "A child's long shadow on a bedroom floor and wall, separate from the small girl standing still beside it, moonlight, no face",
+  "model": "fal-ai/flux/schnell",
+  "usd": 0.141,
+  "motion": "the shadow slowly slides forward across the floor while the girl stays still",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera's feet in the dark with a thin child-shaped shadow reaching her, her hand on a light switch on the wall, cool blue light",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the shadow stretches up the wall toward Meera's hand on the light switch",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}

@@ -1,0 +1,66 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-15/shadow --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=34  spoken=19.1s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-15/shadow
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x59dd3d0986c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x59dd3d098340] Error muxing a packet
+[out#0/rawvideo @ 0x59dd3d098340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x59dd3d098340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x59dd3d098340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x59dd3d098340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-15/shadow
+done daily/2026-12-15/shadow/short.mp4  22.1s  69 MB
+
+[vost#0:0/rawvideo @ 0x5c82fd2dd6c0] [vost#0:0/rawvideo @ 0x5cda125a6480] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5cda125a6380] [out#0/rawvideo @ 0x5c82fd2dd340] Error muxing a packet
+Error muxing a packet
+[out#0/rawvideo @ 0x5cda125a6380] [out#0/rawvideo @ 0x5c82fd2dd340] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5f8d6709c540] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f8d6709c1c0] Error muxing a packet
+[out#0/rawvideo @ 0x5f8d6709c1c0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x617867772380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x617867806480] Error muxing a packet
+[out#0/rawvideo @ 0x617867806480] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x617867806480] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f8d6709c1c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c82fd2dd340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5cda125a6380] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f8d6709c1c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f8d6709c1c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5c82fd2dd340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5c82fd2dd340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5cda125a6380] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5cda125a6380] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x617867806480] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x617867806480] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-15/shadow --publish-at 2026-12-20T12:30:00+05:30
+uploading 12%
+uploading 24%
+uploading 36%
+uploading 48%
+uploading 60%
+uploading 72%
+uploading 85%
+uploading 97%
+{
+ "id": "gJ8817LQmfk",
+ "url": "https://youtube.com/shorts/gJ8817LQmfk",
+ "privacy": "private",
+ "title": "My Cat Hissed at My Daughter's Shadow. It Kept Walking. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
