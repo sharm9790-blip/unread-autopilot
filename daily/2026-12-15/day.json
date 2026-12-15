@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "order": [
+  "shadow"
+ ],
+ "schedule": {
+  "shadow": "2026-12-15T12:30:00+05:30"
+ },
+ "clips": {
+  "shadow": [
+   {
+    "ai": "Kaali the black cat with amber eyes and red collar arched and hissing at a long shadow stretching across a dark bedroom wall, teal and amber light",
+    "key": true,
+    "motion": "Kaali's fur rises and she slowly backs away, her bell trembling",
+    "move": "dolly-in",
+    "fallback": "black cat dark"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing in a dark hallway doorway, watching Pihu in a yellow star nightdress standing still holding a pink rabbit, hallway lamp behind",
+    "motion": "Meera slowly lifts a hand to her mouth",
+    "move": "pan-right",
+    "fallback": "dark hallway night"
+   },
+   {
+    "ai": "A child's long shadow on a bedroom floor and wall, separate from the small girl standing still beside it, moonlight, no face",
+    "motion": "the shadow slowly slides forward across the floor while the girl stays still",
+    "move": "pan-left",
+    "fallback": "shadow floor night"
+   },
+   {
+    "ai": "Meera's feet in the dark with a thin child-shaped shadow reaching her, her hand on a light switch on the wall, cool blue light",
+    "key": true,
+    "motion": "the shadow stretches up the wall toward Meera's hand on the light switch",
+    "move": "rise",
+    "fallback": "light switch dark"
+   }
+  ]
+ }
+}
