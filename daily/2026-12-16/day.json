@@ -1,10 +1,10 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-21",
  "order": [
   "two-stairs"
  ],
  "schedule": {
-  "two-stairs": "2026-12-16T12:30:00+05:30"
+  "two-stairs": "2026-12-21T12:30:00+05:30"
  },
  "clips": {
   "two-stairs": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure stairs"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-16"
 }

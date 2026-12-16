@@ -1,0 +1,65 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-16/two-stairs --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=37  spoken=18.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-16/two-stairs
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x600adf4336c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x600adf433340] Error muxing a packet
+[out#0/rawvideo @ 0x600adf433340] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x600adf433340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x600adf433340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x600adf433340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-16/two-stairs
+done daily/2026-12-16/two-stairs/short.mp4  21.4s  63 MB
+
+[vost#0:0/rawvideo @ 0x5f3ce6b526c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f3ce6b52340] Error muxing a packet
+[out#0/rawvideo @ 0x5f3ce6b52340] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5852bcb6b1c0] [vost#0:0/rawvideo @ 0x57e014a996c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x57e014a99340] Error muxing a packet
+[out#0/rawvideo @ 0x5f3ce6b52340] [out#0/rawvideo @ 0x57e014a99340] Terminating thread with return code -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a09b7efb340] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a09b7efab40] Error muxing a packet
+[out#0/rawvideo @ 0x5a09b7efab40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x57e014a99340] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a09b7efab40] Terminating thread with return code -32 (Broken pipe)
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5852bcc10140] Error muxing a packet
+[out#0/rawvideo @ 0x5852bcc10140] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5852bcc10140] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5852bcc10140] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5852bcc10140] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x57e014a99340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x57e014a99340] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5a09b7efab40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5a09b7efab40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5f3ce6b52340] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f3ce6b52340] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-16/two-stairs --publish-at 2026-12-21T12:30:00+05:30
+uploading 13%
+uploading 26%
+uploading 40%
+uploading 53%
+uploading 66%
+uploading 80%
+uploading 93%
+{
+ "id": "RqsYUVsHSD0",
+ "url": "https://youtube.com/shorts/RqsYUVsHSD0",
+ "privacy": "private",
+ "title": "Two Daughters Called Me From the Stairs. I Have One. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

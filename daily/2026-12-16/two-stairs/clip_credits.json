@@ -1,0 +1,34 @@
+{
+ "clip.mp4": {
+  "kind": "ai-video",
+  "prompt": "Two identical little girls in yellow star nightdresses standing side by side on a dark staircase landing, faces in shadow, one holding a pink rabbit, teal and amber light",
+  "model": "fal-ai/flux-2",
+  "usd": 0.246,
+  "motion": "both girls slowly lift a hand and wave at the camera at the same moment",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ },
+ "clip2.mp4": {
+  "kind": "ai-video",
+  "prompt": "Meera in blue scrubs and grey cardigan at the bottom of a dark staircase, looking up, hand on the railing, listening",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Meera slowly tilts her head to listen",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip3.mp4": {
+  "kind": "ai-video",
+  "prompt": "Kaali the black cat with amber eyes, red collar and tiny bell sitting on a stair step beside the left little girl's feet, looking up calmly",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.1691,
+  "motion": "Kaali's tail curls slowly and her bell sways",
+  "video_model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video"
+ },
+ "clip4.mp4": {
+  "kind": "ai-video",
+  "prompt": "The right little girl in a yellow star nightdress on the dark stairs, face in shadow, leaning down toward Meera, a faint cold glow around her",
+  "model": "fal-ai/flux-2/edit",
+  "usd": 0.2471,
+  "motion": "the girl slowly leans forward and her head tilts to one side",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video"
+ }
+}
