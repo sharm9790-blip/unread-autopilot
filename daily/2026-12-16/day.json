@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-16",
+ "order": [
+  "two-stairs"
+ ],
+ "schedule": {
+  "two-stairs": "2026-12-16T12:30:00+05:30"
+ },
+ "clips": {
+  "two-stairs": [
+   {
+    "ai": "Two identical little girls in yellow star nightdresses standing side by side on a dark staircase landing, faces in shadow, one holding a pink rabbit, teal and amber light",
+    "key": true,
+    "motion": "both girls slowly lift a hand and wave at the camera at the same moment",
+    "move": "dolly-in",
+    "fallback": "dark staircase night"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan at the bottom of a dark staircase, looking up, hand on the railing, listening",
+    "motion": "Meera slowly tilts her head to listen",
+    "move": "pan-right",
+    "fallback": "dark stairs night"
+   },
+   {
+    "ai": "Kaali the black cat with amber eyes, red collar and tiny bell sitting on a stair step beside the left little girl's feet, looking up calmly",
+    "motion": "Kaali's tail curls slowly and her bell sways",
+    "move": "pan-left",
+    "fallback": "black cat stairs"
+   },
+   {
+    "ai": "The right little girl in a yellow star nightdress on the dark stairs, face in shadow, leaning down toward Meera, a faint cold glow around her",
+    "key": true,
+    "motion": "the girl slowly leans forward and her head tilts to one side",
+    "move": "rise",
+    "fallback": "dark figure stairs"
+   }
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "title": "Two Daughters Called Me From the Stairs. I Have One.",
+ "format": "pick-one",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "rang"
+ ],
+ "glitch": [
+  "dead"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "two"
+  },
+  {
+   "type": "heartbeat",
+   "at": "meera"
+  },
+  {
+   "type": "sting",
+   "at": "rang"
+  },
+  {
+   "type": "sting",
+   "at": "dead"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "rang-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.2"
+  },
+  {
+   "type": "title",
+   "start": "dead-0.2",
+   "captions": true,
+   "lines": [
+    {
+     "text": "KAALI DIED",
+     "at": "dead-0.2",
+     "delay": 0
+    },
+    {
+     "text": "YESTERDAY.",
+     "at": "dead-0.2",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Which Pihu would you pick?",
+    "at": "yesterday",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "TWO PIHUS ON",
+   "THE STAIRS"
+  ],
+  "sub": "only one is her daughter"
+ },
+ "question": "Left Pihu or right Pihu?",
+ "kind": "pick-one",
+ "hook": {
+  "lines": [
+   "TWO PIHUS ON",
+   "THE STAIRS"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Two Daughters Called Me From the Stairs. I Have One. #creepy #horror",
+  "playlist": "scary",
+  "description": "Two Pihus called Mama from the stairs. Kaali's bell rang beside the left one. The right one knew too much.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "सीढ़ियों से दो बेटियों ने पुकारा। मेरी एक ही है #creepy #horror",
+    "description": "दो पिहू ने सीढ़ियों से मम्मा पुकारा।\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "படிக்கட்டிலிருந்து இரண்டு மகள்கள் அழைத்தனர். எனக்கு ஒருத்திதான் #creepy #horror",
+    "description": "இரண்டு பிஹு படிக்கட்டிலிருந்து அம்மா என்றனர்.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "మెట్ల నుంచి ఇద్దరు కూతుళ్లు పిలిచారు. నాకు ఒక్కరే #creepy #horror",
+    "description": "ఇద్దరు పిహులు మెట్ల నుంచి అమ్మా అని పిలిచారు.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "সিঁড়ি থেকে দুই মেয়ে ডাকল। আমার একটাই #creepy #horror",
+    "description": "দুই পিহু সিঁড়ি থেকে মা বলে ডাকল।\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "जिन्यावरून दोन मुलींनी हाक मारली. मला एकच आहे #creepy #horror",
+    "description": "दोन पिहूंनी जिन्यावरून मम्मा म्हटले.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "سیڑھیوں سے دو بیٹیوں نے پکارا۔ میری ایک ہی ہے #creepy #horror",
+    "description": "دو پیہو نے سیڑھیوں سے ماما پکارا۔\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Dalawang Anak ang Tumawag Mula sa Hagdan. Isa Lang ang Anak Ko #creepy #horror",
+    "description": "Dalawang Pihu ang tumawag ng Mama mula sa hagdan.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Dua Putri Memanggil dari Tangga. Putriku Hanya Satu #creepy #horror",
+    "description": "Dua Pihu memanggil Mama dari tangga.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Dua Anak Memanggil dari Tangga. Anak Saya Hanya Satu #creepy #horror",
+    "description": "Dua Pihu memanggil Mama dari tangga.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "လှေကားက သမီးနှစ်ယောက်ခေါ်တယ်။ ကျွန်မမှာ တစ်ယောက်ပဲရှိတယ် #creepy #horror",
+    "description": "ပီဟူနှစ်ယောက်က လှေကားကနေ မားမားလို့ခေါ်တယ်။\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาวสองคนเรียกจากบันได ฉันมีลูกคนเดียว #creepy #horror",
+    "description": "พิหูสองคนเรียกแม่จากบันได\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Hai Đứa Con Gái Gọi Từ Cầu Thang. Tôi Chỉ Có Một #creepy #horror",
+    "description": "Hai Pihu gọi mẹ từ cầu thang.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Dos Hijas Me Llamaron Desde la Escalera. Solo Tengo Una #creepy #horror",
+    "description": "Dos Pihu llamaron mamá desde la escalera.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Duas Filhas Me Chamaram da Escada. Só Tenho Uma #creepy #horror",
+    "description": "Duas Pihu chamaram mamãe da escada.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Deux Filles m'ont Appelée dans l'Escalier. Je n'en ai Qu'une #creepy #horror",
+    "description": "Deux Pihu ont appelé maman dans l'escalier.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Zwei Töchter Riefen von der Treppe. Ich Habe Nur Eine #creepy #horror",
+    "description": "Zwei Pihu riefen Mama von der Treppe.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Due Figlie Mi Hanno Chiamata dalle Scale. Ne Ho Una Sola #creepy #horror",
+    "description": "Due Pihu hanno chiamato mamma dalle scale.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Twee Dochters Riepen vanaf de Trap. Ik Heb Er Maar Eén #creepy #horror",
+    "description": "Twee Pihu's riepen mama vanaf de trap.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Två Döttrar Ropade från Trappan. Jag Har Bara En #creepy #horror",
+    "description": "Två Pihu ropade mamma från trappan.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Dwie Córki Zawołały ze Schodów. Mam Tylko Jedną #creepy #horror",
+    "description": "Dwie Pihu zawołały mamo ze schodów.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Две Дочери Позвали с Лестницы. У Меня Одна #creepy #horror",
+    "description": "Две Пихи позвали маму с лестницы.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "İki Kızım Merdivenden Seslendi. Bir Kızım Var #creepy #horror",
+    "description": "İki Pihu merdivenden anne diye seslendi.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "ابنتان ناديتاني من الدرج. لدي واحدة فقط #creepy #horror",
+    "description": "اثنتان من بيهو نادتا ماما من الدرج.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "階段から娘が二人呼んだ。私には一人しかいない #creepy #horror",
+    "description": "二人のピフが階段からママと呼んだ。\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "계단에서 딸 둘이 불렀다. 내 딸은 하나뿐이다 #creepy #horror",
+    "description": "피후 둘이 계단에서 엄마를 불렀다.\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "两个女儿在楼梯上叫我。我只有一个 #creepy #horror",
+    "description": "两个皮胡在楼梯上喊妈妈。\n\nLeft Pihu or right Pihu? Tell me in the comments 👇\n📤 Send this to the friend who never goes up the stairs first 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
