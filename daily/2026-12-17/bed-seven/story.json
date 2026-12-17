@@ -1,0 +1,263 @@
+{
+ "title": "The Old Woman in Bed 7 Said My Daughter's Name. I Never Told Her.",
+ "format": "local-legend",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "smiled"
+ ],
+ "glitch": [
+  "hummed"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "old"
+  },
+  {
+   "type": "heartbeat",
+   "at": "never"
+  },
+  {
+   "type": "sting",
+   "at": "smiled"
+  },
+  {
+   "type": "sting",
+   "at": "hummed"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "never-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "smiled-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "hummed-0.2"
+  },
+  {
+   "type": "title",
+   "start": "lullaby-0.2",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE KNEW",
+     "at": "lullaby-0.2",
+     "delay": 0
+    },
+    {
+     "text": "PIHU'S",
+     "at": "lullaby-0.2",
+     "delay": 0.5
+    },
+    {
+     "text": "SONG.",
+     "at": "lullaby-0.2",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you stay on shift?",
+    "at": "lullaby",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "BED 7 ASKED",
+   "FOR PIHU"
+  ],
+  "sub": "Meera never said her name"
+ },
+ "question": "Stay on shift or run home?",
+ "kind": "local-legend",
+ "hook": {
+  "lines": [
+   "BED 7 ASKED",
+   "FOR PIHU"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "The Old Woman in Bed 7 Said My Daughter's Name. I Never Told Her. #creepy #horror",
+  "playlist": "scary",
+  "description": "The old woman in Bed 7 asked for Pihu. Meera never told her that name. Then she hummed Pihu's bedtime song.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेड 7 की बुढ़िया ने पिहू का नाम लिया। मैंने बताया नहीं था #creepy #horror",
+    "description": "बेड 7 की बुढ़िया ने पिहू को पुकारा।\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "படுக்கை 7 பாட்டி பிஹுவின் பெயரைச் சொன்னாள். நான் சொல்லவே இல்லை #creepy #horror",
+    "description": "படுக்கை 7 பாட்டி பிஹுவைக் கேட்டாள்.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "బెడ్ 7 ముసలావిడ పిహు పేరు చెప్పింది. నేను చెప్పలేదు #creepy #horror",
+    "description": "బెడ్ 7 ముసలావిడ పిహును అడిగింది.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বেড ৭-এর বুড়ি পিহুর নাম বলল। আমি বলিনি #creepy #horror",
+    "description": "বেড ৭-এর বুড়ি পিহুকে ডাকল।\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "बेड ७ वरच्या आजीने पिहूचे नाव घेतले. मी सांगितले नव्हते #creepy #horror",
+    "description": "बेड ७ वरच्या आजीने पिहूला हाक मारली.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیڈ 7 کی بڑھیا نے پیہو کا نام لیا۔ میں نے بتایا نہیں تھا #creepy #horror",
+    "description": "بیڈ 7 کی بڑھیا نے پیہو کو پکارا۔\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Binanggit ng Matanda sa Bed 7 ang Pangalan ni Pihu. Hindi Ko Sinabi #creepy #horror",
+    "description": "Hinanap ng matanda sa Bed 7 si Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Nenek di Bed 7 Menyebut Nama Pihu. Aku Tak Pernah Bilang #creepy #horror",
+    "description": "Nenek di Bed 7 menanyakan Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Nenek di Bed 7 Sebut Nama Pihu. Saya Tak Pernah Beritahu #creepy #horror",
+    "description": "Nenek di Bed 7 bertanya tentang Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကုတင် ၇ က အဘွားကြီး ပီဟူ့နာမည်ခေါ်တယ်။ ကျွန်မမပြောခဲ့ဘူး #creepy #horror",
+    "description": "ကုတင် ၇ က အဘွားကြီးက ပီဟူကိုမေးတယ်။\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ยายเตียง 7 เรียกชื่อพิหู ฉันไม่เคยบอก #creepy #horror",
+    "description": "ยายเตียง 7 ถามหาพิหู\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Bà Cụ Giường 7 Gọi Tên Pihu. Tôi Chưa Từng Nói #creepy #horror",
+    "description": "Bà cụ giường 7 hỏi về Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "La Anciana de la Cama 7 Dijo el Nombre de Pihu. Nunca Se Lo Dije #creepy #horror",
+    "description": "La anciana de la cama 7 preguntó por Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "A Idosa do Leito 7 Disse o Nome de Pihu. Eu Nunca Contei #creepy #horror",
+    "description": "A idosa do leito 7 perguntou por Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "La Vieille du Lit 7 a Dit le Nom de Pihu. Je ne l'ai Jamais Dit #creepy #horror",
+    "description": "La vieille du lit 7 a demandé Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Die Alte in Bett 7 Nannte Pihus Namen. Ich Habe Ihn Nie Gesagt #creepy #horror",
+    "description": "Die Alte in Bett 7 fragte nach Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Vecchia del Letto 7 Ha Detto il Nome di Pihu. Non Gliel'Ho Detto #creepy #horror",
+    "description": "La vecchia del letto 7 ha chiesto di Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Oude Vrouw in Bed 7 Noemde Pihu. Ik Zei Het Nooit #creepy #horror",
+    "description": "De oude vrouw in bed 7 vroeg naar Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Gumman i Säng 7 Sa Pihus Namn. Jag Har Aldrig Sagt Det #creepy #horror",
+    "description": "Gumman i säng 7 frågade efter Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Staruszka z Łóżka 7 Znała Imię Pihu. Nigdy Jej Nie Mówiłam #creepy #horror",
+    "description": "Staruszka z łóżka 7 pytała o Pihu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Старуха с Койки 7 Назвала Имя Пиху. Я Не Говорила #creepy #horror",
+    "description": "Старуха с койки 7 спросила про Пиху.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "7. Yataktaki Yaşlı Kadın Pihu'nun Adını Söyledi. Ben Söylemedim #creepy #horror",
+    "description": "7. yataktaki yaşlı kadın Pihu'yu sordu.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "العجوز في السرير 7 نطقت اسم بيهو. لم أخبرها #creepy #horror",
+    "description": "العجوز في السرير 7 سألت عن بيهو.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "7番ベッドの老女が、ピフの名前を呼んだ。教えていない #creepy #horror",
+    "description": "7番ベッドの老女がピフを呼んだ。\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "7번 침대 할머니가 피후의 이름을 불렀다. 말한 적 없다 #creepy #horror",
+    "description": "7번 침대 할머니가 피후를 찾았다.\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "7号床的老太太叫出了皮胡的名字。我从没说过 #creepy #horror",
+    "description": "7号床的老太太问起了皮胡。\n\nStay on shift or run home? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

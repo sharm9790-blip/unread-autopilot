@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-17",
+ "order": [
+  "bed-seven"
+ ],
+ "schedule": {
+  "bed-seven": "2026-12-17T12:30:00+05:30"
+ },
+ "clips": {
+  "bed-seven": [
+   {
+    "ai": "An old frail woman in a hospital bed in a dim ward, face half in shadow, eyes open and staring at the camera, bed number 7 on the rail, cold teal light",
+    "key": true,
+    "motion": "the old woman slowly turns her head toward the camera and her eyes open wider",
+    "move": "dolly-in",
+    "fallback": "hospital ward night"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing frozen beside Bed 7 in a dim ward, clipboard in hand, staring at the old woman",
+    "motion": "Meera slowly lowers her clipboard",
+    "move": "pan-left",
+    "fallback": "hospital corridor night"
+   },
+   {
+    "ai": "The old woman in Bed 7 smiling gently, a faint amber glow on her face, a small village hut and palm trees drawn faintly in the shadows behind her",
+    "motion": "the old woman's smile slowly widens",
+    "move": "pan-right",
+    "fallback": "old woman hospital"
+   },
+   {
+    "ai": "Meera's phone on the nurses' desk showing a baby monitor view of Pihu asleep with her pink rabbit, the old woman's bed blurred behind it, both lit amber",
+    "key": true,
+    "motion": "on the monitor screen Pihu's lips slowly start to move in time with a hum",
+    "move": "rise",
+    "fallback": "phone screen dark"
+   }
+  ]
+ }
+}
