@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-16 19:10 IST",
- "median_views": 13,
- "n": 25,
+ "updated": "2026-12-17 14:13 IST",
+ "median_views": 14,
+ "n": 24,
  "top": [
   {
    "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
    "views": 1029,
-   "x_median": 79.2,
+   "x_median": 73.5,
    "published": "2026-12-04 18:00"
   },
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
    "views": 953,
-   "x_median": 73.3,
+   "x_median": 68.1,
    "published": "2026-12-08 19:30"
-  },
-  {
-   "title": "Second Baby · Pt 2: Both Wristbands Said Baby A. 'Mama, Choose.'",
-   "views": 627,
-   "x_median": 48.2,
-   "published": "2026-12-02 19:30"
   },
   {
    "title": "Last Awake · Pt 2: My Family Sat Up Smiling. None Were Breathing.",
    "views": 100,
-   "x_median": 7.7,
+   "x_median": 7.1,
    "published": "2026-12-06 19:30"
   },
   {
    "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
    "views": 87,
-   "x_median": 6.7,
+   "x_median": 6.2,
    "published": "2026-12-08 18:00"
   },
   {
    "title": "Night Bell · Pt 2: Two Husbands. One Whispered: That's Not Me.",
    "views": 51,
-   "x_median": 3.9,
+   "x_median": 3.6,
    "published": "2026-12-03 19:30"
+  },
+  {
+   "title": "My Husband's Train Hasn't Arrived. He's Tucking in Our Son.",
+   "views": 42,
+   "x_median": 3.0,
+   "published": "2026-12-04 12:30"
   }
  ],
  "bottom": [
+  {
+   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
+   "views": 0,
+   "x_median": 0.0,
+   "published": "2026-12-15 12:30"
+  },
   {
    "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years.",
    "views": 1,
@@ -64,12 +70,6 @@
    "views": 4,
    "x_median": 0.3,
    "published": "2026-12-06 12:30"
-  },
-  {
-   "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It.",
-   "views": 4,
-   "x_median": 0.3,
-   "published": "2026-12-14 12:30"
   },
   {
    "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths.",
