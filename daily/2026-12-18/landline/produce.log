@@ -1,0 +1,139 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-18/landline/clip_photo.jpg daily/2026-12-18/landline/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-18/landline/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-18/landline/clip2_photo.jpg daily/2026-12-18/landline/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-18/landline/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-18/landline/clip3_photo.jpg daily/2026-12-18/landline/clip3.mp4 --move pan-right --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move pan-right, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-18/landline/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-18/landline/clip4_photo.jpg daily/2026-12-18/landline/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-18/landline/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-18/landline --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=32  spoken=17.8s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-18/landline
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5bad29411f00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5bad29411b80] Error muxing a packet
+[out#0/rawvideo @ 0x5bad29411b80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5bad29411b80] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5bad29411b80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5bad29411b80] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-18/landline
+done daily/2026-12-18/landline/short.mp4  20.8s  81 MB
+
+[vost#0:0/rawvideo @ 0x5d6ca0360f00] [vost#0:0/rawvideo @ 0x610aefd75b80] Error submitting a packet to the muxer: Broken pipe
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x610aefd75800] [out#0/rawvideo @ 0x5d6ca0360b80] Error muxing a packet
+Error muxing a packet
+[out#0/rawvideo @ 0x5d6ca0360b80] [out#0/rawvideo @ 0x610aefd75800] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x610aefd75800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5d6ca0360b80] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5e5023565540] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5e50235651c0] Error muxing a packet
+[out#0/rawvideo @ 0x5e50235651c0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x653cc84887c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x653cc8488440] Error muxing a packet
+[out#0/rawvideo @ 0x653cc8488440] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x653cc8488440] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e50235651c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5d6ca0360b80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5d6ca0360b80] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5e50235651c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5e50235651c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x610aefd75800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x610aefd75800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x653cc8488440] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x653cc8488440] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-18/landline --publish-at 2026-12-23T12:30:00+05:30
+uploading 10%
+uploading 20%
+uploading 31%
+uploading 41%
+uploading 51%
+uploading 62%
+uploading 72%
+uploading 82%
+uploading 93%
+{
+ "id": "adx3puipeGk",
+ "url": "https://youtube.com/shorts/adx3puipeGk",
+ "privacy": "private",
+ "title": "My Daughter Called Me From a Landline We Cut Off in June #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

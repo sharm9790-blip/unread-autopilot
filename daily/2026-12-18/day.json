@@ -1,10 +1,10 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-23",
  "order": [
   "landline"
  ],
  "schedule": {
-  "landline": "2026-12-18T12:30:00+05:30"
+  "landline": "2026-12-23T12:30:00+05:30"
  },
  "clips": {
   "landline": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure hallway"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-18"
 }
