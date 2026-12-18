@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "order": [
+  "landline"
+ ],
+ "schedule": {
+  "landline": "2026-12-18T12:30:00+05:30"
+ },
+ "clips": {
+  "landline": [
+   {
+    "ai": "Meera in blue scrubs and grey cardigan at a dim nurses' desk at night, staring at her buzzing phone showing a home landline call, cold teal light",
+    "key": true,
+    "motion": "Meera's phone screen flashes and her hand trembles as she lifts it to her ear",
+    "move": "dolly-in",
+    "fallback": "phone ringing night"
+   },
+   {
+    "ai": "An old cream landline telephone on a hallway table in a dark house, its cord cut and hanging loose to the floor, amber light from a doorway",
+    "motion": "the receiver slowly lifts a few centimetres off the cradle",
+    "move": "pan-left",
+    "fallback": "old telephone dark"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress holding her pink rabbit and whispering into a landline receiver in a dark hallway, Kaali the black cat staring at her from the floor",
+    "motion": "Pihu whispers into the receiver and Kaali's fur rises",
+    "move": "pan-right",
+    "fallback": "child hallway night"
+   },
+   {
+    "ai": "A tall old woman in a white sari standing in the dark hallway behind Pihu, face in shadow, one pale hand resting on Pihu's shoulder, amber glow",
+    "key": true,
+    "motion": "the old woman's pale hand slowly tightens on Pihu's shoulder as her head tilts",
+    "move": "rise",
+    "fallback": "dark figure hallway"
+   }
+  ]
+ }
+}
