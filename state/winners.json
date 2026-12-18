@@ -1,52 +1,46 @@
 {
- "updated": "2026-12-17 14:13 IST",
- "median_views": 14,
- "n": 24,
+ "updated": "2026-12-18 14:07 IST",
+ "median_views": 13,
+ "n": 22,
  "top": [
   {
    "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
    "views": 1029,
-   "x_median": 73.5,
+   "x_median": 79.2,
    "published": "2026-12-04 18:00"
   },
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
    "views": 953,
-   "x_median": 68.1,
+   "x_median": 73.3,
    "published": "2026-12-08 19:30"
+  },
+  {
+   "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
+   "views": 359,
+   "x_median": 27.6,
+   "published": "2026-12-16 12:30"
   },
   {
    "title": "Last Awake · Pt 2: My Family Sat Up Smiling. None Were Breathing.",
    "views": 100,
-   "x_median": 7.1,
+   "x_median": 7.7,
    "published": "2026-12-06 19:30"
   },
   {
    "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
    "views": 87,
-   "x_median": 6.2,
+   "x_median": 6.7,
    "published": "2026-12-08 18:00"
   },
   {
-   "title": "Night Bell · Pt 2: Two Husbands. One Whispered: That's Not Me.",
-   "views": 51,
-   "x_median": 3.6,
-   "published": "2026-12-03 19:30"
-  },
-  {
-   "title": "My Husband's Train Hasn't Arrived. He's Tucking in Our Son.",
-   "views": 42,
-   "x_median": 3.0,
-   "published": "2026-12-04 12:30"
+   "title": "School Bag · Pt 1: My Son Carries His Brother. He's an Only Child.",
+   "views": 37,
+   "x_median": 2.8,
+   "published": "2026-12-07 18:00"
   }
  ],
  "bottom": [
-  {
-   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
-   "views": 0,
-   "x_median": 0.0,
-   "published": "2026-12-15 12:30"
-  },
   {
    "title": "Dad Carried Me to Bed at Midnight. Dad Hasn't Walked in Years.",
    "views": 1,
@@ -64,6 +58,12 @@
    "views": 3,
    "x_median": 0.2,
    "published": "2026-12-09 12:30"
+  },
+  {
+   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
+   "views": 3,
+   "x_median": 0.2,
+   "published": "2026-12-15 12:30"
   },
   {
    "title": "My Daughter's Toy Phone Rang. The Caller Was Me.",
