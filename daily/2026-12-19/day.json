@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-19",
+ "order": [
+  "blocked-hug"
+ ],
+ "schedule": {
+  "blocked-hug": "2026-12-19T12:30:00+05:30"
+ },
+ "clips": {
+  "blocked-hug": [
+   {
+    "ai": "Kaali the black cat with red collar standing stiff in front of Pihu's bedroom doorway, claws out, fur on end, Meera in blue scrubs and grey cardigan reaching toward Pihu behind her, dim amber hallway light",
+    "key": true,
+    "motion": "Kaali arches her back and slowly spreads her claws as Meera's hand stops in mid-air",
+    "move": "dolly-in",
+    "fallback": "black cat dark"
+   },
+   {
+    "ai": "Close-up of Kaali's red collar with its tiny bell, perfectly still and silent, her amber eyes glaring up at the camera in a dark hallway",
+    "motion": "Kaali's amber eyes narrow and the bell trembles without a sound",
+    "move": "pan-left",
+    "fallback": "cat eyes dark"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress sitting up in bed hugging her pink rabbit, smiling sweetly at Meera standing in the doorway, warm lamp light",
+    "motion": "Pihu tilts her head and smiles while squeezing her rabbit",
+    "move": "pan-right",
+    "fallback": "child bedroom night"
+   },
+   {
+    "ai": "Wet footprints on a dark wooden floor leading from the hallway to Pihu's bed, a shadowy shape in a grey cardigan crouched over the sleeping child, cold teal light",
+    "key": true,
+    "motion": "a new wet footprint slowly appears on the floor and the shadowy shape lifts its head",
+    "move": "rise",
+    "fallback": "dark figure hallway"
+   }
+  ]
+ }
+}

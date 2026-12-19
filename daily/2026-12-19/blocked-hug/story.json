@@ -1,0 +1,263 @@
+{
+ "title": "My Cat Blocked Me From My Daughter. She Said I Hugged Her Already.",
+ "format": "pet-warning",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "wet"
+ ],
+ "glitch": [
+  "footprints"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "kaali"
+  },
+  {
+   "type": "heartbeat",
+   "at": "bell"
+  },
+  {
+   "type": "sting",
+   "at": "mama"
+  },
+  {
+   "type": "sting",
+   "at": "wet"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "bell-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "mama-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "wet-0.1"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE ALREADY",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "HUGGED",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "HER.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Hug her or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "CAT BLOCKED",
+   "THE HUG"
+  ],
+  "sub": "Pihu says Mama already hugged her"
+ },
+ "question": "Hug her or run?",
+ "kind": "pet-warning",
+ "hook": {
+  "lines": [
+   "CAT BLOCKED",
+   "THE HUG"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Cat Blocked Me From My Daughter. She Said I Hugged Her Already. #creepy #horror",
+  "playlist": "scary",
+  "description": "Kaali blocked Meera from hugging Pihu. Pihu smiled: Mama, you hugged me already. Wet footprints, Meera's size, led to her bed.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बिल्ली ने मुझे बेटी को गले लगाने नहीं दिया #creepy #horror",
+    "description": "काली ने मीरा को पिहू को गले लगाने से रोका।\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பூனை மகளை அணைக்க விடவில்லை. அவள் சொன்னாள்: ஏற்கனவே அணைத்தாய் #creepy #horror",
+    "description": "காளி மீராவை பிஹுவை அணைக்க விடவில்லை.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "పిల్లి నన్ను కూతుర్ని హత్తుకోనివ్వలేదు. ఆమె: ఇప్పటికే హత్తుకున్నావు #creepy #horror",
+    "description": "కాళి మీరాను పిహును హత్తుకోనివ్వలేదు.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বিড়াল মেয়েকে জড়িয়ে ধরতে দিল না। সে বলল: ধরেছ তো #creepy #horror",
+    "description": "কালী মীরাকে পিহুকে জড়াতে দিল না।\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मांजराने मुलीला मिठी मारू दिली नाही. ती म्हणाली: मारलीस की #creepy #horror",
+    "description": "काळीने मीराला पिहूला मिठी मारू दिली नाही.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بلی نے مجھے بیٹی کو گلے نہ لگانے دیا۔ وہ بولی: لگا چکی ہو #creepy #horror",
+    "description": "کالی نے میرا کو پیہو کو گلے لگانے سے روکا۔\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Hinarang ng Pusa Kong Yakapin ang Anak Ko. Yakap Mo Na Raw Ako #creepy #horror",
+    "description": "Hinarang ni Kaali si Meera sa pagyakap kay Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kucing Menghalangiku Memeluk Putriku. Katanya Aku Sudah Memeluknya #creepy #horror",
+    "description": "Kaali menghalangi Meera memeluk Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Kucing Halang Saya Peluk Anak. Dia Kata Saya Dah Peluk #creepy #horror",
+    "description": "Kaali menghalang Meera memeluk Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကြောင်က သမီးကို မဖက်ခိုင်း။ သူက ဖက်ပြီးပြီတဲ့ #creepy #horror",
+    "description": "ကာလီက မီရာကို ပီဟူကို မဖက်ခိုင်းပါ။\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "แมวขวางไม่ให้กอดลูก ลูกบอกว่ากอดไปแล้ว #creepy #horror",
+    "description": "กาลีขวางมีราไม่ให้กอดพิหู\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Mèo Chặn Tôi Ôm Con Gái. Con Nói Mẹ Ôm Rồi #creepy #horror",
+    "description": "Kaali chặn Meera ôm Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Gata Me Impidió Abrazar a Mi Hija. Dijo: Ya Me Abrazaste #creepy #horror",
+    "description": "Kaali impidió que Meera abrazara a Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Gata Me Impediu de Abraçar Minha Filha. Ela Disse: Já Abraçou #creepy #horror",
+    "description": "Kaali impediu Meera de abraçar Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Chatte M'a Empêchée d'Embrasser Ma Fille. Elle Dit: Déjà Fait #creepy #horror",
+    "description": "Kaali a empêché Meera de serrer Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Katze Ließ Mich Meine Tochter Nicht Umarmen. Sie Sagte: Schon Passiert #creepy #horror",
+    "description": "Kaali hinderte Meera daran, Pihu zu umarmen.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Gatta Non Mi Ha Fatto Abbracciare Mia Figlia. Disse: Già Fatto #creepy #horror",
+    "description": "Kaali ha impedito a Meera di abbracciare Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Kat Liet Me Mijn Dochter Niet Knuffelen. Ze Zei: Al Gedaan #creepy #horror",
+    "description": "Kaali hield Meera tegen Pihu te knuffelen.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Katten Hindrade Mig Från Att Krama Min Dotter. Hon Sa: Redan Gjort #creepy #horror",
+    "description": "Kaali hindrade Meera från att krama Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Kot Nie Pozwolił Mi Przytulić Córki. Powiedziała: Już To Zrobiłaś #creepy #horror",
+    "description": "Kaali nie pozwoliła Meerze przytulić Pihu.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Кошка Не Дала Обнять Дочь. Она Сказала: Ты Уже Обняла #creepy #horror",
+    "description": "Кали не дала Мире обнять Пиху.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kedim Kızıma Sarılmama İzin Vermedi. Dedi ki: Zaten Sarıldın #creepy #horror",
+    "description": "Kaali Meera'nın Pihu'ya sarılmasını engelledi.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "منعتني قطتي من احتضان ابنتي. قالت: احتضنتني بالفعل #creepy #horror",
+    "description": "منعت كالي ميرا من احتضان بيهو.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "猫が娘を抱きしめさせない。娘は「もう抱いたよ」と言った #creepy #horror",
+    "description": "カーリはミーラがピフを抱くのを止めた。\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "고양이가 딸을 안지 못하게 막았다. 딸은 이미 안았다고 했다 #creepy #horror",
+    "description": "칼리가 미라가 피후를 안는 걸 막았다.\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "猫不让我抱女儿。她说：你已经抱过了 #creepy #horror",
+    "description": "卡莉拦住米拉，不让她抱皮胡。\n\nHug her or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with the door open 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
