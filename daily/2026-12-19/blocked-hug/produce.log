@@ -1,0 +1,141 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-19/blocked-hug/clip_photo.jpg daily/2026-12-19/blocked-hug/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-19/blocked-hug/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-19/blocked-hug/clip2_photo.jpg daily/2026-12-19/blocked-hug/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-19/blocked-hug/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-19/blocked-hug/clip3_photo.jpg daily/2026-12-19/blocked-hug/clip3.mp4 --move pan-right --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move pan-right, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-19/blocked-hug/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-19/blocked-hug/clip4_photo.jpg daily/2026-12-19/blocked-hug/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-19/blocked-hug/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-19/blocked-hug --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=34  spoken=21.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-19/blocked-hug
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x5635832e6b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5635832e6800] Error muxing a packet
+[out#0/rawvideo @ 0x5635832e6800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5635832e6800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5635832e6800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5635832e6800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-19/blocked-hug
+done daily/2026-12-19/blocked-hug/short.mp4  24.4s  99 MB
+
+[vost#0:0/rawvideo @ 0x55ef91600b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55ef91600800] Error muxing a packet
+[out#0/rawvideo @ 0x55ef91600800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55ef91600800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5603e94bcb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5603e94bc800] Error muxing a packet
+[out#0/rawvideo @ 0x5603e94bc800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5601ad167b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5601ad167800] Error muxing a packet
+[out#0/rawvideo @ 0x5601ad167800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55b2fb49f940] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55b2fb49f5c0] Error muxing a packet
+[out#0/rawvideo @ 0x55b2fb49f5c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55b2fb49f5c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5603e94bc800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5601ad167800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55ef91600800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55ef91600800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5601ad167800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5601ad167800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55b2fb49f5c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55b2fb49f5c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5603e94bc800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5603e94bc800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-19/blocked-hug --publish-at 2026-12-24T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 25%
+uploading 33%
+uploading 42%
+uploading 50%
+uploading 59%
+uploading 67%
+uploading 76%
+uploading 84%
+uploading 92%
+{
+ "id": "n4pM7c0mBDQ",
+ "url": "https://youtube.com/shorts/n4pM7c0mBDQ",
+ "privacy": "private",
+ "title": "My Cat Blocked Me From My Daughter. She Said I Hugged Her Already. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
