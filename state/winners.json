@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-18 14:07 IST",
- "median_views": 13,
- "n": 22,
+ "updated": "2026-12-19 13:49 IST",
+ "median_views": 11,
+ "n": 20,
  "top": [
-  {
-   "title": "Parrot Warning · Pt 1: Our Parrot Screams 'Not Mama' at My Wife",
-   "views": 1029,
-   "x_median": 79.2,
-   "published": "2026-12-04 18:00"
-  },
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
    "views": 953,
-   "x_median": 73.3,
+   "x_median": 86.6,
    "published": "2026-12-08 19:30"
   },
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 359,
-   "x_median": 27.6,
+   "views": 482,
+   "x_median": 43.8,
    "published": "2026-12-16 12:30"
   },
   {
    "title": "Last Awake · Pt 2: My Family Sat Up Smiling. None Were Breathing.",
    "views": 100,
-   "x_median": 7.7,
+   "x_median": 9.1,
    "published": "2026-12-06 19:30"
   },
   {
    "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
    "views": 87,
-   "x_median": 6.7,
+   "x_median": 7.9,
    "published": "2026-12-08 18:00"
   },
   {
    "title": "School Bag · Pt 1: My Son Carries His Brother. He's an Only Child.",
    "views": 37,
-   "x_median": 2.8,
+   "x_median": 3.4,
    "published": "2026-12-07 18:00"
+  },
+  {
+   "title": "Above the Bed · Pt 1: My Son Says Someone Sleeps Above Him",
+   "views": 27,
+   "x_median": 2.5,
+   "published": "2026-12-05 18:00"
   }
  ],
  "bottom": [
@@ -48,34 +48,34 @@
    "published": "2026-12-07 12:30"
   },
   {
-   "title": "My Daughter Held Mom's Hand All Day. Mom Was at Work.",
-   "views": 3,
-   "x_median": 0.2,
-   "published": "2026-12-05 12:30"
-  },
-  {
    "title": "My Daughter Waved From Our Window. She Was in the Car.",
    "views": 3,
-   "x_median": 0.2,
+   "x_median": 0.3,
    "published": "2026-12-09 12:30"
-  },
-  {
-   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
-   "views": 3,
-   "x_median": 0.2,
-   "published": "2026-12-15 12:30"
   },
   {
    "title": "My Daughter's Toy Phone Rang. The Caller Was Me.",
    "views": 4,
-   "x_median": 0.3,
+   "x_median": 0.4,
    "published": "2026-12-06 12:30"
   },
   {
    "title": "Last Awake · Pt 1: Everyone Slept at Once. I Counted Seven Breaths.",
    "views": 5,
-   "x_median": 0.4,
+   "x_median": 0.5,
    "published": "2026-12-06 18:00"
+  },
+  {
+   "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away.",
+   "views": 6,
+   "x_median": 0.5,
+   "published": "2026-12-10 12:30"
+  },
+  {
+   "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
+   "views": 6,
+   "x_median": 0.5,
+   "published": "2026-12-17 12:30"
   }
  ]
 }
