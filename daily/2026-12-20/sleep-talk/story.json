@@ -1,0 +1,258 @@
+{
+ "title": "My Daughter Talks in Her Sleep. She Said I'm Still at Work.",
+ "format": "rules",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "answered"
+ ],
+ "glitch": [
+  "hospital"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "answered"
+  },
+  {
+   "type": "sting",
+   "at": "eyes"
+  },
+  {
+   "type": "sting",
+   "at": "mamas"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "eyes-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "mamas-0.1"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "MAMA'S STILL",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "AT WORK.",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Answer her or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T ANSWER",
+   "HER SLEEP-TALK"
+  ],
+  "sub": "Pihu says Mama's still at work"
+ },
+ "question": "Answer her or run?",
+ "kind": "rules",
+ "hook": {
+  "lines": [
+   "DON'T ANSWER",
+   "HER SLEEP-TALK"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "My Daughter Talks in Her Sleep. She Said I'm Still at Work. #creepy #horror",
+  "playlist": "scary",
+  "description": "Never answer Pihu when she talks in her sleep. Meera did. Pihu whispered, Mama's still at the hospital.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "मेरी बेटी नींद में बोली: मम्मी अभी भी काम पर हैं #creepy #horror",
+    "description": "नींद में पिहू के जवाब मत देना।\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகள் தூக்கத்தில் சொன்னாள்: அம்மா இன்னும் வேலையில் #creepy #horror",
+    "description": "தூக்கத்தில் பிஹுவுக்கு பதில் சொல்லாதே.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "నా కూతురు నిద్రలో అంది: అమ్మ ఇంకా పనిలోనే ఉంది #creepy #horror",
+    "description": "నిద్రలో పిహుకు సమాధానం చెప్పకు.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ে ঘুমের মধ্যে বলল: মা এখনও কাজে আছে #creepy #horror",
+    "description": "ঘুমের মধ্যে পিহুকে উত্তর দিও না।\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलगी झोपेत म्हणाली: आई अजून कामावरच आहे #creepy #horror",
+    "description": "झोपेत पिहूला उत्तर देऊ नकोस.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بیٹی نیند میں بولی: ماما ابھی کام پر ہیں #creepy #horror",
+    "description": "نیند میں پیہو کو جواب مت دینا۔\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Nagsalita ang Anak Ko sa Tulog: Nasa Trabaho Pa Raw Ako #creepy #horror",
+    "description": "Huwag sagutin si Pihu kapag nagsasalita siya sa tulog.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Putriku Mengigau: Mama Masih di Tempat Kerja #creepy #horror",
+    "description": "Jangan jawab Pihu saat dia mengigau.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Anak Saya Mengigau: Mama Masih di Tempat Kerja #creepy #horror",
+    "description": "Jangan jawab Pihu ketika dia mengigau.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီး အိပ်မက်ထဲပြောတယ်: မေမေ အလုပ်မှာပဲ #creepy #horror",
+    "description": "အိပ်ပျော်နေတဲ့ ပီဟူကို မဖြေပါနဲ့။\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ลูกสาวละเมอว่า แม่ยังอยู่ที่ทำงาน #creepy #horror",
+    "description": "อย่าตอบพิหูตอนที่เธอละเมอ\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Con Gái Nói Mớ: Mẹ Vẫn Đang Ở Chỗ Làm #creepy #horror",
+    "description": "Đừng trả lời Pihu khi con nói mớ.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Mi Hija Habló Dormida: Mamá Sigue en el Trabajo #creepy #horror",
+    "description": "Nunca respondas a Pihu cuando habla dormida.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Minha Filha Falou Dormindo: A Mamãe Ainda Está no Trabalho #creepy #horror",
+    "description": "Nunca responda a Pihu quando ela fala dormindo.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Ma Fille a Dit en Dormant: Maman Est Encore au Travail #creepy #horror",
+    "description": "Ne réponds jamais à Pihu quand elle parle en dormant.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Meine Tochter Sagte im Schlaf: Mama Ist Noch bei der Arbeit #creepy #horror",
+    "description": "Antworte Pihu nie, wenn sie im Schlaf spricht.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Mia Figlia Ha Detto nel Sonno: La Mamma È Ancora al Lavoro #creepy #horror",
+    "description": "Non rispondere mai a Pihu quando parla nel sonno.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Mijn Dochter Zei in Haar Slaap: Mama Is Nog op Werk #creepy #horror",
+    "description": "Antwoord Pihu nooit als ze in haar slaap praat.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Min Dotter Sa i Sömnen: Mamma Är Fortfarande på Jobbet #creepy #horror",
+    "description": "Svara aldrig Pihu när hon pratar i sömnen.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Córka Powiedziała przez Sen: Mama Wciąż Jest w Pracy #creepy #horror",
+    "description": "Nigdy nie odpowiadaj Pihu, gdy mówi przez sen.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Дочь Сказала Во Сне: Мама Всё Ещё на Работе #creepy #horror",
+    "description": "Никогда не отвечай Пихе, когда она говорит во сне.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızım Uykusunda Dedi ki: Annem Hâlâ İşte #creepy #horror",
+    "description": "Pihu uykusunda konuşurken ona asla cevap verme.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "قالت ابنتي في نومها: ماما ما زالت في العمل #creepy #horror",
+    "description": "لا تجيبي بيهو أبدًا عندما تتكلم وهي نائمة.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘が寝言で言った。ママはまだ仕事中 #creepy #horror",
+    "description": "ピフが寝言を言っても答えてはいけない。\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸이 잠꼬대로 말했다. 엄마는 아직 일하는 중이야 #creepy #horror",
+    "description": "피후가 잠꼬대할 때는 절대 대답하지 마.\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "女儿说梦话：妈妈还在上班 #creepy #horror",
+    "description": "皮胡说梦话时，千万别回答。\n\nAnswer her or run? Tell me in the comments 👇\n📤 Send this to the friend whose kid talks in their sleep 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

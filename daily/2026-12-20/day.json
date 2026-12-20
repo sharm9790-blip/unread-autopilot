@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-20",
+ "order": [
+  "sleep-talk"
+ ],
+ "schedule": {
+  "sleep-talk": "2026-12-20T12:30:00+05:30"
+ },
+ "clips": {
+  "sleep-talk": [
+   {
+    "ai": "Pihu in her yellow star nightdress asleep in bed hugging her pink rabbit, eyes shut, lips moving, Kaali the black cat sitting rigid at the foot of the bed staring at the doorway, dim amber night-light",
+    "key": true,
+    "motion": "Pihu's lips move softly in her sleep while Kaali's ears turn toward the door",
+    "move": "dolly-in",
+    "fallback": "child sleeping dark room"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing in the dark bedroom doorway, hand on the frame, leaning in to listen, hallway light behind her",
+    "motion": "Meera slowly leans closer toward the sleeping child",
+    "move": "pan-left",
+    "fallback": "dark doorway bedroom"
+   },
+   {
+    "ai": "Close-up of Pihu's sleeping face, eyes firmly shut, lips parted in a whisper, pink rabbit under her chin, soft teal moonlight",
+    "motion": "Pihu's lips move in a slow whisper while her eyes stay shut",
+    "move": "dolly-in",
+    "fallback": "sleeping child night"
+   },
+   {
+    "ai": "Meera's hospital ID lanyard lying on the bedside table beside the sleeping Pihu, and behind the bed a tall dark figure in a grey cardigan standing in shadow with a faint smile, cold teal light",
+    "key": true,
+    "motion": "the shadowy figure in the cardigan slowly tilts its head as the lanyard glints",
+    "move": "rise",
+    "fallback": "dark figure bedroom"
+   }
+  ]
+ }
+}
