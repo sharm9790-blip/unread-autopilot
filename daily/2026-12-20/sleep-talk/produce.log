@@ -1,0 +1,140 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-20/sleep-talk/clip_photo.jpg daily/2026-12-20/sleep-talk/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-20/sleep-talk/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-20/sleep-talk/clip2_photo.jpg daily/2026-12-20/sleep-talk/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-20/sleep-talk/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-20/sleep-talk/clip3_photo.jpg daily/2026-12-20/sleep-talk/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-20/sleep-talk/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-20/sleep-talk/clip4_photo.jpg daily/2026-12-20/sleep-talk/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-20/sleep-talk/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-20/sleep-talk --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=36  spoken=17.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-20/sleep-talk
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x560c57dedb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x560c57ded800] Error muxing a packet
+[out#0/rawvideo @ 0x560c57ded800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x560c57ded800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x560c57ded800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x560c57ded800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-20/sleep-talk
+done daily/2026-12-20/sleep-talk/short.mp4  20.4s  91 MB
+
+[vost#0:0/rawvideo @ 0x556b33132b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x556b33132800] Error muxing a packet
+[out#0/rawvideo @ 0x556b33132800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56552d701b80] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x5592f10f5b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5592f10f5800] Error muxing a packet
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56552d701800] Error muxing a packet
+[out#0/rawvideo @ 0x5592f10f5800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56552d701800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56552d701800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55a0afa59b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55a0afa59800] Error muxing a packet
+[out#0/rawvideo @ 0x55a0afa59800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a0afa59800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x556b33132800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5592f10f5800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5592f10f5800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5592f10f5800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x56552d701800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56552d701800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55a0afa59800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a0afa59800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x556b33132800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x556b33132800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-20/sleep-talk --publish-at 2026-12-25T12:30:00+05:30
+uploading 9%
+uploading 18%
+uploading 27%
+uploading 36%
+uploading 46%
+uploading 55%
+uploading 64%
+uploading 73%
+uploading 83%
+uploading 92%
+{
+ "id": "WWzbHPVWAy4",
+ "url": "https://youtube.com/shorts/WWzbHPVWAy4",
+ "privacy": "private",
+ "title": "My Daughter Talks in Her Sleep. She Said I'm Still at Work. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

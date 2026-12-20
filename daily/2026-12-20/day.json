@@ -1,10 +1,10 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-25",
  "order": [
   "sleep-talk"
  ],
  "schedule": {
-  "sleep-talk": "2026-12-20T12:30:00+05:30"
+  "sleep-talk": "2026-12-25T12:30:00+05:30"
  },
  "clips": {
   "sleep-talk": [
@@ -35,5 +35,6 @@
     "fallback": "dark figure bedroom"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-20"
 }
