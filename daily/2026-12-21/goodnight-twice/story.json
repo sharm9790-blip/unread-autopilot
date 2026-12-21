@@ -1,0 +1,263 @@
+{
+ "title": "The Baby Monitor Said Goodnight Twice. My Daughter Was Beside Me.",
+ "format": "found-message",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "twice"
+ ],
+ "glitch": [
+  "closet"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "twice"
+  },
+  {
+   "type": "sting",
+   "at": "pihu"
+  },
+  {
+   "type": "sting",
+   "at": "closet"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meeras-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "pihu-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "closet-0.9"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "I'M IN THE",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "CLOSET,",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "MAMA.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Open it or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER SAY",
+   "GOODNIGHT TWICE"
+  ],
+  "sub": "the monitor just did"
+ },
+ "question": "Open it or run?",
+ "kind": "found-message",
+ "hook": {
+  "lines": [
+   "NEVER SAY",
+   "GOODNIGHT TWICE"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "The Baby Monitor Said Goodnight Twice. My Daughter Was Beside Me. #creepy #horror",
+  "playlist": "scary",
+  "description": "Never say goodnight twice, Dadi warned. The monitor did. Pihu was asleep beside Meera.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "बेबी मॉनिटर ने दो बार गुडनाइट कहा। बेटी मेरे पास थी #creepy #horror",
+    "description": "दादी कहती थीं: दो बार गुडनाइट कभी मत कहना।\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பேபி மானிட்டர் இரண்டு முறை குட்நைட் சொன்னது. மகள் என் அருகில் #creepy #horror",
+    "description": "பாட்டி சொன்னார்: இரண்டு முறை குட்நைட் சொல்லாதே.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "బేబీ మానిటర్ రెండుసార్లు గుడ్‌నైట్ చెప్పింది. కూతురు నా పక్కనే #creepy #horror",
+    "description": "అమ్మమ్మ చెప్పింది: రెండుసార్లు గుడ్‌నైట్ చెప్పకు.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "বেবি মনিটর দুবার গুডনাইট বলল। মেয়ে আমার পাশেই ছিল #creepy #horror",
+    "description": "ঠাকুমা বলতেন: দুবার গুডনাইট বলো না।\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "बेबी मॉनिटरने दोनदा गुडनाइट म्हटले. मुलगी शेजारीच होती #creepy #horror",
+    "description": "आजी म्हणायची: दोनदा गुडनाइट म्हणू नकोस.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "بے بی مانیٹر نے دو بار شب بخیر کہا۔ بیٹی میرے پاس تھی #creepy #horror",
+    "description": "دادی کہتی تھیں: دو بار شب بخیر کبھی مت کہنا۔\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Dalawang Beses Nag-Goodnight ang Baby Monitor. Katabi Ko ang Anak Ko #creepy #horror",
+    "description": "Sabi ni Lola: huwag magsabi ng goodnight nang dalawang beses.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Baby Monitor Bilang Selamat Malam Dua Kali. Putriku di Sampingku #creepy #horror",
+    "description": "Kata nenek: jangan ucapkan selamat malam dua kali.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Monitor Bayi Kata Selamat Malam Dua Kali. Anak Saya di Sebelah #creepy #horror",
+    "description": "Nenek pesan: jangan ucap selamat malam dua kali.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကလေးမော်နီတာက နှစ်ကြိမ် ညဘက်ကောင်းပါစေ ပြောတယ်။ သမီးက ကပ်လျက် #creepy #horror",
+    "description": "အဘွားပြောခဲ့တယ်: နှစ်ကြိမ် မပြောနဲ့။\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "จอดูเด็กบอกราตรีสวัสดิ์สองครั้ง ลูกสาวนอนข้างฉัน #creepy #horror",
+    "description": "คุณยายเตือน: อย่าพูดราตรีสวัสดิ์สองครั้ง\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Màn Hình Em Bé Chúc Ngủ Ngon Hai Lần. Con Gái Nằm Cạnh Tôi #creepy #horror",
+    "description": "Bà dặn: đừng bao giờ chúc ngủ ngon hai lần.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "El Monitor de Bebé Dijo Buenas Noches Dos Veces. Mi Hija Estaba Conmigo #creepy #horror",
+    "description": "La abuela decía: nunca digas buenas noches dos veces.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "O Monitor de Bebê Disse Boa Noite Duas Vezes. Minha Filha Estava Comigo #creepy #horror",
+    "description": "A avó avisava: nunca diga boa noite duas vezes.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Le Babyphone a Dit Bonne Nuit Deux Fois. Ma Fille Était Près de Moi #creepy #horror",
+    "description": "Grand-mère disait: ne dis jamais bonne nuit deux fois.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Das Babyphone Sagte Zweimal Gute Nacht. Meine Tochter Lag Neben Mir #creepy #horror",
+    "description": "Oma warnte: Sag niemals zweimal Gute Nacht.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Il Baby Monitor Ha Detto Buonanotte Due Volte. Mia Figlia Era con Me #creepy #horror",
+    "description": "La nonna avvertiva: non dire mai buonanotte due volte.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Babyfoon Zei Twee Keer Welterusten. Mijn Dochter Lag Naast Me #creepy #horror",
+    "description": "Oma waarschuwde: zeg nooit twee keer welterusten.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Babyvakten Sa God Natt Två Gånger. Min Dotter Låg Bredvid Mig #creepy #horror",
+    "description": "Mormor varnade: säg aldrig god natt två gånger.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Elektroniczna Niania Dwa Razy Powiedziała Dobranoc. Córka Leżała Obok #creepy #horror",
+    "description": "Babcia ostrzegała: nigdy nie mów dobranoc dwa razy.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Радионяня Дважды Сказала Спокойной Ночи. Дочь Лежала Рядом #creepy #horror",
+    "description": "Бабушка предупреждала: никогда не говори спокойной ночи дважды.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Bebek Telsizi İki Kez İyi Geceler Dedi. Kızım Yanımdaydı #creepy #horror",
+    "description": "Babaanne uyarırdı: asla iki kez iyi geceler deme.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "جهاز مراقبة الطفل قال تصبحين على خير مرتين. ابنتي كانت بجانبي #creepy #horror",
+    "description": "حذّرت الجدة: لا تقولي تصبحين على خير مرتين.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "ベビーモニターが2回おやすみと言った。娘は隣にいた #creepy #horror",
+    "description": "祖母は言った。おやすみを2回言ってはいけない。\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "베이비 모니터가 잘 자를 두 번 말했다. 딸은 내 옆에 있었다 #creepy #horror",
+    "description": "할머니는 말했다. 잘 자를 두 번 말하지 마.\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "婴儿监视器说了两次晚安。女儿就睡在我身边 #creepy #horror",
+    "description": "奶奶警告过：千万别说两次晚安。\n\nOpen it or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a baby monitor on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
