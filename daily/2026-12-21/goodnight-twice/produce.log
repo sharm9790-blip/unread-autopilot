@@ -1,0 +1,142 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-21/goodnight-twice/clip_photo.jpg daily/2026-12-21/goodnight-twice/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-21/goodnight-twice/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-21/goodnight-twice/clip2_photo.jpg daily/2026-12-21/goodnight-twice/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-21/goodnight-twice/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-21/goodnight-twice/clip3_photo.jpg daily/2026-12-21/goodnight-twice/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-21/goodnight-twice/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-21/goodnight-twice/clip4_photo.jpg daily/2026-12-21/goodnight-twice/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-21/goodnight-twice/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-21/goodnight-twice --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=32  spoken=20.8s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-21/goodnight-twice
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x55c3070f2b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55c3070f2800] Error muxing a packet
+[out#0/rawvideo @ 0x55c3070f2800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55c3070f2800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55c3070f2800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55c3070f2800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-21/goodnight-twice
+done daily/2026-12-21/goodnight-twice/short.mp4  23.8s  104 MB
+
+[vost#0:0/rawvideo @ 0x55726210fb80] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x5608e9cd6b80] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x55a519054b80]     Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x55e6bb96db80] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x55726210f800] Error submitting a packet to the muxer: Broken pipe
+Error muxing a packet
+    Last message repeated 1 times
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5608e9cd6800] [out#0/rawvideo @ 0x55726210f800] [out#0/rawvideo @ 0x55a519054800] Error muxing a packet
+    Last message repeated 1 times
+Task finished with error code: -32 (Broken pipe)
+Error muxing a packet
+[out#0/rawvideo @ 0x55e6bb96d800] Error muxing a packet
+[out#0/rawvideo @ 0x55a519054800] [out#0/rawvideo @ 0x5608e9cd6800] Task finished with error code: -32 (Broken pipe)
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e6bb96d800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a519054800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5608e9cd6800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55726210f800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e6bb96d800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e6bb96d800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55e6bb96d800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5608e9cd6800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5608e9cd6800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55a519054800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a519054800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55726210f800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55726210f800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-21/goodnight-twice --publish-at 2026-12-26T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 24%
+uploading 32%
+uploading 40%
+uploading 48%
+uploading 56%
+uploading 64%
+uploading 72%
+uploading 80%
+uploading 88%
+uploading 96%
+{
+ "id": "J19UuHiyOGI",
+ "url": "https://youtube.com/shorts/J19UuHiyOGI",
+ "privacy": "private",
+ "title": "The Baby Monitor Said Goodnight Twice. My Daughter Was Beside Me. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

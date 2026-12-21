@@ -1,10 +1,10 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-26",
  "order": [
   "goodnight-twice"
  ],
  "schedule": {
-  "goodnight-twice": "2026-12-21T12:30:00+05:30"
+  "goodnight-twice": "2026-12-26T12:30:00+05:30"
  },
  "clips": {
   "goodnight-twice": [
@@ -35,5 +35,6 @@
     "fallback": "dark closet door"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-21"
 }
