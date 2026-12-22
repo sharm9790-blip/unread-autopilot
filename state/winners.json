@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21 14:55 IST",
+ "updated": "2026-12-22 14:52 IST",
  "median_views": 11,
- "n": 16,
+ "n": 14,
  "top": [
   {
    "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
@@ -11,14 +11,14 @@
   },
   {
    "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
-   "views": 945,
-   "x_median": 85.9,
+   "views": 952,
+   "x_median": 86.5,
    "published": "2026-12-19 12:30"
   },
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 780,
-   "x_median": 70.9,
+   "views": 860,
+   "x_median": 78.2,
    "published": "2026-12-16 12:30"
   },
   {
@@ -28,16 +28,16 @@
    "published": "2026-12-08 18:00"
   },
   {
-   "title": "School Bag · Pt 1: My Son Carries His Brother. He's an Only Child.",
-   "views": 37,
-   "x_median": 3.4,
-   "published": "2026-12-07 18:00"
-  },
-  {
    "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her.",
    "views": 14,
    "x_median": 1.3,
    "published": "2026-12-13 12:30"
+  },
+  {
+   "title": "Papa Wished Me Happy Birthday at Midnight. He Died in June",
+   "views": 13,
+   "x_median": 1.2,
+   "published": "2026-12-11 12:30"
   }
  ],
  "bottom": [
@@ -46,6 +46,12 @@
    "views": 3,
    "x_median": 0.3,
    "published": "2026-12-09 12:30"
+  },
+  {
+   "title": "My Cat Hissed at My Daughter's Shadow. It Kept Walking.",
+   "views": 3,
+   "x_median": 0.3,
+   "published": "2026-12-20 12:30"
   },
   {
    "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away.",
@@ -66,16 +72,10 @@
    "published": "2026-12-18 12:30"
   },
   {
-   "title": "School Bag · Pt 2: I Unzipped the Bag. My Real Son Was Inside.",
-   "views": 8,
-   "x_median": 0.7,
-   "published": "2026-12-07 19:30"
-  },
-  {
-   "title": "My Cat Blocked the Bedroom Door. My Husband Was Already Inside.",
-   "views": 8,
-   "x_median": 0.7,
-   "published": "2026-12-08 12:30"
+   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
+   "views": 9,
+   "x_median": 0.8,
+   "published": "2026-12-15 12:30"
   }
  ]
 }
