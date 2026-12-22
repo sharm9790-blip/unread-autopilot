@@ -1,0 +1,143 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-22/bangle-seller/clip_photo.jpg daily/2026-12-22/bangle-seller/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-22/bangle-seller/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-22/bangle-seller/clip2_photo.jpg daily/2026-12-22/bangle-seller/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-22/bangle-seller/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-22/bangle-seller/clip3_photo.jpg daily/2026-12-22/bangle-seller/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-22/bangle-seller/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-22/bangle-seller/clip4_photo.jpg daily/2026-12-22/bangle-seller/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-22/bangle-seller/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-22/bangle-seller --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=36  spoken=21.4s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-22/bangle-seller
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x55e24da697c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55e24da69440] Error muxing a packet
+[out#0/rawvideo @ 0x55e24da69440] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e24da69440] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e24da69440] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55e24da69440] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-22/bangle-seller
+done daily/2026-12-22/bangle-seller/short.mp4  24.4s  114 MB
+
+[vost#0:0/rawvideo @ 0x564bdf6317c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x564bdf631440] Error muxing a packet
+[out#0/rawvideo @ 0x564bdf631440] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5576f8426b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5576f8426800] Error muxing a packet
+[vost#0:0/rawvideo @ 0x55e767fe4b80] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5576f8426800] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55e767fe4800] Error muxing a packet
+[out#0/rawvideo @ 0x55e767fe4800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55956ebf9500] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55956ecb23c0] Error muxing a packet
+[out#0/rawvideo @ 0x55956ecb23c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5576f8426800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55956ecb23c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e767fe4800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x564bdf631440] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55956ecb23c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55956ecb23c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x564bdf631440] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x564bdf631440] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5576f8426800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5576f8426800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55e767fe4800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55e767fe4800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-22/bangle-seller --publish-at 2026-12-27T12:30:00+05:30
+uploading 7%
+uploading 14%
+uploading 22%
+uploading 29%
+uploading 36%
+uploading 44%
+uploading 51%
+uploading 58%
+uploading 66%
+uploading 73%
+uploading 80%
+uploading 88%
+uploading 95%
+{
+ "id": "32wyPcWSW6E",
+ "url": "https://youtube.com/shorts/32wyPcWSW6E",
+ "privacy": "private",
+ "title": "A Bangle Seller Knocked at Midnight. My Daughter Already Wore One. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

@@ -2439,5 +2439,46 @@
     "usd": -0.036
    }
   ]
+ },
+ "2026-12-22": {
+  "usd": 0.0,
+  "items": [
+   {
+    "what": "image fal-ai/flux-2",
+    "usd": 0.036,
+    "at": "06:08"
+   },
+   {
+    "what": "refund image",
+    "usd": -0.036
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:08"
+   },
+   {
+    "what": "refund image",
+    "usd": -0.0371
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:09"
+   },
+   {
+    "what": "refund image",
+    "usd": -0.0371
+   },
+   {
+    "what": "image fal-ai/flux-2/edit",
+    "usd": 0.0371,
+    "at": "06:10"
+   },
+   {
+    "what": "refund image",
+    "usd": -0.0371
+   }
+  ]
  }
 }
