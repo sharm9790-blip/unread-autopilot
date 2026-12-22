@@ -1,0 +1,258 @@
+{
+ "title": "A Bangle Seller Knocked at Midnight. My Daughter Already Wore One.",
+ "format": "local-legend",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "midnight"
+ ],
+ "glitch": [
+  "march"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "bangle"
+  },
+  {
+   "type": "heartbeat",
+   "at": "meera"
+  },
+  {
+   "type": "sting",
+   "at": "pihu"
+  },
+  {
+   "type": "sting",
+   "at": "march"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "behind-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "march-0.8"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "DADI DIED",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "IN MARCH.",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Open the door or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "BANGLE SELLER",
+   "AT MIDNIGHT"
+  ],
+  "sub": "Dadi said never answer"
+ },
+ "question": "Open the door or run?",
+ "kind": "local-legend",
+ "hook": {
+  "lines": [
+   "BANGLE SELLER",
+   "AT MIDNIGHT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "A Bangle Seller Knocked at Midnight. My Daughter Already Wore One. #creepy #horror",
+  "playlist": "scary",
+  "description": "A bangle seller knocked at midnight. Dadi had warned Meera never to answer. Pihu was already wearing a new bangle.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "आधी रात चूड़ी वाला आया। बेटी के हाथ में नई चूड़ी थी #creepy #horror",
+    "description": "दादी ने कहा था: आधी रात की दस्तक पर दरवाज़ा मत खोलना।\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "நள்ளிரவில் வளையல் வியாபாரி வந்தான். மகள் கையில் புதிய வளையல் #creepy #horror",
+    "description": "பாட்டி சொன்னார்: நள்ளிரவு தட்டலுக்கு கதவைத் திறக்காதே.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "అర్ధరాత్రి గాజుల వ్యాపారి వచ్చాడు. కూతురి చేతిలో కొత్త గాజు #creepy #horror",
+    "description": "అమ్మమ్మ చెప్పింది: అర్ధరాత్రి తలుపు తట్టితే తెరవకు.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মাঝরাতে চুড়িওয়ালা এল। মেয়ের হাতে নতুন চুড়ি #creepy #horror",
+    "description": "ঠাকুমা বলতেন: মাঝরাতের কড়া নাড়ায় সাড়া দিও না।\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मध्यरात्री बांगडीवाला आला. मुलीच्या हातात नवी बांगडी #creepy #horror",
+    "description": "आजी म्हणायची: मध्यरात्रीच्या ठकठकीला दार उघडू नकोस.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آدھی رات چوڑی والا آیا۔ بیٹی کے ہاتھ میں نئی چوڑی تھی #creepy #horror",
+    "description": "دادی کہتی تھیں: آدھی رات کی دستک پر دروازہ مت کھولنا۔\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "May Kumatok na Tindero ng Bangle sa Hatinggabi. May Bago Nang Bangle ang Anak Ko #creepy #horror",
+    "description": "Sabi ni Lola: huwag buksan ang pinto sa katok ng hatinggabi.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Penjual Gelang Mengetuk Tengah Malam. Putriku Sudah Memakai Satu #creepy #horror",
+    "description": "Kata nenek: jangan buka pintu saat ada ketukan tengah malam.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Penjual Gelang Mengetuk Tengah Malam. Anak Saya Sudah Pakai Satu #creepy #horror",
+    "description": "Nenek pesan: jangan buka pintu bila ada ketukan tengah malam.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သန်းခေါင်မှာ လက်ကောက်သည် ခေါက်တယ်။ သမီးလက်မှာ အသစ်ပါပြီ #creepy #horror",
+    "description": "အဘွားပြောခဲ့တယ်: သန်းခေါင်ခေါက်သံကို မဖွင့်ပါနဲ့။\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "พ่อค้ากำไลเคาะประตูตอนเที่ยงคืน ลูกสาวใส่กำไลใหม่แล้ว #creepy #horror",
+    "description": "คุณยายเตือน: อย่าเปิดประตูเมื่อมีเสียงเคาะตอนเที่ยงคืน\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Người Bán Vòng Gõ Cửa Nửa Đêm. Con Gái Tôi Đã Đeo Một Chiếc #creepy #horror",
+    "description": "Bà dặn: đừng mở cửa khi có tiếng gõ nửa đêm.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Un Vendedor de Pulseras Llamó a Medianoche. Mi Hija Ya Tenía Una #creepy #horror",
+    "description": "La abuela decía: no abras ante un golpe de medianoche.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Um Vendedor de Pulseiras Bateu à Meia-Noite. Minha Filha Já Usava Uma #creepy #horror",
+    "description": "A avó avisava: não abra para batidas à meia-noite.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Un Vendeur de Bracelets a Frappé à Minuit. Ma Fille en Portait Déjà Un #creepy #horror",
+    "description": "Grand-mère disait: n'ouvre jamais à un coup de minuit.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Ein Armreifverkäufer Klopfte um Mitternacht. Meine Tochter Trug Schon Einen #creepy #horror",
+    "description": "Oma warnte: Öffne nie bei einem Klopfen um Mitternacht.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Un Venditore di Bracciali Bussò a Mezzanotte. Mia Figlia Ne Portava Già Uno #creepy #horror",
+    "description": "La nonna avvertiva: non aprire a un bussare di mezzanotte.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Een Armbandverkoper Klopte om Middernacht. Mijn Dochter Droeg Er Al Een #creepy #horror",
+    "description": "Oma waarschuwde: open nooit voor middernachtelijk geklop.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "En Armbandsförsäljare Knackade vid Midnatt. Min Dotter Bar Redan Ett #creepy #horror",
+    "description": "Mormor varnade: öppna aldrig för knackningar vid midnatt.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Sprzedawca Bransoletek Zapukał o Północy. Moja Córka Już Jedną Miała #creepy #horror",
+    "description": "Babcia ostrzegała: nie otwieraj na pukanie o północy.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Продавец Браслетов Постучал в Полночь. На Дочери Уже Был Браслет #creepy #horror",
+    "description": "Бабушка предупреждала: не открывай на полуночный стук.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Bileklik Satıcısı Gece Yarısı Kapıyı Çaldı. Kızımda Zaten Biri Vardı #creepy #horror",
+    "description": "Babaanne uyarırdı: gece yarısı vuran kapıyı açma.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "بائع أساور طرق الباب منتصف الليل. ابنتي كانت ترتدي واحدة #creepy #horror",
+    "description": "حذّرت الجدة: لا تفتحي لطرقة منتصف الليل.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "真夜中に腕輪売りがノックした。娘はもう腕輪をしていた #creepy #horror",
+    "description": "祖母は言った。真夜中のノックには出てはいけない。\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "한밤중 팔찌 장수가 문을 두드렸다. 딸은 이미 팔찌를 끼고 있었다 #creepy #horror",
+    "description": "할머니는 말했다. 한밤의 노크엔 문을 열지 마.\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "午夜手镯小贩敲门。女儿手上已经戴着一只 #creepy #horror",
+    "description": "奶奶警告过：午夜敲门千万别开。\n\nOpen the door or run? Tell me in the comments 👇\n📤 Send this to the friend who never answers a late-night knock 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

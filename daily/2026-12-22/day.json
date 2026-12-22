@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "order": [
+  "bangle-seller"
+ ],
+ "schedule": {
+  "bangle-seller": "2026-12-22T12:30:00+05:30"
+ },
+ "clips": {
+  "bangle-seller": [
+   {
+    "ai": "A front door in a dark Indian apartment hallway, a thin shadow of a man with a cloth bundle of glass bangles visible through the frosted glass panel, teal night light, door chain on",
+    "key": true,
+    "motion": "the shadow slowly lifts a hand and knocks, the bangles jingling faintly",
+    "move": "dolly-in",
+    "fallback": "dark door night"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing frozen in a dark hallway, hand over her mouth, glancing at the door, an old framed photo of her late Dadi on the wall, amber lamp light",
+    "motion": "Meera slowly steps back, holding her breath",
+    "move": "pan-left",
+    "fallback": "woman hallway night"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress holding her pink rabbit and a single red glass bangle on her wrist, standing in a dark bedroom doorway, Kaali the black cat hissing beside her, teal moonlight",
+    "motion": "Pihu slowly raises her wrist to show the bangle while Kaali's fur rises",
+    "move": "dolly-in",
+    "fallback": "child bedroom dark"
+   },
+   {
+    "ai": "An old Indian grandmother in a white sari standing in the shadows of a dark hallway behind Pihu, face hidden in shadow, one arm full of red glass bangles, faint teal light",
+    "key": true,
+    "motion": "the grandmother's silhouette slowly steps forward and raises her bangled hand toward Pihu's shoulder",
+    "move": "rise",
+    "fallback": "dark figure hallway"
+   }
+  ]
+ }
+}
