@@ -1,31 +1,19 @@
 {
- "updated": "2026-12-22 14:52 IST",
+ "updated": "2026-12-23 14:28 IST",
  "median_views": 11,
- "n": 14,
+ "n": 12,
  "top": [
   {
-   "title": "Bedtime Story · Pt 2: My Own Voice Said Yes From the Doorway",
+   "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
    "views": 953,
    "x_median": 86.6,
-   "published": "2026-12-08 19:30"
-  },
-  {
-   "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
-   "views": 952,
-   "x_median": 86.5,
    "published": "2026-12-19 12:30"
   },
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 860,
-   "x_median": 78.2,
+   "views": 937,
+   "x_median": 85.2,
    "published": "2026-12-16 12:30"
-  },
-  {
-   "title": "Bedtime Story · Pt 1: She Said: The Father Opens the Door",
-   "views": 87,
-   "x_median": 7.9,
-   "published": "2026-12-08 18:00"
   },
   {
    "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her.",
@@ -38,32 +26,38 @@
    "views": 13,
    "x_median": 1.2,
    "published": "2026-12-11 12:30"
+  },
+  {
+   "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
+   "views": 11,
+   "x_median": 1.0,
+   "published": "2026-12-17 12:30"
+  },
+  {
+   "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs.",
+   "views": 11,
+   "x_median": 1.0,
+   "published": "2026-12-12 12:30"
   }
  ],
  "bottom": [
   {
-   "title": "My Daughter Waved From Our Window. She Was in the Car.",
-   "views": 3,
-   "x_median": 0.3,
-   "published": "2026-12-09 12:30"
+   "title": "My Cat Hissed at My Daughter's Shadow. It Kept Walking.",
+   "views": 1,
+   "x_median": 0.1,
+   "published": "2026-12-20 12:30"
   },
   {
-   "title": "My Cat Hissed at My Daughter's Shadow. It Kept Walking.",
-   "views": 3,
-   "x_median": 0.3,
-   "published": "2026-12-20 12:30"
+   "title": "Two Daughters Called Me From the Stairs. I Have One.",
+   "views": 2,
+   "x_median": 0.2,
+   "published": "2026-12-21 12:30"
   },
   {
    "title": "A Hand Stroked My Hair All Night. Mom Lives 300 Miles Away.",
    "views": 6,
    "x_median": 0.5,
    "published": "2026-12-10 12:30"
-  },
-  {
-   "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
-   "views": 6,
-   "x_median": 0.5,
-   "published": "2026-12-17 12:30"
   },
   {
    "title": "My Daughter Was Beside Me. A Lullaby Hummed From Her Room.",
@@ -76,6 +70,12 @@
    "views": 9,
    "x_median": 0.8,
    "published": "2026-12-15 12:30"
+  },
+  {
+   "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It.",
+   "views": 10,
+   "x_median": 0.9,
+   "published": "2026-12-14 12:30"
   }
  ]
 }
