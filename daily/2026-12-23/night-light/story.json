@@ -1,0 +1,258 @@
+{
+ "title": "I Unplugged My Daughter's Night-Light. The Room Stayed Lit.",
+ "format": "rules",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "unplug"
+ ],
+ "glitch": [
+  "wall"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "meera"
+  },
+  {
+   "type": "sting",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "wall"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "wall-0.5"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "NO ONE WAS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "STANDING THERE.",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    }
+   ],
+   "footer": {
+    "text": "Plug it back in or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "NEVER UNPLUG",
+   "HER NIGHT-LIGHT"
+  ],
+  "sub": "the room stayed lit"
+ },
+ "question": "Plug it back in or run?",
+ "kind": "rules",
+ "hook": {
+  "lines": [
+   "NEVER UNPLUG",
+   "HER NIGHT-LIGHT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "I Unplugged My Daughter's Night-Light. The Room Stayed Lit. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi warned Meera never to unplug Pihu's night-light. Meera did. The room stayed lit, and something was bending over the bed.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "मैंने बेटी की नाइट-लाइट निकाली। कमरा फिर भी रोशन रहा #creepy #horror",
+    "description": "दादी ने कहा था: पिहू की नाइट-लाइट कभी मत बंद करना।\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகளின் நைட்-லைட்டை பிடுங்கினேன். அறை இன்னும் ஒளிர்ந்தது #creepy #horror",
+    "description": "பாட்டி சொன்னார்: பிஹுவின் இரவு விளக்கை அணைக்காதே.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురి నైట్-లైట్ తీసేశాను. గది ఇంకా వెలుగుతూనే ఉంది #creepy #horror",
+    "description": "అమ్మమ్మ చెప్పింది: పిహు నైట్-లైట్ ఎప్పుడూ ఆపకు.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ের নাইট-লাইট খুলে দিলাম। ঘর তবু আলোয় ভরা #creepy #horror",
+    "description": "ঠাকুমা বলতেন: পিহুর নাইট-লাইট কখনও বন্ধ কোরো না।\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलीचा नाईट-लाईट काढला. खोली तरीही उजळलेली #creepy #horror",
+    "description": "आजी म्हणाली होती: पिहूचा नाईट-लाईट कधी बंद करू नकोस.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "میں نے بیٹی کی نائٹ لائٹ نکالی۔ کمرہ پھر بھی روشن رہا #creepy #horror",
+    "description": "دادی نے کہا تھا: پیہو کی نائٹ لائٹ کبھی بند مت کرنا۔\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Hinugot Ko ang Night-Light ng Anak Ko. Maliwanag Pa Rin ang Kuwarto #creepy #horror",
+    "description": "Babala ni Lola: huwag kailanman hugutin ang night-light ni Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kucabut Lampu Tidur Putriku. Kamarnya Tetap Terang #creepy #horror",
+    "description": "Kata nenek: jangan pernah cabut lampu tidur Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Saya Cabut Lampu Tidur Anak Saya. Bilik Masih Terang #creepy #horror",
+    "description": "Nenek pesan: jangan sekali-kali cabut lampu tidur Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးရဲ့ညမီးကို ဖြုတ်လိုက်တယ်။ အခန်းက ဆက်လင်းနေတယ် #creepy #horror",
+    "description": "အဘွားသတိပေးခဲ့တယ်: ပီဟူ့ညမီးကို ဘယ်တော့မှ မဖြုတ်ပါနဲ့။\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ฉันถอดปลั๊กไฟกลางคืนของลูกสาว ห้องยังสว่างอยู่ #creepy #horror",
+    "description": "คุณยายเตือน: อย่าถอดปลั๊กไฟกลางคืนของปีหู\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tôi Rút Đèn Ngủ Của Con Gái. Căn Phòng Vẫn Sáng #creepy #horror",
+    "description": "Bà dặn: đừng bao giờ rút đèn ngủ của Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Desenchufé la Luz Nocturna de Mi Hija. El Cuarto Siguió Iluminado #creepy #horror",
+    "description": "La abuela advirtió: nunca desenchufes la luz de Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Desliguei a Luz de Presença da Minha Filha. O Quarto Continuou Aceso #creepy #horror",
+    "description": "A avó avisou: nunca desligue a luz de Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "J'ai Débranché la Veilleuse de Ma Fille. La Chambre Est Restée Éclairée #creepy #horror",
+    "description": "Grand-mère avait prévenu: ne débranche jamais la veilleuse de Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Ich Zog das Nachtlicht Meiner Tochter. Das Zimmer Blieb Hell #creepy #horror",
+    "description": "Oma warnte: Zieh nie Pihus Nachtlicht aus der Steckdose.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Ho Staccato la Luce Notturna di Mia Figlia. La Stanza È Rimasta Accesa #creepy #horror",
+    "description": "La nonna avvertiva: non staccare mai la luce di Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Ik Trok het Nachtlampje van Mijn Dochter Eruit. De Kamer Bleef Verlicht #creepy #horror",
+    "description": "Oma waarschuwde: trek nooit Pihu's nachtlampje eruit.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Jag Drog Ur Min Dotters Nattlampa. Rummet Förblev Upplyst #creepy #horror",
+    "description": "Mormor varnade: dra aldrig ur Pihus nattlampa.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Wyciągnąłem Lampkę Nocną Córki. Pokój Nadal Był Jasny #creepy #horror",
+    "description": "Babcia ostrzegała: nigdy nie wyłączaj lampki Pihu.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Я Выдернула Ночник Дочери. Комната Осталась Освещённой #creepy #horror",
+    "description": "Бабушка предупреждала: никогда не выключай ночник Пиху.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızımın Gece Lambasını Çektim. Oda Aydınlık Kaldı #creepy #horror",
+    "description": "Babaanne uyarmıştı: Pihu'nun gece lambasını asla çıkarma.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "سحبت مصباح ابنتي الليلي. بقيت الغرفة مضيئة #creepy #horror",
+    "description": "حذّرت الجدة: لا تفصلي مصباح بيهو الليلي أبداً.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘の常夜灯を抜いた。部屋は明るいままだった #creepy #horror",
+    "description": "祖母は言った。ピフの常夜灯は絶対に抜くな。\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸의 수면등을 뽑았다. 방은 여전히 환했다 #creepy #horror",
+    "description": "할머니는 경고했다. 피후의 수면등은 절대 뽑지 마.\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "我拔掉了女儿的小夜灯。房间依然亮着 #creepy #horror",
+    "description": "奶奶警告过：千万别拔掉皮乎的小夜灯。\n\nPlug it back in or run? Tell me in the comments 👇\n📤 Send this to the friend who sleeps with a night-light on 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

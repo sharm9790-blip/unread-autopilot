@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-23",
+ "order": [
+  "night-light"
+ ],
+ "schedule": {
+  "night-light": "2026-12-23T12:30:00+05:30"
+ },
+ "clips": {
+  "night-light": [
+   {
+    "ai": "A child's night-light lying unplugged on a dark bedroom floor beside a wall socket, yet the small bedroom still glows with soft amber light, close-up, teal shadows",
+    "key": true,
+    "motion": "the unplugged night-light's cord drifts slightly as the amber glow pulses once",
+    "move": "dolly-in",
+    "fallback": "night light dark room"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing in a dark bedroom doorway holding an unplugged night-light, looking confused at the glowing room, amber light on her face",
+    "motion": "Meera slowly lowers the night-light, her eyes widening",
+    "move": "pan-left",
+    "fallback": "woman doorway night"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress sitting up in bed hugging her pink rabbit, whispering with eyes half closed, Kaali the black cat with fur on end at the foot of the bed, amber glow",
+    "motion": "Pihu slowly turns her head toward the wall while Kaali's fur rises",
+    "move": "dolly-in",
+    "fallback": "child bedroom night"
+   },
+   {
+    "ai": "A tall thin black shadow on a bedroom wall bending over a small child's bed, no person casting it, amber glow, teal darkness, Pihu's rabbit on the pillow",
+    "key": true,
+    "motion": "the tall shadow on the wall slowly bends lower over the bed",
+    "move": "rise",
+    "fallback": "dark shadow wall"
+   }
+  ]
+ }
+}
