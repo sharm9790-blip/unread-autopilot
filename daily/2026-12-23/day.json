@@ -1,10 +1,10 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-28",
  "order": [
   "night-light"
  ],
  "schedule": {
-  "night-light": "2026-12-23T12:30:00+05:30"
+  "night-light": "2026-12-28T12:30:00+05:30"
  },
  "clips": {
   "night-light": [
@@ -35,5 +35,6 @@
     "fallback": "dark shadow wall"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-23"
 }

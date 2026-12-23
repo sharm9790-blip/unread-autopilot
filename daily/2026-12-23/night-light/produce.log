@@ -1,0 +1,142 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-23/night-light/clip_photo.jpg daily/2026-12-23/night-light/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-23/night-light/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-23/night-light/clip2_photo.jpg daily/2026-12-23/night-light/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-23/night-light/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-23/night-light/clip3_photo.jpg daily/2026-12-23/night-light/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-23/night-light/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-23/night-light/clip4_photo.jpg daily/2026-12-23/night-light/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-23/night-light/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-23/night-light --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=37  spoken=20.9s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-23/night-light
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x557474160a80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x557474160700] Error muxing a packet
+[out#0/rawvideo @ 0x557474160700] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x557474160700] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x557474160700] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x557474160700] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-23/night-light
+done daily/2026-12-23/night-light/short.mp4  23.9s  106 MB
+
+[vost#0:0/rawvideo @ 0x5563e5b099c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5563e5b09640] Error muxing a packet
+[out#0/rawvideo @ 0x5563e5b09640] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5563e5b09640] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x564527f95b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x564527f95800] Error muxing a packet
+[out#0/rawvideo @ 0x564527f95800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x564527f95800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x562e934dfa80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x562e934df700] Error muxing a packet
+[out#0/rawvideo @ 0x562e934df700] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x562e934df700] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55d58dcefb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55d58dcef800] Error muxing a packet
+[out#0/rawvideo @ 0x55d58dcef800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55d58dcef800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5563e5b09640] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5563e5b09640] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55d58dcef800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55d58dcef800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x564527f95800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x564527f95800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x562e934df700] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x562e934df700] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-23/night-light --publish-at 2026-12-28T12:30:00+05:30
+uploading 7%
+uploading 15%
+uploading 23%
+uploading 31%
+uploading 39%
+uploading 47%
+uploading 55%
+uploading 63%
+uploading 70%
+uploading 78%
+uploading 86%
+uploading 94%
+{
+ "id": "0yQnr3Q1QAE",
+ "url": "https://youtube.com/shorts/0yQnr3Q1QAE",
+ "privacy": "private",
+ "title": "I Unplugged My Daughter's Night-Light. The Room Stayed Lit. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
