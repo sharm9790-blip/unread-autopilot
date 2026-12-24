@@ -1,10 +1,10 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-29",
  "order": [
   "shoes-bed"
  ],
  "schedule": {
-  "shoes-bed": "2026-12-24T12:30:00+05:30"
+  "shoes-bed": "2026-12-29T12:30:00+05:30"
  },
  "clips": {
   "shoes-bed": [
@@ -35,5 +35,6 @@
     "fallback": "muddy footprints floor"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-24"
 }

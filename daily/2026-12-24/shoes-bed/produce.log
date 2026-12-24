@@ -1,0 +1,141 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-24/shoes-bed/clip_photo.jpg daily/2026-12-24/shoes-bed/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-24/shoes-bed/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-24/shoes-bed/clip2_photo.jpg daily/2026-12-24/shoes-bed/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-24/shoes-bed/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-24/shoes-bed/clip3_photo.jpg daily/2026-12-24/shoes-bed/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-24/shoes-bed/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-24/shoes-bed/clip4_photo.jpg daily/2026-12-24/shoes-bed/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-24/shoes-bed/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-24/shoes-bed --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=40  spoken=19.2s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-24/shoes-bed
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x55c777746a40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55c7777466c0] Error muxing a packet
+[out#0/rawvideo @ 0x55c7777466c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55c7777466c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55c7777466c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55c7777466c0] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-24/shoes-bed
+done daily/2026-12-24/shoes-bed/short.mp4  22.2s  100 MB
+
+[vost#0:0/rawvideo @ 0x55ff3177da40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x555e4c62eb80] [out#0/rawvideo @ 0x55ff3177d6c0] Error muxing a packet
+Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x55ff3177d6c0] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x555e4c62e800] Error muxing a packet
+[out#0/rawvideo @ 0x555e4c62e800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x555e4c62e800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55ff3177d6c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x564d3d004b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x564d3d004800] Error muxing a packet
+[out#0/rawvideo @ 0x564d3d004800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x564d3d004800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55cd5e2ebb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55cd5e2eb800] Error muxing a packet
+[out#0/rawvideo @ 0x55cd5e2eb800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55cd5e2eb800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x564d3d004800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x564d3d004800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55cd5e2eb800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55cd5e2eb800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55ff3177d6c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55ff3177d6c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x555e4c62e800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x555e4c62e800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-24/shoes-bed --publish-at 2026-12-29T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 25%
+uploading 33%
+uploading 41%
+uploading 50%
+uploading 58%
+uploading 66%
+uploading 75%
+uploading 83%
+uploading 91%
+{
+ "id": "Ag0r8xXuEr8",
+ "url": "https://youtube.com/shorts/Ag0r8xXuEr8",
+ "privacy": "private",
+ "title": "I Turned My Daughter's Shoes Toward Her Bed. Something Wore Them. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
