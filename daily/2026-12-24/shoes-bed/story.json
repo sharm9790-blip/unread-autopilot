@@ -1,0 +1,263 @@
+{
+ "title": "I Turned My Daughter's Shoes Toward Her Bed. Something Wore Them.",
+ "format": "local-legend",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "warm"
+ ],
+ "glitch": [
+  "muddy"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "meera"
+  },
+  {
+   "type": "sting",
+   "at": "whispered"
+  },
+  {
+   "type": "sting",
+   "at": "muddy"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "meera-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "muddy-0.1"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "SHE WALKED",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "BACK TO",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "HER BED.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Move the shoes or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "SHOES AT HER",
+   "BED? NEVER."
+  ],
+  "sub": "the shoes were warm"
+ },
+ "question": "Move the shoes or run?",
+ "kind": "local-legend",
+ "hook": {
+  "lines": [
+   "SHOES AT HER",
+   "BED? NEVER."
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "I Turned My Daughter's Shoes Toward Her Bed. Something Wore Them. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi warned Meera never to point shoes at a sleeping child's bed. Meera forgot. At dawn, Pihu's shoes were warm.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "मैंने बेटी के जूते उसके बिस्तर की ओर रखे। किसी ने पहन लिए #creepy #horror",
+    "description": "दादी ने कहा था: सोते बच्चे के बिस्तर की ओर जूते मत रखना।\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "மகளின் செருப்பை படுக்கை பக்கம் வைத்தேன். யாரோ அணிந்தார்கள் #creepy #horror",
+    "description": "பாட்டி சொன்னார்: தூங்கும் குழந்தையின் படுக்கையை நோக்கி செருப்பை வைக்காதே.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కూతురి చెప్పులు మంచం వైపు పెట్టాను. ఎవరో వేసుకున్నారు #creepy #horror",
+    "description": "అమ్మమ్మ చెప్పింది: నిద్రపోయే పిల్ల మంచం వైపు చెప్పులు పెట్టకు.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "মেয়ের জুতো বিছানার দিকে রাখলাম। কেউ পরে নিল #creepy #horror",
+    "description": "ঠাকুমা বলতেন: ঘুমন্ত শিশুর বিছানার দিকে জুতো রেখো না।\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "मुलीचे बूट तिच्या अंथरुणाकडे ठेवले. कोणीतरी घातले #creepy #horror",
+    "description": "आजी म्हणाली होती: झोपलेल्या मुलाच्या अंथरुणाकडे बूट ठेवू नकोस.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "میں نے بیٹی کے جوتے اس کے بستر کی طرف رکھے۔ کسی نے پہن لیے #creepy #horror",
+    "description": "دادی نے کہا تھا: سوتے بچے کے بستر کی طرف جوتے مت رکھنا۔\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Itinapat Ko ang Sapatos ng Anak Ko sa Kama Niya. May Nagsuot #creepy #horror",
+    "description": "Babala ni Lola: huwag itapat ang sapatos sa kama ng natutulog na bata.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kuhadapkan Sepatu Putriku ke Ranjangnya. Ada yang Memakainya #creepy #horror",
+    "description": "Kata nenek: jangan hadapkan sepatu ke ranjang anak yang tidur.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Saya Hadapkan Kasut Anak ke Katilnya. Ada yang Memakainya #creepy #horror",
+    "description": "Nenek pesan: jangan hadapkan kasut ke katil anak yang tidur.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "သမီးရဲ့ဖိနပ်ကို အိပ်ရာဘက်လှည့်ထားမိတယ်။ တစ်ယောက်ယောက်စီးသွားတယ် #creepy #horror",
+    "description": "အဘွားသတိပေးခဲ့တယ်: အိပ်နေတဲ့ကလေးအိပ်ရာဘက် ဖိနပ်မလှည့်ထားနဲ့။\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ฉันวางรองเท้าลูกสาวหันไปทางเตียง มีใครบางคนใส่มัน #creepy #horror",
+    "description": "คุณยายเตือน: อย่าวางรองเท้าหันไปทางเตียงเด็กที่หลับอยู่\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Tôi Quay Giày Con Gái Về Phía Giường. Có Ai Đó Đã Mang Nó #creepy #horror",
+    "description": "Bà dặn: đừng quay giày về phía giường đứa trẻ đang ngủ.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Apunté los Zapatos de Mi Hija a Su Cama. Alguien Se los Puso #creepy #horror",
+    "description": "La abuela advirtió: nunca apuntes zapatos hacia la cama de un niño dormido.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Virei os Sapatos da Minha Filha para a Cama. Alguém os Calçou #creepy #horror",
+    "description": "A avó avisou: nunca vire sapatos para a cama de uma criança dormindo.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "J'ai Tourné les Chaussures de Ma Fille Vers Son Lit. Quelqu'un les a Portées #creepy #horror",
+    "description": "Grand-mère avait prévenu: jamais de chaussures vers le lit d'un enfant endormi.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Ich Stellte die Schuhe Meiner Tochter Zum Bett. Jemand Trug Sie #creepy #horror",
+    "description": "Oma warnte: Stell nie Schuhe in Richtung des Betts eines schlafenden Kindes.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Ho Girato le Scarpe di Mia Figlia Verso il Letto. Qualcuno le Ha Indossate #creepy #horror",
+    "description": "La nonna avvertiva: mai scarpe verso il letto di un bambino che dorme.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Ik Richtte de Schoenen van Mijn Dochter op Haar Bed. Iemand Droeg Ze #creepy #horror",
+    "description": "Oma waarschuwde: richt nooit schoenen op het bed van een slapend kind.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Jag Vände Min Dotters Skor Mot Sängen. Någon Hade Dem På Sig #creepy #horror",
+    "description": "Mormor varnade: rikta aldrig skor mot ett sovande barns säng.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Ustawiłem Buty Córki W Stronę Łóżka. Ktoś Je Założył #creepy #horror",
+    "description": "Babcia ostrzegała: nigdy nie kieruj butów w stronę łóżka śpiącego dziecka.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Я Повернула Туфли Дочери К Кровати. Кто-то Их Надел #creepy #horror",
+    "description": "Бабушка предупреждала: никогда не ставь обувь носками к кровати спящего ребёнка.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kızımın Ayakkabılarını Yatağına Çevirdim. Birisi Giymiş #creepy #horror",
+    "description": "Babaanne uyarmıştı: uyuyan çocuğun yatağına ayakkabı çevirme.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "وجّهت حذاء ابنتي نحو سريرها. شخص ما لبسه #creepy #horror",
+    "description": "حذّرت الجدة: لا توجّهي الحذاء نحو سرير طفل نائم.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "娘の靴をベッドに向けて置いた。誰かが履いていた #creepy #horror",
+    "description": "祖母は言った。寝ている子のベッドに靴を向けてはいけない。\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "딸의 신발을 침대 쪽으로 놓았다. 누군가 신었다 #creepy #horror",
+    "description": "할머니는 경고했다. 잠든 아이의 침대 쪽으로 신발을 놓지 마.\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "我把女儿的鞋朝向她的床。有人穿过了 #creepy #horror",
+    "description": "奶奶警告过：千万别把鞋朝着熟睡孩子的床。\n\nMove the shoes or run? Tell me in the comments 👇\n📤 Send this to the friend who leaves shoes by the kid's bed 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

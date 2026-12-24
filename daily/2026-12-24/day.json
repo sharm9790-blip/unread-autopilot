@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "order": [
+  "shoes-bed"
+ ],
+ "schedule": {
+  "shoes-bed": "2026-12-24T12:30:00+05:30"
+ },
+ "clips": {
+  "shoes-bed": [
+   {
+    "ai": "Pihu's small red school shoes on a dark bedroom floor pointing toward her bed, a faint warm breath of mist rising from them, teal shadows, close-up",
+    "key": true,
+    "motion": "faint mist slowly curls out of the small shoes as the laces twitch",
+    "move": "dolly-in",
+    "fallback": "shoes dark floor"
+   },
+   {
+    "ai": "Meera in blue scrubs and grey cardigan in a dim bedroom doorway at dawn, kneeling to touch Pihu's shoes, worried face, grey light",
+    "motion": "Meera slowly pulls her hand back from the shoes",
+    "move": "pan-left",
+    "fallback": "woman bedroom dawn"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress sitting up in bed hugging her pink rabbit, pointing at a window, Kaali the black cat with fur on end on the blanket, dim blue light",
+    "motion": "Pihu slowly points toward the window while Kaali's fur rises",
+    "move": "dolly-in",
+    "fallback": "child bedroom night"
+   },
+   {
+    "ai": "Muddy small footprints crossing a dark bedroom floor and ending at the edge of a pillow where Meera sleeps, a tall thin shadow of a woman at the window behind, teal darkness",
+    "key": true,
+    "motion": "the tall shadow at the window slowly turns its head toward the pillow",
+    "move": "rise",
+    "fallback": "muddy footprints floor"
+   }
+  ]
+ }
+}
