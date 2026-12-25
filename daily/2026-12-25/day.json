@@ -1,10 +1,10 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-30",
  "order": [
   "sitter-photo"
  ],
  "schedule": {
-  "sitter-photo": "2026-12-25T12:30:00+05:30"
+  "sitter-photo": "2026-12-30T12:30:00+05:30"
  },
  "clips": {
   "sitter-photo": [
@@ -35,5 +35,6 @@
     "fallback": "dark hand reaching"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-25"
 }
