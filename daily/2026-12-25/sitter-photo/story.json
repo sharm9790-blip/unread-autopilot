@@ -1,0 +1,263 @@
+{
+ "title": "The Sitter Sent a Photo of My Daughter Asleep. She Left at 8.",
+ "format": "found-message",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "pale"
+ ],
+ "glitch": [
+  "reached"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "3"
+  },
+  {
+   "type": "heartbeat",
+   "at": "asleep"
+  },
+  {
+   "type": "sting",
+   "at": "pale"
+  },
+  {
+   "type": "sting",
+   "at": "reached"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "asleep-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "pale-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "reached-0.2"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "THE HAND",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "WAS INSIDE",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "THE ROOM.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Call home or run?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "3 AM PHOTO",
+   "SHE LEFT AT 8"
+  ],
+  "sub": "who tucked her in?"
+ },
+ "question": "Call home or run?",
+ "kind": "found-message",
+ "hook": {
+  "lines": [
+   "3 AM PHOTO",
+   "SHE LEFT AT 8"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "The Sitter Sent a Photo of My Daughter Asleep. She Left at 8. #creepy #horror",
+  "playlist": "scary",
+  "description": "At 3 AM, the sitter sent Meera a photo of Pihu asleep. The sitter had left at eight.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "आया ने बेटी की सोते हुए फोटो भेजी। वह तो 8 बजे चली गई थी #creepy #horror",
+    "description": "रात 3 बजे आया ने मीरा को फोटो भेजी।\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "ஆயா மகள் தூங்கும் படத்தை அனுப்பினார். அவர் 8 மணிக்கே போய்விட்டார் #creepy #horror",
+    "description": "அதிகாலை 3 மணிக்கு ஆயா மீராவுக்கு ஒரு படம் அனுப்பினார்.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "ఆయా కూతురు నిద్రపోతున్న ఫోటో పంపింది. ఆమె 8కే వెళ్ళిపోయింది #creepy #horror",
+    "description": "తెల్లవారుజామున 3 గంటలకు ఆయా మీరాకు ఫోటో పంపింది.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "আয়া মেয়ের ঘুমন্ত ছবি পাঠাল। সে তো ৮টায় চলে গেছে #creepy #horror",
+    "description": "রাত ৩টায় আয়া মীরাকে একটা ছবি পাঠাল।\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "आयाने मुलीचा झोपलेला फोटो पाठवला. ती तर ८ वाजताच गेली होती #creepy #horror",
+    "description": "रात्री ३ वाजता आयाने मीराला फोटो पाठवला.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "آیا نے بیٹی کی سوتی ہوئی تصویر بھیجی۔ وہ تو آٹھ بجے چلی گئی تھی #creepy #horror",
+    "description": "رات 3 بجے آیا نے میرا کو تصویر بھیجی۔\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Nagpadala ng Larawan ang Yaya ng Anak Kong Tulog. Umalis Siya ng 8 #creepy #horror",
+    "description": "Alas-3 ng madaling araw, nagpadala ang yaya ng larawan kay Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Pengasuh Mengirim Foto Putriku yang Tidur. Dia Pulang Jam 8 #creepy #horror",
+    "description": "Pukul 3 pagi, pengasuh mengirim foto kepada Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Pengasuh Hantar Gambar Anak Saya Tidur. Dia Balik Pukul 8 #creepy #horror",
+    "description": "Pukul 3 pagi, pengasuh menghantar gambar kepada Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကလေးထိန်းက သမီးအိပ်နေတဲ့ ဓာတ်ပုံပို့တယ်။ သူ ၈ နာရီကပဲ ပြန်သွားပြီ #creepy #horror",
+    "description": "မနက် ၃ နာရီမှာ ကလေးထိန်းက မီရာကို ဓာတ်ပုံပို့ခဲ့တယ်။\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "พี่เลี้ยงส่งรูปลูกสาวหลับมา แต่เธอกลับไปตั้งแต่ 8 โมง #creepy #horror",
+    "description": "ตี 3 พี่เลี้ยงส่งรูปให้มีราดู\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Cô Trông Trẻ Gửi Ảnh Con Gái Đang Ngủ. Cô Về Từ 8 Giờ #creepy #horror",
+    "description": "3 giờ sáng, cô trông trẻ gửi cho Meera một bức ảnh.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "La Niñera Envió una Foto de Mi Hija Dormida. Se Fue a las 8 #creepy #horror",
+    "description": "A las 3 de la madrugada, la niñera le envió una foto a Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "A Babá Mandou Foto da Minha Filha Dormindo. Ela Saiu às 8 #creepy #horror",
+    "description": "Às 3 da manhã, a babá mandou uma foto para a Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "La Baby-sitter a Envoyé une Photo de Ma Fille Endormie. Elle Était Partie à 8h #creepy #horror",
+    "description": "À 3 h du matin, la baby-sitter a envoyé une photo à Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Die Babysitterin Schickte ein Foto Meiner Schlafenden Tochter. Sie Ging um 8 #creepy #horror",
+    "description": "Um 3 Uhr nachts schickte die Babysitterin Meera ein Foto.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Babysitter Ha Mandato una Foto di Mia Figlia che Dorme. Era Uscita alle 8 #creepy #horror",
+    "description": "Alle 3 di notte la babysitter ha mandato una foto a Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Oppas Stuurde een Foto van Mijn Slapende Dochter. Ze Ging om 8 Uur #creepy #horror",
+    "description": "Om 3 uur 's nachts stuurde de oppas Meera een foto.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Barnvakten Skickade en Bild på Min Sovande Dotter. Hon Gick Klockan 8 #creepy #horror",
+    "description": "Klockan 3 på natten skickade barnvakten en bild till Meera.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Niania Przysłała Zdjęcie Śpiącej Córki. Wyszła o 8 #creepy #horror",
+    "description": "O 3 w nocy niania wysłała Meerze zdjęcie.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Няня Прислала Фото Спящей Дочери. Она Ушла в 8 #creepy #horror",
+    "description": "В 3 часа ночи няня прислала Мире фото.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Bakıcı Uyuyan Kızımın Fotoğrafını Gönderdi. Saat 8'de Gitmişti #creepy #horror",
+    "description": "Gece 3'te bakıcı Meera'ya bir fotoğraf gönderdi.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "أرسلت المربية صورة لابنتي نائمة. غادرت الساعة 8 #creepy #horror",
+    "description": "في الثالثة فجرًا أرسلت المربية صورة إلى ميرا.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "ベビーシッターが娘の寝顔の写真を送ってきた。彼女は8時に帰ったはず #creepy #horror",
+    "description": "午前3時、シッターがミーラに写真を送った。\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "보모가 잠든 딸의 사진을 보냈다. 그녀는 8시에 퇴근했다 #creepy #horror",
+    "description": "새벽 3시, 보모가 미라에게 사진을 보냈다.\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "保姆发来女儿熟睡的照片。她八点就走了 #creepy #horror",
+    "description": "凌晨3点，保姆给米拉发来一张照片。\n\nCall home or run? Tell me in the comments 👇\n📤 Send this to the friend who checks the nanny cam at 3 AM 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

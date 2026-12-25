@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-25",
+ "order": [
+  "sitter-photo"
+ ],
+ "schedule": {
+  "sitter-photo": "2026-12-25T12:30:00+05:30"
+ },
+ "clips": {
+  "sitter-photo": [
+   {
+    "ai": "Meera in blue scrubs and grey cardigan under a dim hospital corridor light, staring at a phone screen glowing in her hand, wide-eyed, teal shadows, close-up",
+    "key": true,
+    "motion": "Meera's eyes widen as the phone light flickers on her face",
+    "move": "dolly-in",
+    "fallback": "hospital corridor night"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress asleep in bed hugging her pink rabbit, Kaali the black cat sitting rigid on the blanket staring at the corner, dim blue night light",
+    "motion": "Kaali's ears turn slowly toward the dark corner of the room",
+    "move": "pan-left",
+    "fallback": "child bedroom night"
+   },
+   {
+    "ai": "A pale thin hand with long fingers tucking a blanket under sleeping Pihu's chin, the arm coming out of darkness beside the bed, teal and amber light",
+    "motion": "the pale hand slowly smooths the blanket and withdraws into the dark",
+    "move": "dolly-in",
+    "fallback": "dark bedroom hand"
+   },
+   {
+    "ai": "A pale thin hand reaching straight toward the camera lens from darkness above a child's bed, Pihu's pink rabbit in foreground, extreme close-up, teal darkness",
+    "key": true,
+    "motion": "the pale fingers slowly stretch toward the lens until they fill the frame",
+    "move": "rise",
+    "fallback": "dark hand reaching"
+   }
+  ]
+ }
+}
