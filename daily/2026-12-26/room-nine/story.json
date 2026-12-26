@@ -1,0 +1,263 @@
+{
+ "title": "The Camera Showed My Daughter Asleep at Home. She Screamed From Room 9.",
+ "format": "pick-one",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "screamed"
+ ],
+ "glitch": [
+  "whispered"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "never"
+  },
+  {
+   "type": "heartbeat",
+   "at": "screamed"
+  },
+  {
+   "type": "sting",
+   "at": "slept"
+  },
+  {
+   "type": "sting",
+   "at": "whispered"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "screamed-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "slept-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "whispered-0.2"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "THE CAMERA",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "WAS THE ONE",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "WHISPERING.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Which Pihu do you trust?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T OPEN",
+   "ROOM 9"
+  ],
+  "sub": "my daughter screamed inside"
+ },
+ "question": "Which Pihu do you trust?",
+ "kind": "pick-one",
+ "hook": {
+  "lines": [
+   "DON'T OPEN",
+   "ROOM 9"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "The Camera Showed My Daughter Asleep at Home. She Screamed From Room 9. #creepy #horror",
+  "playlist": "scary",
+  "description": "A nurse warned Meera never to open Room 9 after midnight. Then Pihu screamed from inside. Pihu was asleep at home.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "कैमरे में बेटी घर पर सो रही थी। वह कमरा 9 से चीखी #creepy #horror",
+    "description": "कमरा 9 से पिहू चीखी, पर मीरा के फोन में वह सो रही थी।\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "கேமராவில் மகள் வீட்டில் தூங்கினாள். அறை 9-ல் இருந்து அலறினாள் #creepy #horror",
+    "description": "அறை 9-ல் இருந்து பிஹு அலறினாள், ஆனால் போனில் அவள் தூங்கினாள்.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "కెమెరాలో కూతురు ఇంట్లో నిద్రపోతోంది. గది 9 నుంచి అరిచింది #creepy #horror",
+    "description": "గది 9 నుంచి పిహు అరిచింది, కానీ ఫోన్‌లో ఆమె నిద్రపోతోంది.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "ক্যামেরায় মেয়ে বাড়িতে ঘুমাচ্ছিল। ৯ নম্বর ঘর থেকে সে চিৎকার করল #creepy #horror",
+    "description": "৯ নম্বর ঘর থেকে পিহু চিৎকার করল, কিন্তু ফোনে সে ঘুমাচ্ছিল।\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "कॅमेऱ्यात मुलगी घरी झोपली होती. खोली ९ मधून ती ओरडली #creepy #horror",
+    "description": "खोली ९ मधून पिहू ओरडली, पण फोनमध्ये ती झोपली होती.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "کیمرے میں بیٹی گھر پر سو رہی تھی۔ وہ کمرہ 9 سے چیخی #creepy #horror",
+    "description": "کمرہ 9 سے پیہو چیخی، مگر فون میں وہ سو رہی تھی۔\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Tulog ang Anak Ko sa Camera. Sumigaw Siya Mula sa Room 9 #creepy #horror",
+    "description": "Sumigaw si Pihu mula sa Room 9, pero tulog siya sa camera ni Meera.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Kamera Menunjukkan Putriku Tidur di Rumah. Dia Menjerit dari Kamar 9 #creepy #horror",
+    "description": "Pihu menjerit dari Kamar 9, tapi di kamera ponsel Meera dia tidur.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Kamera Tunjuk Anak Saya Tidur di Rumah. Dia Menjerit dari Bilik 9 #creepy #horror",
+    "description": "Pihu menjerit dari Bilik 9, tetapi di kamera telefon Meera dia tidur.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ကင်မရာမှာ သမီးအိမ်မှာအိပ်နေတယ်။ အခန်း ၉ ကနေ အော်တယ် #creepy #horror",
+    "description": "အခန်း ၉ ထဲက ပီဟူအော်ပေမဲ့ ဖုန်းထဲမှာ သူအိပ်နေတယ်။\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "กล้องเห็นลูกสาวหลับที่บ้าน แต่เธอกรีดร้องจากห้อง 9 #creepy #horror",
+    "description": "ปีหูกรีดร้องจากห้อง 9 แต่ในกล้องมือถือของมีรา เธอหลับอยู่\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Camera Cho Thấy Con Gái Ngủ Ở Nhà. Con Hét Từ Phòng 9 #creepy #horror",
+    "description": "Pihu hét từ phòng 9, nhưng trên camera của Meera con bé đang ngủ.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "La Cámara Mostraba a Mi Hija Dormida en Casa. Gritó desde la Sala 9 #creepy #horror",
+    "description": "Pihu gritó desde la sala 9, pero en la cámara de Meera dormía en casa.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "A Câmera Mostrava Minha Filha Dormindo em Casa. Ela Gritou do Quarto 9 #creepy #horror",
+    "description": "Pihu gritou do quarto 9, mas na câmera de Meera ela dormia em casa.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "La Caméra Montrait Ma Fille Endormie. Elle a Hurlé de la Chambre 9 #creepy #horror",
+    "description": "Pihu a hurlé depuis la chambre 9, mais sur la caméra de Meera elle dormait.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Die Kamera Zeigte Meine Tochter Schlafend. Sie Schrie aus Zimmer 9 #creepy #horror",
+    "description": "Pihu schrie aus Zimmer 9, doch auf Meeras Kamera schlief sie zu Hause.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "La Telecamera Mostrava Mia Figlia che Dormiva. Ha Urlato dalla Stanza 9 #creepy #horror",
+    "description": "Pihu ha urlato dalla stanza 9, ma sulla telecamera di Meera dormiva a casa.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "De Camera Toonde Mijn Dochter Slapend. Ze Schreeuwde uit Kamer 9 #creepy #horror",
+    "description": "Pihu schreeuwde uit kamer 9, maar op Meera's camera sliep ze thuis.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Kameran Visade Min Dotter Sovande. Hon Skrek från Rum 9 #creepy #horror",
+    "description": "Pihu skrek från rum 9, men på Meeras kamera sov hon hemma.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Kamera Pokazywała Śpiącą Córkę w Domu. Krzyczała z Sali 9 #creepy #horror",
+    "description": "Pihu krzyczała z sali 9, ale na kamerze Meery spała w domu.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Камера Показывала Спящую Дочь Дома. Она Кричала из Палаты 9 #creepy #horror",
+    "description": "Пиху кричала из палаты 9, но на камере Миры она спала дома.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Kamera Kızımın Evde Uyuduğunu Gösterdi. 9. Odadan Çığlık Attı #creepy #horror",
+    "description": "Pihu 9. odadan çığlık attı ama Meera'nın kamerasında evde uyuyordu.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "أظهرت الكاميرا ابنتي نائمة في البيت. صرخت من الغرفة 9 #creepy #horror",
+    "description": "صرخت بيهو من الغرفة 9، لكن كاميرا ميرا أظهرتها نائمة في البيت.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "カメラでは娘は家で寝ていた。9号室から悲鳴が聞こえた #creepy #horror",
+    "description": "9号室からピフの悲鳴。でもミーラのカメラでは家で寝ていた。\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "카메라 속 딸은 집에서 자고 있었다. 9호실에서 비명이 들렸다 #creepy #horror",
+    "description": "9호실에서 피후가 비명을 질렀지만, 미라의 카메라 속 그녀는 자고 있었다.\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "监控里女儿在家熟睡。她却在9号房尖叫 #creepy #horror",
+    "description": "皮胡在9号房尖叫，但米拉的监控里她正在家睡觉。\n\nWhich Pihu do you trust? Tell me in the comments 👇\n📤 Send this to the friend who works night shifts 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}

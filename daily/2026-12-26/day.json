@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "order": [
+  "room-nine"
+ ],
+ "schedule": {
+  "room-nine": "2026-12-26T12:30:00+05:30"
+ },
+ "clips": {
+  "room-nine": [
+   {
+    "ai": "Meera in blue scrubs and grey cardigan standing in a dim hospital corridor before a closed door marked 9, hand hovering over the handle, teal shadows, amber light leaking under the door",
+    "key": true,
+    "motion": "Meera slowly reaches for the door handle as the light under the door flickers",
+    "move": "dolly-in",
+    "fallback": "hospital corridor night"
+   },
+   {
+    "ai": "Close-up of a closed hospital door marked 9 with a faint small handprint pressed on its frosted glass from inside, dim teal corridor",
+    "motion": "the small handprint slowly slides down the glass",
+    "move": "pan-left",
+    "fallback": "hospital door dark"
+   },
+   {
+    "ai": "A phone in Meera's hand showing a baby-monitor style camera view of Pihu in her yellow star nightdress asleep in bed hugging her pink rabbit, Kaali the black cat beside her, glowing in a dark corridor",
+    "motion": "Pihu on the screen breathes slowly while Kaali's ears twitch",
+    "move": "dolly-in",
+    "fallback": "phone screen dark"
+   },
+   {
+    "ai": "Extreme close-up of a phone screen in the dark showing Pihu's sleeping face with her eyes now open staring straight into the camera, teal glow on Meera's frightened face reflected in the glass",
+    "key": true,
+    "motion": "Pihu's eyes slowly open on the screen and stare into the lens",
+    "move": "rise",
+    "fallback": "dark phone screen"
+   }
+  ]
+ }
+}
