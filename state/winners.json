@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25 14:50 IST",
+ "updated": "2026-12-26 14:25 IST",
  "median_views": 14,
  "n": 12,
  "top": [
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 1142,
-   "x_median": 81.6,
+   "views": 1188,
+   "x_median": 84.9,
    "published": "2026-12-16 12:30"
   },
   {
@@ -23,14 +23,14 @@
   },
   {
    "title": "Two Daughters Called Me From the Stairs. I Have One.",
-   "views": 24,
-   "x_median": 1.7,
+   "views": 27,
+   "x_median": 1.9,
    "published": "2026-12-21 12:30"
   },
   {
    "title": "My Daughter Called Me From a Landline We Cut Off in June",
-   "views": 16,
-   "x_median": 1.1,
+   "views": 17,
+   "x_median": 1.2,
    "published": "2026-12-23 12:30"
   },
   {
@@ -46,6 +46,12 @@
    "views": 3,
    "x_median": 0.2,
    "published": "2026-12-20 12:30"
+  },
+  {
+   "title": "My Cat Blocked Me From My Daughter. She Said I Hugged Her Already.",
+   "views": 3,
+   "x_median": 0.2,
+   "published": "2026-12-24 12:30"
   },
   {
    "title": "My Daughter Was Beside Me. A Lullaby Hummed From Her Room.",
@@ -64,12 +70,6 @@
    "views": 10,
    "x_median": 0.7,
    "published": "2026-12-14 12:30"
-  },
-  {
-   "title": "My Wife Texted: Lock the Door. She Was Asleep Upstairs.",
-   "views": 11,
-   "x_median": 0.8,
-   "published": "2026-12-12 12:30"
   },
   {
    "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
