@@ -1,0 +1,141 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-26/room-nine/clip_photo.jpg daily/2026-12-26/room-nine/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-26/room-nine/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-26/room-nine/clip2_photo.jpg daily/2026-12-26/room-nine/clip2.mp4 --move pan-left --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-left, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-26/room-nine/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-26/room-nine/clip3_photo.jpg daily/2026-12-26/room-nine/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-26/room-nine/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-26/room-nine/clip4_photo.jpg daily/2026-12-26/room-nine/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-26/room-nine/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-26/room-nine --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=39  spoken=23.6s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-26/room-nine
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x558206508b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x558206508800] Error muxing a packet
+[out#0/rawvideo @ 0x558206508800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x558206508800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x558206508800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x558206508800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-26/room-nine
+done daily/2026-12-26/room-nine/short.mp4  24.5s  98 MB
+
+[vost#0:0/rawvideo @ 0x5613618f5b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5613618f5800] Error muxing a packet
+[out#0/rawvideo @ 0x5613618f5800] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x555821bb6bc0] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x55e806dc9800] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+    Last message repeated 1 times
+[vost#0:0/rawvideo @ 0x5653cadac700] [out#0/rawvideo @ 0x555821bb6840] [out#0/rawvideo @ 0x55e806e8a240] Error muxing a packet
+Error submitting a packet to the muxer: Broken pipe
+Error muxing a packet
+[out#0/rawvideo @ 0x55e806e8a240] [out#0/rawvideo @ 0x555821bb6840] Task finished with error code: -32 (Broken pipe)
+    Last message repeated 1 times
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5653cadac380] Error muxing a packet
+[out#0/rawvideo @ 0x5653cadac380] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e806e8a240] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x555821bb6840] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5613618f5800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5653cadac380] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e806e8a240] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55e806e8a240] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x555821bb6840] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x555821bb6840] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5653cadac380] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5613618f5800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5613618f5800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5653cadac380] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-26/room-nine --publish-at 2026-12-31T12:30:00+05:30
+uploading 8%
+uploading 17%
+uploading 25%
+uploading 34%
+uploading 42%
+uploading 51%
+uploading 59%
+uploading 68%
+uploading 77%
+uploading 85%
+uploading 94%
+{
+ "id": "_5DIvwSdZ64",
+ "url": "https://youtube.com/shorts/_5DIvwSdZ64",
+ "privacy": "private",
+ "title": "The Camera Showed My Daughter Asleep at Home. She Screamed From Room 9. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+

@@ -1,10 +1,10 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-31",
  "order": [
   "room-nine"
  ],
  "schedule": {
-  "room-nine": "2026-12-26T12:30:00+05:30"
+  "room-nine": "2026-12-31T12:30:00+05:30"
  },
  "clips": {
   "room-nine": [
@@ -35,5 +35,6 @@
     "fallback": "dark phone screen"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-26"
 }
