@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-26 14:25 IST",
- "median_views": 14,
+ "updated": "2026-12-27 14:42 IST",
+ "median_views": 18,
  "n": 12,
  "top": [
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 1188,
-   "x_median": 84.9,
+   "views": 1169,
+   "x_median": 64.9,
    "published": "2026-12-16 12:30"
   },
   {
    "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
    "views": 953,
-   "x_median": 68.1,
+   "x_median": 52.9,
    "published": "2026-12-19 12:30"
   },
   {
    "title": "The Old Woman in Bed 7 Said My Daughter's Name. I Never Told Her.",
    "views": 885,
-   "x_median": 63.2,
+   "x_median": 49.2,
    "published": "2026-12-22 12:30"
   },
   {
+   "title": "My Daughter Talks in Her Sleep. She Said I'm Still at Work.",
+   "views": 675,
+   "x_median": 37.5,
+   "published": "2026-12-25 12:30"
+  },
+  {
    "title": "Two Daughters Called Me From the Stairs. I Have One.",
-   "views": 27,
-   "x_median": 1.9,
+   "views": 36,
+   "x_median": 2.0,
    "published": "2026-12-21 12:30"
   },
   {
    "title": "My Daughter Called Me From a Landline We Cut Off in June",
-   "views": 17,
-   "x_median": 1.2,
-   "published": "2026-12-23 12:30"
-  },
-  {
-   "title": "Someone Wiped My Feverish Daughter's Face. I Was Holding Her.",
-   "views": 14,
+   "views": 18,
    "x_median": 1.0,
-   "published": "2026-12-13 12:30"
+   "published": "2026-12-23 12:30"
   }
  ],
  "bottom": [
@@ -49,32 +49,32 @@
   },
   {
    "title": "My Cat Blocked Me From My Daughter. She Said I Hugged Her Already.",
-   "views": 3,
-   "x_median": 0.2,
+   "views": 5,
+   "x_median": 0.3,
    "published": "2026-12-24 12:30"
   },
   {
    "title": "My Daughter Was Beside Me. A Lullaby Hummed From Her Room.",
    "views": 7,
-   "x_median": 0.5,
+   "x_median": 0.4,
    "published": "2026-12-18 12:30"
   },
   {
    "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
    "views": 9,
-   "x_median": 0.6,
+   "x_median": 0.5,
    "published": "2026-12-15 12:30"
   },
   {
    "title": "Our Cat Hissed at My Daughter's Rabbit. I'd Just Washed It.",
    "views": 10,
-   "x_median": 0.7,
+   "x_median": 0.6,
    "published": "2026-12-14 12:30"
   },
   {
    "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
    "views": 11,
-   "x_median": 0.8,
+   "x_median": 0.6,
    "published": "2026-12-17 12:30"
   }
  ]
