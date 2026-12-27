@@ -1,10 +1,10 @@
 {
- "date": "2026-12-27",
+ "date": "2027-01-01",
  "order": [
   "dadi-chair"
  ],
  "schedule": {
-  "dadi-chair": "2026-12-27T12:30:00+05:30"
+  "dadi-chair": "2027-01-01T12:30:00+05:30"
  },
  "clips": {
   "dadi-chair": [
@@ -35,5 +35,6 @@
     "fallback": "dark shadow figure room"
    }
   ]
- }
+ },
+ "moved_from": "2026-12-27"
 }

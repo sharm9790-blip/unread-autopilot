@@ -1,0 +1,142 @@
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-27/dadi-chair/clip_photo.jpg daily/2026-12-27/dadi-chair/clip.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-27/dadi-chair/clip.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-27/dadi-chair/clip2_photo.jpg daily/2026-12-27/dadi-chair/clip2.mp4 --move pan-right --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip2_photo.depth.png); move pan-right, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-27/dadi-chair/clip2.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-27/dadi-chair/clip3_photo.jpg daily/2026-12-27/dadi-chair/clip3.mp4 --move dolly-in --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip3_photo.depth.png); move dolly-in, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-27/dadi-chair/clip3.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/parallax.py daily/2026-12-27/dadi-chair/clip4_photo.jpg daily/2026-12-27/dadi-chair/clip4.mp4 --move rise --dur 10 --strength 0.07 --fog 0.12 --dust 40 --grain 0 --vignette 0
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Device set to use cpu
+  depth: Depth Anything V2 (saved clip4_photo.depth.png); move rise, 10.0s @ 30fps, 1080x1920
+
+  frame 0/300
+  frame 30/300
+  frame 60/300
+  frame 90/300
+  frame 120/300
+  frame 150/300
+  frame 180/300
+  frame 210/300
+  frame 240/300
+  frame 270/300
+  wrote daily/2026-12-27/dadi-chair/clip4.mp4            
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/tts.py daily/2026-12-27/dadi-chair --voice BycOlIr9Aytiubl0LIIY
+voice.mp3 + words.json  words=39  spoken=26.6s
+
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/thumbnail.py daily/2026-12-27/dadi-chair
+thumbnail.png + upload.md
+
+[vost#0:0/rawvideo @ 0x55a31d95cb80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55a31d95c800] Error muxing a packet
+[out#0/rawvideo @ 0x55a31d95c800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a31d95c800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a31d95c800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a31d95c800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/render.py daily/2026-12-27/dadi-chair
+done daily/2026-12-27/dadi-chair/short.mp4  26.1s  102 MB
+
+[vost#0:0/rawvideo @ 0x563be1ca3b80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x563be1ca3800] Error muxing a packet
+[out#0/rawvideo @ 0x563be1ca3800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x563be1ca3800] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55a2b8c72640] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55a2b8c722c0] Error muxing a packet
+[out#0/rawvideo @ 0x55a2b8c722c0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5570135a7980] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5570135a7600] Error muxing a packet
+[out#0/rawvideo @ 0x5570135a7600] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a2b8c722c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5570135a7600] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5556d313db80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5556d313d800] Error muxing a packet
+[out#0/rawvideo @ 0x5556d313d800] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5556d313d800] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a2b8c722c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a2b8c722c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x563be1ca3800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x563be1ca3800] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5570135a7600] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5570135a7600] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5556d313d800] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5556d313d800] Error closing file: Broken pipe
+
+$ python3 /home/runner/work/unread-autopilot/unread-autopilot/pipeline/youtube_upload.py daily/2026-12-27/dadi-chair --publish-at 2027-01-01T12:30:00+05:30
+uploading 8%
+uploading 16%
+uploading 24%
+uploading 32%
+uploading 41%
+uploading 49%
+uploading 57%
+uploading 65%
+uploading 74%
+uploading 82%
+uploading 90%
+uploading 98%
+{
+ "id": "ocfS1rW_u0Q",
+ "url": "https://youtube.com/shorts/ocfS1rW_u0Q",
+ "privacy": "private",
+ "title": "Pihu Said Goodnight to Dadi's Empty Chair. It Said It Back. #creepy #horror",
+ "thumbnail": "set",
+ "playlist": "\ud83d\ude31 Scary Stories"
+}
+
+
