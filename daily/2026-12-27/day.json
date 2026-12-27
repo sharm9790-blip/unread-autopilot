@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "order": [
+  "dadi-chair"
+ ],
+ "schedule": {
+  "dadi-chair": "2026-12-27T12:30:00+05:30"
+ },
+ "clips": {
+  "dadi-chair": [
+   {
+    "ai": "Dadi's old wooden rocking chair empty in a dark living room, a folded shawl on its seat, moonlight through a window, Pihu's small slippers at the edge of the frame, teal shadows, amber lamp glow",
+    "key": true,
+    "motion": "the empty rocking chair slowly rocks forward once as the shawl shifts",
+    "move": "dolly-in",
+    "fallback": "empty rocking chair dark"
+   },
+   {
+    "ai": "Pihu in her yellow star nightdress holding her pink rabbit, standing before the empty chair in a dark room, seen from behind, whispering",
+    "motion": "Pihu tilts her head and waves a small hand at the chair",
+    "move": "pan-right",
+    "fallback": "child dark room night"
+   },
+   {
+    "ai": "Close-up of the old wooden chair's armrest in dim lamplight, dust floating, a faint pressed dent in the shawl as if someone sits there",
+    "motion": "the shawl slowly sinks as if someone is sitting down",
+    "move": "dolly-in",
+    "fallback": "old chair shadow"
+   },
+   {
+    "ai": "Meera in grey cardigan standing in the dark living room, back to camera, a tall thin shadow of an old woman in a shawl looming right behind her head, Pihu staring up past her in the foreground, Kaali the black cat arched on a shelf",
+    "key": true,
+    "motion": "the tall old-woman shadow slowly leans down toward Meera's shoulder while Kaali's fur rises",
+    "move": "rise",
+    "fallback": "dark shadow figure room"
+   }
+  ]
+ }
+}

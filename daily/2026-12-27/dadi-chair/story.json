@@ -1,0 +1,263 @@
+{
+ "title": "Pihu Said Goodnight to Dadi's Empty Chair. It Said It Back.",
+ "format": "rules",
+ "speed": 1.0,
+ "tail": 3.0,
+ "transitions": "fade",
+ "shake": [
+  "creaked"
+ ],
+ "glitch": [
+  "behind"
+ ],
+ "silence_from": "subscribe",
+ "sfx": [
+  {
+   "type": "sting",
+   "at": "dadis"
+  },
+  {
+   "type": "heartbeat",
+   "at": "creaked"
+  },
+  {
+   "type": "sting",
+   "at": "answered"
+  },
+  {
+   "type": "sting",
+   "at": "behind"
+  },
+  {
+   "type": "buzz",
+   "at": "subscribe",
+   "delay": 1.6
+  }
+ ],
+ "subscribe": {
+  "at": "subscribe",
+  "text": "MEERA'S NEXT NIGHT: TOMORROW"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "file": "clip.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "file": "clip2.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "tonight-0.1"
+  },
+  {
+   "type": "clip",
+   "file": "clip3.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "answered-0.2"
+  },
+  {
+   "type": "clip",
+   "file": "clip4.mp4",
+   "loop": true,
+   "grade": {
+    "dim": 0.85,
+    "tint": [
+     0.82,
+     0.88,
+     1.12
+    ]
+   },
+   "start": "looked-0.1"
+  },
+  {
+   "type": "title",
+   "start": "subscribe-0.5",
+   "captions": true,
+   "lines": [
+    {
+     "text": "DADI WAS",
+     "at": "subscribe-0.5",
+     "delay": 0
+    },
+    {
+     "text": "STANDING",
+     "at": "subscribe-0.5",
+     "delay": 0.5
+    },
+    {
+     "text": "BEHIND MAMA.",
+     "at": "subscribe-0.5",
+     "delay": 1.0
+    }
+   ],
+   "footer": {
+    "text": "Would you turn around?",
+    "at": "subscribe",
+    "delay": 0.4
+   }
+  }
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   "DON'T SAY",
+   "GOODNIGHT"
+  ],
+  "sub": "to Dadi's empty chair"
+ },
+ "question": "Would you turn around?",
+ "kind": "rules",
+ "hook": {
+  "lines": [
+   "DON'T SAY",
+   "GOODNIGHT"
+  ],
+  "until": 2.8
+ },
+ "beat_zoom": 3.5,
+ "upload": {
+  "title": "Pihu Said Goodnight to Dadi's Empty Chair. It Said It Back. #creepy #horror",
+  "playlist": "scary",
+  "description": "Dadi's rule: never say goodnight to her empty chair. Tonight Pihu did. The chair answered.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary",
+  "tags": "scary stories, horror shorts, creepy story, short horror story, scary, ghost story, paranormal, creepy, unread, horror rules, 3am",
+  "localizations": {
+   "hi": {
+    "title": "पिहू ने दादी की खाली कुर्सी को शुभरात्रि कहा। कुर्सी ने जवाब दिया #creepy #horror",
+    "description": "पिहू ने खाली कुर्सी को शुभरात्रि कहा, और कुर्सी से आवाज़ आई।\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ta": {
+    "title": "பிஹு பாட்டியின் காலி நாற்காலிக்கு குட்நைட் சொன்னாள். அது பதில் சொன்னது #creepy #horror",
+    "description": "பிஹு காலி நாற்காலிக்கு குட்நைட் சொன்னாள், நாற்காலி பதில் சொன்னது.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "te": {
+    "title": "పిహు నానమ్మ ఖాళీ కుర్చీకి గుడ్‌నైట్ చెప్పింది. అది బదులిచ్చింది #creepy #horror",
+    "description": "పిహు ఖాళీ కుర్చీకి గుడ్‌నైట్ చెప్పింది, కుర్చీ బదులిచ్చింది.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "bn": {
+    "title": "পিহু দাদির খালি চেয়ারকে শুভরাত্রি বলল। চেয়ারটা উত্তর দিল #creepy #horror",
+    "description": "পিহু খালি চেয়ারকে শুভরাত্রি বলল, আর চেয়ার উত্তর দিল।\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "mr": {
+    "title": "पिहूने आजीच्या रिकाम्या खुर्चीला शुभरात्री म्हटले. खुर्चीने उत्तर दिले #creepy #horror",
+    "description": "पिहूने रिकाम्या खुर्चीला शुभरात्री म्हटले, आणि खुर्चीने उत्तर दिले.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ur": {
+    "title": "پیہو نے دادی کی خالی کرسی کو شب بخیر کہا۔ کرسی نے جواب دیا #creepy #horror",
+    "description": "پیہو نے خالی کرسی کو شب بخیر کہا، اور کرسی نے جواب دیا۔\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fil": {
+    "title": "Nag-Goodnight si Pihu sa Walang Laman na Upuan ni Lola. Sumagot Ito #creepy #horror",
+    "description": "Nag-goodnight si Pihu sa walang laman na upuan, at sumagot ang upuan.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "id": {
+    "title": "Pihu Mengucap Selamat Malam pada Kursi Kosong Nenek. Kursi Itu Menjawab #creepy #horror",
+    "description": "Pihu mengucap selamat malam pada kursi kosong, dan kursi itu menjawab.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ms": {
+    "title": "Pihu Ucap Selamat Malam pada Kerusi Kosong Nenek. Kerusi Itu Menjawab #creepy #horror",
+    "description": "Pihu ucap selamat malam pada kerusi kosong, dan kerusi itu menjawab.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "my": {
+    "title": "ပီဟူက အဖွားရဲ့ ကုလားထိုင်လွတ်ကို ညအိပ်ပါလို့ပြောတယ်။ ပြန်ဖြေတယ် #creepy #horror",
+    "description": "ပီဟူက ကုလားထိုင်လွတ်ကို ညအိပ်ပါလို့ပြောတော့ ကုလားထိုင်က ပြန်ဖြေတယ်။\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "th": {
+    "title": "ปีหูบอกฝันดีกับเก้าอี้ว่างของยาย เก้าอี้ตอบกลับมา #creepy #horror",
+    "description": "ปีหูบอกฝันดีกับเก้าอี้ว่าง และเก้าอี้ก็ตอบกลับมา\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "vi": {
+    "title": "Pihu Chúc Ngủ Ngon Chiếc Ghế Trống của Bà. Chiếc Ghế Đáp Lại #creepy #horror",
+    "description": "Pihu chúc ngủ ngon chiếc ghế trống, và chiếc ghế đáp lại.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "es": {
+    "title": "Pihu Dio las Buenas Noches a la Silla Vacía de la Abuela. Respondió #creepy #horror",
+    "description": "Pihu dio las buenas noches a la silla vacía, y la silla respondió.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pt": {
+    "title": "Pihu Deu Boa Noite à Cadeira Vazia da Vovó. Ela Respondeu #creepy #horror",
+    "description": "Pihu deu boa noite à cadeira vazia, e a cadeira respondeu.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "fr": {
+    "title": "Pihu a Dit Bonne Nuit à la Chaise Vide de Mamie. Elle a Répondu #creepy #horror",
+    "description": "Pihu a dit bonne nuit à la chaise vide, et la chaise a répondu.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "de": {
+    "title": "Pihu Sagte Gute Nacht zu Omas Leerem Stuhl. Er Antwortete #creepy #horror",
+    "description": "Pihu sagte dem leeren Stuhl gute Nacht, und der Stuhl antwortete.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "it": {
+    "title": "Pihu Ha Dato la Buonanotte alla Sedia Vuota della Nonna. Ha Risposto #creepy #horror",
+    "description": "Pihu ha dato la buonanotte alla sedia vuota, e la sedia ha risposto.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "nl": {
+    "title": "Pihu Zei Welterusten tegen Oma's Lege Stoel. Hij Antwoordde #creepy #horror",
+    "description": "Pihu zei welterusten tegen de lege stoel, en de stoel antwoordde.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "sv": {
+    "title": "Pihu Sa God Natt till Mormors Tomma Stol. Den Svarade #creepy #horror",
+    "description": "Pihu sa god natt till den tomma stolen, och stolen svarade.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "pl": {
+    "title": "Pihu Powiedziała Dobranoc Pustemu Krzesłu Babci. Krzesło Odpowiedziało #creepy #horror",
+    "description": "Pihu powiedziała dobranoc pustemu krzesłu, a krzesło odpowiedziało.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ru": {
+    "title": "Пиху Пожелала Спокойной Ночи Пустому Стулу Бабушки. Он Ответил #creepy #horror",
+    "description": "Пиху пожелала спокойной ночи пустому стулу, и стул ответил.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "tr": {
+    "title": "Pihu Babaannenin Boş Sandalyesine İyi Geceler Dedi. Sandalye Cevap Verdi #creepy #horror",
+    "description": "Pihu boş sandalyeye iyi geceler dedi ve sandalye cevap verdi.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ar": {
+    "title": "قالت بيهو تصبحين على خير لكرسي جدتها الفارغ. فردّ الكرسي #creepy #horror",
+    "description": "قالت بيهو تصبحين على خير للكرسي الفارغ، فردّ عليها الكرسي.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ja": {
+    "title": "ピフはおばあちゃんの空の椅子におやすみと言った。椅子が返事をした #creepy #horror",
+    "description": "ピフが空の椅子におやすみと言うと、椅子が返事をした。\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "ko": {
+    "title": "피후가 할머니의 빈 의자에게 잘 자라고 했다. 의자가 대답했다 #creepy #horror",
+    "description": "피후가 빈 의자에게 잘 자라고 하자 의자가 대답했다.\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   },
+   "zh-CN": {
+    "title": "皮胡对奶奶的空椅子说晚安。椅子回答了 #creepy #horror",
+    "description": "皮胡对空椅子说晚安，椅子回答了她。\n\nWould you turn around? Tell me in the comments 👇\n📤 Send this to the friend whose grandma had one strict rule 👀\nMore scary stories every night on UNREAD.\nSubscribe to UNREAD for a new scary story every night.\n\nFootage: Pixabay · Voice: AI narration\n\n#shorts #scarystories #horror #creepy #horrorstory #scary"
+   }
+  }
+ },
+ "look": "2d",
+ "cast": true,
+ "characters": "",
+ "cast_parts": {
+  "Meera": "Meera: Indian woman, 32, slim, warm brown skin, long black hair in one side braid, small red bindi, tired kind eyes, light-blue nurse's tunic and trousers, grey cardigan, thin gold chain, lanyard ID card.",
+  "Pihu": "Pihu: Meera's daughter, a small girl of 6, short black bob with a fringe (no braid), big eyes, yellow nightdress with white stars, worn pink rabbit toy.",
+  "Kaali": "Kaali: sleek black cat, amber eyes, thin red collar with a tiny brass bell."
+ }
+}
