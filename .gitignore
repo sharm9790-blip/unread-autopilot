@@ -7,3 +7,9 @@ thumbnail.jpg
 __pycache__/
 .DS_Store
 daily/*/series/
+
+kaka/*/clips/
+kaka/*/work/
+kaka/*/draft.mp4
+kaka/*/short.mp4
+!kaka/*/voice/*.mp3
