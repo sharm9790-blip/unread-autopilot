@@ -108,7 +108,7 @@ def clips(ep, ids):
         if sh["kind"] == "P":
             continue
         img, out = uri(f"{ROOT}/{ep}/stills/{sh['id']}.jpg", "image/jpeg"), f"{ROOT}/{ep}/clips/{sh['id']}.mp4"
-        real = "Realistic live-action film, natural weight and small movements, same lighting and same character as the first frame."
+        real = f"CAMERA: {sh['camera']}. {sh.get('camera_move', 'Still camera')}. " + "Realistic live-action film, natural weight and small movements, same lighting and same character as the first frame."
         if sh["kind"] == "T":
             secs = clip_secs(sh)
             wav = f"/tmp/{ep}_{sh['id']}.mp3"  # the line at its place in the clip, padded with silence

@@ -35,3 +35,10 @@ Agreed 28 Dec 2026. Two Shorts a week (Wednesday and Saturday, 12:30 IST), about
 - [ ] Does every cut have a reason?
 - [ ] Do the same characters look and sound the same as last time?
 - [ ] Does the ending feel finished?
+
+## Camera angles (every video)
+
+1. Every shot names its angle and its camera movement. No two neighbouring shots use the same angle.
+2. The angle follows the feeling: low = powerful, high = afraid, handheld = panic, extreme close-up or top-down = a clue, still and wide = comedy or calm.
+3. Use at least 6 different angles in each Short.
+4. One simple camera movement per shot, finished before the cut.
