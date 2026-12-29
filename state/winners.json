@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-28 15:37 IST",
- "median_views": 36,
+ "updated": "2026-12-29 15:22 IST",
+ "median_views": 43,
  "n": 12,
  "top": [
   {
    "title": "My Cat Was in My Arms. Her Bell Rang at My Daughter's Door.",
-   "views": 1169,
-   "x_median": 32.5,
+   "views": 1171,
+   "x_median": 27.2,
    "published": "2026-12-16 12:30"
   },
   {
    "title": "I Forgot My Daughter's Uniform Outside at Sunset. It Waved at Her.",
    "views": 953,
-   "x_median": 26.5,
+   "x_median": 22.2,
    "published": "2026-12-19 12:30"
   },
   {
    "title": "The Old Woman in Bed 7 Said My Daughter's Name. I Never Told Her.",
-   "views": 885,
-   "x_median": 24.6,
+   "views": 887,
+   "x_median": 20.6,
    "published": "2026-12-22 12:30"
   },
   {
    "title": "My Daughter Talks in Her Sleep. She Said I'm Still at Work.",
    "views": 679,
-   "x_median": 18.9,
+   "x_median": 15.8,
    "published": "2026-12-25 12:30"
+  },
+  {
+   "title": "A Bangle Seller Knocked at Midnight. My Daughter Already Wore One.",
+   "views": 47,
+   "x_median": 1.1,
+   "published": "2026-12-27 12:30"
   },
   {
    "title": "The Baby Monitor Said Goodnight Twice. My Daughter Was Beside Me.",
    "views": 43,
-   "x_median": 1.2,
-   "published": "2026-12-26 12:30"
-  },
-  {
-   "title": "Two Daughters Called Me From the Stairs. I Have One.",
-   "views": 36,
    "x_median": 1.0,
-   "published": "2026-12-21 12:30"
+   "published": "2026-12-26 12:30"
   }
  ],
  "bottom": [
@@ -60,12 +60,6 @@
    "published": "2026-12-18 12:30"
   },
   {
-   "title": "My Daughter Drew Two Moms. She Circled the One Behind Me.",
-   "views": 9,
-   "x_median": 0.2,
-   "published": "2026-12-15 12:30"
-  },
-  {
    "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
    "views": 11,
    "x_median": 0.3,
@@ -74,8 +68,14 @@
   {
    "title": "My Daughter Called Me From a Landline We Cut Off in June",
    "views": 19,
-   "x_median": 0.5,
+   "x_median": 0.4,
    "published": "2026-12-23 12:30"
+  },
+  {
+   "title": "Two Daughters Called Me From the Stairs. I Have One.",
+   "views": 36,
+   "x_median": 0.8,
+   "published": "2026-12-21 12:30"
   }
  ]
 }
