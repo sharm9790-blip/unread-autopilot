@@ -1,0 +1,9 @@
+== cost ep01
+11 pictures $0.43 + clips $1.77 = $2.20 before retakes; written length 48.5s
+== build ep01 --draft
+/home/runner/work/unread-autopilot/unread-autopilot/pipeline/../kaka/ep01/draft.mp4  48.5s
+made ep01/check/cuts.jpg
+made ep01/check/shots.jpg
+== send ep01 --draft
+sent to Telegram
+ALL DONE
