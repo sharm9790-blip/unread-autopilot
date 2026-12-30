@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """Chaukas Kaka Shorts: a character series with talking clips, several voices and story-wise cuts.
 
-Paid on fal (GitHub Actions, started by pushing kaka/run.json):
+Everything runs on GitHub Actions, started by pushing kaka/run.json, e.g. {"n": 4, "steps": [["voice","ep01"],["sfx","ep01"]]}.
+Without ids, stills/clips/voice make only what is missing; name ids to redo them (this pays again).
     kaka.py cast <name> [n]        n candidate pictures  -> kaka/cast/options/<name>_<i>.jpg
     kaka.py stills <ep> [ids..]    one picture per shot  -> kaka/<ep>/stills/<id>.jpg (uses approved kaka/cast/<name>.jpg)
     kaka.py clips <ep> [ids..]     animate the pictures  -> kaka/<ep>/clips/<id>.mp4
-On the Mac:
     kaka.py cost <ep>              estimate, free
     kaka.py voice <ep> [ids..]     ElevenLabs lines      -> kaka/<ep>/voice/<id>.mp3 + .json
     kaka.py sfx <ep>               ElevenLabs sounds     -> kaka/<ep>/sfx/<name>.mp3
     kaka.py build <ep> [--draft]   edit                  -> kaka/<ep>/short.mp4 (--draft: free placeholders for what is missing)
+    kaka.py sheet <ep>             frames of every clip  -> kaka/<ep>/check/clips_<id>.jpg
+    kaka.py send <ep> [--draft]    finished video to the owner's Telegram
+    kaka.py say <text>             short message to the owner's Telegram
 Shot kinds: T talking on screen (MiniMax H3), M moving (Seedance), P picture with a slow camera move (free).
 """
 import base64, json, math, os, subprocess, sys, urllib.error, urllib.request
@@ -41,6 +44,11 @@ def pick(ep, ids):
     if bad:
         sys.exit(f"unknown shots {sorted(bad)}")
     return [s for s in shots if not ids or s["id"] in ids]
+
+
+def todo(ep, ids, path):
+    """Shots to make: the named ones, or every shot whose file does not exist yet (never pay twice by accident)."""
+    return [s for s in pick(ep, ids) if ids or not os.path.exists(f"{ROOT}/{ep}/{path.format(s['id'])}")]
 
 
 def clip_secs(s):
@@ -90,7 +98,7 @@ def cast(name, n=3):
 
 def stills(ep, ids):
     s = series()
-    for sh in pick(ep, ids):
+    for sh in todo(ep, ids, "stills/{}.jpg"):
         refs = [f"{ROOT}/cast/{c}.jpg" for c in sh.get("cast", [])]
         for r in refs:
             if not os.path.exists(r):
@@ -104,7 +112,7 @@ def stills(ep, ids):
 
 def clips(ep, ids):
     os.makedirs(f"{ROOT}/{ep}/clips", exist_ok=True)
-    for sh in pick(ep, ids):
+    for sh in todo(ep, ids, "clips/{}.mp4"):
         if sh["kind"] == "P":
             continue
         img, out = uri(f"{ROOT}/{ep}/stills/{sh['id']}.jpg", "image/jpeg"), f"{ROOT}/{ep}/clips/{sh['id']}.mp4"
@@ -142,7 +150,7 @@ def eleven(path, payload):
 def voice(ep, ids):
     import tts
     os.makedirs(f"{ROOT}/{ep}/voice", exist_ok=True)
-    for sh in pick(ep, ids):
+    for sh in todo(ep, ids, "voice/{}.mp3"):
         if not sh.get("line"):
             continue
         v = series()["cast"][sh["speaker"]]["voice"]
@@ -294,6 +302,76 @@ def build(ep, draft=False):
     ff(*args, "-filter_complex", ";".join(chain), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", 18,
        "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
     print(f"{out}  {total:.1f}s", "" if 44.5 <= total <= 50.5 else "OUTSIDE 45-50 s")
+    check(ep, draft, out)
+
+
+def grid(src, times, out, cols):
+    """One picture with the frames at these times, so the edit can be checked by eye."""
+    from PIL import Image
+    ims = []
+    for i, t in enumerate(times):
+        f = f"/tmp/grid_{i}.jpg"
+        if os.path.exists(f):
+            os.remove(f)
+        ff("-ss", f"{max(0, t):.3f}", "-i", src, "-frames:v", 1, "-vf", "scale=270:480:force_original_aspect_ratio=decrease,pad=270:480", f)
+        if os.path.exists(f):
+            ims.append(Image.open(f).convert("RGB"))
+    sheet_ = Image.new("RGB", (270 * cols, 480 * math.ceil(len(ims) / cols)))
+    for i, im in enumerate(ims):
+        sheet_.paste(im, (270 * (i % cols), 480 * (i // cols)))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    sheet_.save(out, quality=88)
+    print("made", os.path.relpath(out, ROOT))
+
+
+def secs_of(path):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                                capture_output=True, text=True, check=True).stdout)
+
+
+def sheet(ep):
+    for sh in episode(ep)["shots"]:
+        c = f"{ROOT}/{ep}/clips/{sh['id']}.mp4"
+        if os.path.exists(c):
+            d = secs_of(c)
+            grid(c, [d * (i + 0.5) / 8 for i in range(8)], f"{ROOT}/{ep}/check/clips_{sh['id']}.jpg", 8)
+
+
+def check(ep, draft, out):
+    """Facts and pictures about the finished edit: the frames just before and after each cut, length and loudness."""
+    seq, total = plan(ep, draft)
+    grid(out, [x for _, t, _, _ in seq[1:] for x in (t - 0.1, t + 0.05)] + [total - 0.7], f"{ROOT}/{ep}/check/cuts.jpg", 6)
+    grid(out, [t + d / 2 for _, t, d, _ in seq], f"{ROOT}/{ep}/check/shots.jpg", 6)
+
+    def level(a, b):
+        r = subprocess.run(["ffmpeg", "-ss", f"{a:.2f}", "-t", f"{b-a:.2f}", "-i", out, "-af", "volumedetect", "-vn", "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+        return float(r.split("mean_volume:")[1].split("dB")[0]) if "mean_volume:" in r else None
+
+    rep = {"seconds": round(total, 1), "whole_mean_db": level(0, total), "shots": [
+        {"id": sh["id"], "from": round(t, 2), "to": round(t + d, 2), "voice_db": level(t + lead(sh), t + lead(sh) + ws[-1]["end"]) if ws else None,
+         "air_after_line": round(d - lead(sh) - ws[-1]["end"], 2) if ws else None} for sh, t, d, ws in seq]}
+    json.dump(rep, open(f"{ROOT}/{ep}/check/report.json", "w"), indent=1)
+
+
+def telegram(method, data, files=None):
+    import requests
+    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}",
+                      data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], **data}, files=files, timeout=300)
+    if not r.ok:
+        sys.exit(f"Telegram {method} failed: {r.status_code} {r.text[:200]}")  # never print the URL, it holds the token
+    print("sent to Telegram")
+
+
+def send(ep, draft=False):
+    v = f"{ROOT}/{ep}/{'draft' if draft else 'short'}.mp4"
+    if os.path.getsize(v) > 48e6:  # bots may send 50 MB
+        ff("-i", v, "-c:v", "libx264", "-b:v", "6M", "-maxrate", "7M", "-bufsize", "12M", "-c:a", "copy", "-movflags", "+faststart", "/tmp/tg.mp4")
+        v = "/tmp/tg.mp4"
+    cap = ("TEST ONLY: blank placeholders, made on GitHub without the Mac." if draft else
+           f"Chaukas Kaka: {episode(ep)['title']}\nReady for you to check. NOT on YouTube yet. Reply to Claude to approve it or ask for changes.")
+    with open(v, "rb") as f:
+        telegram("sendVideo", {"caption": cap, "width": W, "height": H, "supports_streaming": "true"}, {"video": f})
 
 
 def cost(ep):
@@ -311,7 +389,11 @@ if __name__ == "__main__":
         cast(a, int(rest[0]) if rest else 3)
     elif cmd == "build":
         build(a, "--draft" in rest)
-    elif cmd in ("cost", "sfx"):
+    elif cmd == "send":
+        send(a, "--draft" in rest)
+    elif cmd == "say":
+        telegram("sendMessage", {"text": " ".join([a, *rest])})
+    elif cmd in ("cost", "sfx", "sheet"):
         globals()[cmd](a)
     elif cmd in ("stills", "clips", "voice"):
         globals()[cmd](a, rest)

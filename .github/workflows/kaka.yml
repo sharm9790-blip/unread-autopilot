@@ -1,4 +1,5 @@
-# Paid pictures and clips for Chaukas Kaka. Runs ONLY when kaka/run.json is pushed, e.g. {"cmd": ["cast", "kaka", "3"]}
+# Makes Chaukas Kaka Shorts: voices, sounds, pictures, clips, final edit, Telegram. No Mac needed.
+# Runs ONLY when kaka/run.json is pushed, e.g. {"n": 4, "steps": [["stills", "ep01"], ["clips", "ep01", "02"], ["sheet", "ep01"]]}
 name: kaka
 on:
   push:
@@ -9,26 +10,68 @@ concurrency: { group: kaka }
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy requests certifi
+      - uses: actions/cache/restore@v4   # clips and sounds from earlier runs (too big for git)
+        with:
+          path: |
+            kaka/*/clips
+            kaka/*/sfx
+          key: kaka-media-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: kaka-media-
       - name: Make
-        env: { FAL_KEY: "${{ secrets.FAL_KEY }}", FAL_DAILY_CAP: "3.00" }
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          FAL_DAILY_CAP: "3.00"
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 - <<'PY'
-          import json, subprocess, sys
-          cmd = json.load(open("kaka/run.json"))["cmd"]
-          assert cmd[0] in ("cast", "stills", "clips"), cmd
-          sys.exit(subprocess.run([sys.executable, "pipeline/kaka.py", *map(str, cmd)]).returncode)
+          import json, os, subprocess, sys
+          steps = json.load(open("kaka/run.json"))["steps"]
+          ok = {"cast", "stills", "clips", "voice", "sfx", "sheet", "build", "send", "say", "cost"}
+          assert all(s[0] in ok for s in steps), steps
+          hide = [v for k, v in os.environ.items() if k in ("FAL_KEY", "ELEVENLABS_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID") and v]
+          log = open("kaka/last_run.log", "w")  # committed to a public repo: no secrets
+          def out(line):
+              for v in hide:
+                  line = line.replace(v, "***")
+              print(line, flush=True); log.write(line + "\n"); log.flush()
+          for s in steps:
+              out("== " + " ".join(map(str, s)))
+              p = subprocess.Popen([sys.executable, "-u", "pipeline/kaka.py", *map(str, s)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+              for line in p.stdout:
+                  out(line.rstrip())
+              if p.wait():
+                  out("FAILED " + " ".join(map(str, s)))
+                  sys.exit(1)
+          out("ALL DONE")
           PY
       - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            kaka/*/clips
+            kaka/*/sfx
+          key: kaka-media-${{ github.run_id }}-${{ github.run_attempt }}
+      - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: kaka, path: "kaka/*/clips/*.mp4", if-no-files-found: ignore }
-      - name: Save pictures and spending
+        with:
+          name: kaka
+          path: |
+            kaka/*/clips/*.mp4
+            kaka/*/short.mp4
+            kaka/*/draft.mp4
+          if-no-files-found: ignore
+      - name: Save pictures, voices, checks and spending
         if: always()
         run: |
           git config user.name unread-bot && git config user.email bot@users.noreply.github.com
           git add state/fal_spend.json kaka
-          git commit -qm "kaka: pictures and spend" || exit 0
+          git commit -qm "kaka: results of run ${{ github.run_number }}" || exit 0
           git pull -q --rebase && git push -q

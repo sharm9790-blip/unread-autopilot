@@ -1,1 +1,1 @@
-{"n": 2, "cmd": ["cast", "nimmi", "2"]}
+{"n": 3, "steps": [["cost", "ep01"], ["build", "ep01", "--draft"], ["send", "ep01", "--draft"]]}

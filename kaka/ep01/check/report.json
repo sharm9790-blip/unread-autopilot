@@ -1,0 +1,83 @@
+{
+ "seconds": 48.5,
+ "whole_mean_db": -91.0,
+ "shots": [
+  {
+   "id": "01",
+   "from": 0.0,
+   "to": 4.0,
+   "voice_db": -91.0,
+   "air_after_line": 1.15
+  },
+  {
+   "id": "02",
+   "from": 4.0,
+   "to": 9.0,
+   "voice_db": -91.0,
+   "air_after_line": 1.95
+  },
+  {
+   "id": "03",
+   "from": 9.0,
+   "to": 13.0,
+   "voice_db": null,
+   "air_after_line": null
+  },
+  {
+   "id": "04",
+   "from": 13.0,
+   "to": 16.5,
+   "voice_db": null,
+   "air_after_line": null
+  },
+  {
+   "id": "05",
+   "from": 16.5,
+   "to": 21.5,
+   "voice_db": -91.0,
+   "air_after_line": 1.95
+  },
+  {
+   "id": "06",
+   "from": 21.5,
+   "to": 25.5,
+   "voice_db": -91.0,
+   "air_after_line": 1.35
+  },
+  {
+   "id": "07",
+   "from": 25.5,
+   "to": 30.0,
+   "voice_db": -91.0,
+   "air_after_line": 3.05
+  },
+  {
+   "id": "08",
+   "from": 30.0,
+   "to": 35.0,
+   "voice_db": -91.0,
+   "air_after_line": 2.75
+  },
+  {
+   "id": "09",
+   "from": 35.0,
+   "to": 39.0,
+   "voice_db": null,
+   "air_after_line": null
+  },
+  {
+   "id": "10",
+   "from": 39.0,
+   "to": 44.0,
+   "voice_db": -91.0,
+   "air_after_line": 2.35
+  },
+  {
+   "id": "11",
+   "from": 44.0,
+   "to": 48.5,
+   "voice_db": -91.0,
+   "air_after_line": 1.85
+  }
+ ]
+}
