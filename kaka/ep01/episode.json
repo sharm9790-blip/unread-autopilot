@@ -19,7 +19,7 @@
   "music": {"text":"very quiet slow eerie but warm low strings and harmonium drone, seamless loop, no drums","secs":20,"vol":0.16,"bed":true},
   "bulbs": {"text":"three streetlight bulbs popping one after another with electric sparks","secs":3,"vol":0.6,"at":[["01",0.2]]},
   "scream": {"text":"terrifying female ghost scream with glass cracking, ends suddenly","secs":3.5,"vol":0.55,"at":[["03",0.1]]},
-  "plop": {"text":"single tiny plop of a biscuit falling into a cup of tea, close, dry","secs":1.5,"vol":1.0,"at":[["04",1.8]]},
+  "plop": {"text":"single tiny plop of a biscuit falling into a cup of tea, close, dry","secs":1.5,"vol":1.0,"at":[["04",0.7]]},
   "green": {"text":"soft electric hiss and low magical hum rising","secs":3,"vol":0.4,"at":[["06",0.0]]},
   "pour": {"text":"hot tea pouring into a steel cup, close","secs":3,"vol":0.5,"at":[["07",-0.4]]},
   "pen": {"text":"old pen scratching slowly on paper, close","secs":2,"vol":0.7,"at":[["09",0.6]]},
