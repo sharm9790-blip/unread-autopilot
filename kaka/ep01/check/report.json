@@ -1,6 +1,6 @@
 {
  "seconds": 49.1,
- "whole_mean_db": -22.6,
+ "whole_mean_db": -22.5,
  "shots": [
   {
    "id": "01",
@@ -30,7 +30,7 @@
    "id": "04",
    "from": 13.6,
    "to": 17.1,
-   "shot_db": -33.8,
+   "shot_db": -32.9,
    "voice_db": null,
    "air_after_line": null
   },
@@ -70,7 +70,7 @@
    "id": "09",
    "from": 35.6,
    "to": 39.6,
-   "shot_db": -33.5,
+   "shot_db": -31.3,
    "voice_db": null,
    "air_after_line": null
   },
