@@ -268,7 +268,11 @@ def build(ep, draft=False):
         chain.append(f"[{last}][{i}:v]overlay=enable='gte(t,{a:.3f})*lt(t,{b:.3f})'[v{i}]")
         last = f"v{i}"
     chain.append(f"[{last}]fade=t=out:st={total-0.5:.3f}:d=0.5,format=yuv420p[v]")
-    n, mix = len(caps), []
+    # picture and sound are made separately and then joined: newer ffmpeg hung when one command did both
+    video = f"{tmp}/video.mp4"
+    ff(*args, "-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{total:.3f}", "-an", "-c:v", "libx264", "-crf", 18,
+       "-preset", "medium", video)
+    args, chain, n, mix = [], [], -1, []
     starts = {sh["id"]: t for sh, t, _, _ in seq}
 
     def sound(path, at, vol, loop=False):
@@ -297,13 +301,15 @@ def build(ep, draft=False):
             for u in s["at"]:
                 sound(p, starts[u[0]] + u[1], s["vol"])
     n += 1
-    args += ["-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo:d={total:.3f}"]
+    args += ["-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=44100:cl=stereo"]
     mix.append(f"[{n}:a]")
     chain.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,apad,atrim=0:{total:.3f},"
                  f"alimiter=limit=0.9,afade=t=out:st={total-0.6:.3f}:d=0.6[a]")
+    audio = f"{tmp}/audio.wav"
+    ff(*args, "-filter_complex", ";".join(chain), "-map", "[a]", "-t", f"{total:.3f}", audio)
     out = f"{d}/{'draft' if draft else 'short'}.mp4"
-    ff(*args, "-filter_complex", ";".join(chain), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", 18,
-       "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
+    ff("-i", video, "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+       "-t", f"{total:.3f}", "-movflags", "+faststart", out)
     print(f"{out}  {total:.1f}s", "" if 44.5 <= total <= 50.5 else "OUTSIDE 45-50 s")
     check(ep, draft, out)
 
