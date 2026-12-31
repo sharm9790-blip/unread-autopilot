@@ -224,26 +224,35 @@ def phrases(ws):
     return out + ([cur] if cur else [])
 
 
-def caption_track(tmp, caps, total):
-    """A list of full-screen transparent pictures with how long each shows, holding every caption on screen then."""
+def burn(src, dst, caps, total, tmp):
+    """Draw the captions on the frames ourselves, then fade out. Newer ffmpeg's overlay dropped captions at random."""
+    import numpy as np
     from PIL import Image
-    ims = []
+    layers = []
     for i, (txt, a, b, size, y, col) in enumerate(caps, 1):
         text_png(f"{tmp}/c{i}.png", txt, size, y, col)
-        ims.append((round(a * FPS), round(b * FPS), Image.open(f"{tmp}/c{i}.png").convert("RGBA")))
-    end = round(total * FPS)
-    cuts = sorted({0, end, *(min(end, x) for a, b, _ in ims for x in (a, b))})
-    lines = []
-    for k, (x, z) in enumerate(zip(cuts, cuts[1:])):
-        frame = Image.new("RGBA", (W, H))
-        for a, b, im in ims:
-            if a <= x < b:
-                frame.alpha_composite(im)
-        frame.save(f"{tmp}/t{k}.png")
-        lines.append(f"file '{os.path.abspath(f'{tmp}/t{k}.png')}'\nduration {(z - x) / FPS:.6f}\n")
-    lines.append(lines[-1].split("\n")[0] + "\n")  # concat needs the last picture twice to honour its duration
-    open(f"{tmp}/caps.txt", "w").write("".join(lines))
-    return f"{tmp}/caps.txt"
+        im = Image.open(f"{tmp}/c{i}.png").convert("RGBA")
+        box = im.getbbox()
+        px = np.asarray(im.crop(box), dtype=np.uint16)
+        layers.append((round(a * FPS), round(b * FPS), box, px[..., :3] * px[..., 3:], 255 - px[..., 3:]))
+    dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                            "-i", "-", "-vf", f"fade=t=out:st={total-0.5:.3f}:d=0.5,format=yuv420p", "-c:v", "libx264", "-crf", "18",
+                            "-preset", "medium", dst], stdin=subprocess.PIPE)
+    k = 0
+    while len(raw := dec.stdout.read(W * H * 3)) == W * H * 3:
+        on = [l for l in layers if l[0] <= k < l[1]]
+        if on:
+            frame = np.frombuffer(raw, np.uint8).reshape(H, W, 3).copy()
+            for _, _, (x0, y0, x1, y1), ink, keep in on:
+                part = frame[y0:y1, x0:x1]
+                part[:] = (ink + part * keep + 127) // 255
+            raw = frame.tobytes()
+        enc.stdin.write(raw)
+        k += 1
+    enc.stdin.close()
+    if dec.wait() or enc.wait() or not k:
+        sys.exit("ffmpeg failed while drawing captions")
 
 
 def build(ep, draft=False):
@@ -282,13 +291,9 @@ def build(ep, draft=False):
     open(f"{tmp}/list.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
     ff("-f", "concat", "-safe", 0, "-i", f"{tmp}/list.txt", "-c", "copy", f"{tmp}/cut.mp4")
 
-    # captions as one transparent track and a single overlay: newer ffmpeg silently dropped captions from a long chain
-    args = ["-i", f"{tmp}/cut.mp4", "-f", "concat", "-safe", 0, "-i", caption_track(tmp, caps, total)]
-    chain = [f"[0:v][1:v]overlay,fade=t=out:st={total-0.5:.3f}:d=0.5,format=yuv420p[v]"]
     # picture and sound are made separately and then joined: newer ffmpeg hung when one command did both
     video = f"{tmp}/video.mp4"
-    ff(*args, "-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{total:.3f}", "-an", "-c:v", "libx264", "-crf", 18,
-       "-preset", "medium", video)
+    burn(f"{tmp}/cut.mp4", video, caps, total, tmp)
     args, chain, n, mix = [], [], -1, []
     starts = {sh["id"]: t for sh, t, _, _ in seq}
 
