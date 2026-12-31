@@ -173,7 +173,7 @@ def sfx(ep):
 
 
 def ff(*a):
-    r = subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, a)], capture_output=True, text=True)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, a)], capture_output=True, text=True, timeout=1200)
     if r.returncode:
         sys.exit(f"ffmpeg: {r.stderr[-600:]}")
 
@@ -271,17 +271,20 @@ def build(ep, draft=False):
     n, mix = len(caps), []
     starts = {sh["id"]: t for sh, t, _, _ in seq}
 
-    def sound(path, at, vol, extra=""):
+    def sound(path, at, vol, loop=False):
         nonlocal n
         n += 1
-        args.extend(["-i", path])
+        # loop on the input with a time limit: every input must end, or newer ffmpeg never finishes
+        args.extend((["-stream_loop", "-1", "-t", f"{total:.3f}"] if loop else []) + ["-i", path])
         mix.append(f"[a{n}]")
-        chain.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo{extra},volume={vol},adelay={int(max(0, at)*1000)}:all=1[a{n}]")
+        chain.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,volume={vol},adelay={int(max(0, at)*1000)}:all=1[a{n}]")
 
     for sh, t, _, ws in seq:
         p = f"{d}/voice/{sh['id']}.mp3"
         if ws and os.path.exists(p):
-            sound(p, t + lead(sh), 1.0, ",loudnorm=I=-16:TP=-2")
+            lv = f"{tmp}/v{sh['id']}.wav"  # levelled on its own: loudnorm inside the mix cut off the end of the soundtrack
+            ff("-i", p, "-af", "loudnorm=I=-16:TP=-2", "-ar", 44100, lv)
+            sound(lv, t + lead(sh), 1.0)
     for name, s in e["sounds"].items():
         p = f"{d}/sfx/{name}.mp3"
         if not os.path.exists(p):
@@ -289,14 +292,14 @@ def build(ep, draft=False):
                 continue
             sys.exit(f"missing sound {name}")
         if s.get("bed"):  # rain, room and music run under every cut
-            sound(p, 0, s["vol"], f",aloop=loop=-1:size=2000000000,atrim=0:{total:.3f}")
+            sound(p, 0, s["vol"], loop=True)
         else:
             for u in s["at"]:
                 sound(p, starts[u[0]] + u[1], s["vol"])
     n += 1
-    args += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+    args += ["-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo:d={total:.3f}"]
     mix.append(f"[{n}:a]")
-    chain.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{total:.3f},"
+    chain.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,apad,atrim=0:{total:.3f},"
                  f"alimiter=limit=0.9,afade=t=out:st={total-0.6:.3f}:d=0.6[a]")
     out = f"{d}/{'draft' if draft else 'short'}.mp4"
     ff(*args, "-filter_complex", ";".join(chain), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", 18,
