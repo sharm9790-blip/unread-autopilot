@@ -1,1 +1,1 @@
-{"n": 3, "steps": [["cost", "ep01"], ["build", "ep01", "--draft"], ["send", "ep01", "--draft"]]}
+{"n": 4, "steps": [["voice","ep01"],["sfx","ep01"]]}
