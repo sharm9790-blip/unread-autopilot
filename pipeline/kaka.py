@@ -15,7 +15,7 @@ Without ids, stills/clips/voice make only what is missing; name ids to redo them
     kaka.py say <text>             short message to the owner's Telegram
 Shot kinds: T talking on screen (MiniMax H3), M moving (Seedance), P picture with a slow camera move (free).
 """
-import base64, json, math, os, subprocess, sys, urllib.error, urllib.request
+import base64, json, math, os, subprocess, sys, time, urllib.error, urllib.request
 import falgen
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kaka")
@@ -387,8 +387,18 @@ def check(ep, draft, out):
 
 def telegram(method, data, files=None):
     import requests
-    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}",
-                      data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], **data}, files=files, timeout=300)
+    for attempt in (1, 2, 3):
+        for f in (files or {}).values():
+            f.seek(0)
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}",
+                              data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], **data}, files=files, timeout=600)
+            break
+        except requests.RequestException as e:  # never print the error text, it can hold the token
+            print(f"Telegram {method} attempt {attempt} failed: {type(e).__name__}", flush=True)
+            if attempt == 3:
+                sys.exit(1)
+            time.sleep(20)
     if not r.ok:
         sys.exit(f"Telegram {method} failed: {r.status_code} {r.text[:200]}")  # never print the URL, it holds the token
     print("sent to Telegram")
@@ -396,8 +406,9 @@ def telegram(method, data, files=None):
 
 def send(ep, draft=False):
     v = f"{ROOT}/{ep}/{'draft' if draft else 'short'}.mp4"
-    if os.path.getsize(v) > 48e6:  # bots may send 50 MB
-        ff("-i", v, "-c:v", "libx264", "-b:v", "6M", "-maxrate", "7M", "-bufsize", "12M", "-c:a", "copy", "-movflags", "+faststart", "/tmp/tg.mp4")
+    print(f"video is {os.path.getsize(v)/1e6:.1f} MB", flush=True)
+    if os.path.getsize(v) > 20e6:  # bots may send 50 MB, and big uploads have timed out
+        ff("-i", v, "-c:v", "libx264", "-b:v", "3M", "-maxrate", "4M", "-bufsize", "8M", "-c:a", "copy", "-movflags", "+faststart", "/tmp/tg.mp4")
         v = "/tmp/tg.mp4"
     cap = ("TEST ONLY: blank placeholders, made on GitHub without the Mac." if draft else
            f"Chaukas Kaka: {episode(ep)['title']}\nReady for you to check. NOT on YouTube yet. Reply to Claude to approve it or ask for changes.")
