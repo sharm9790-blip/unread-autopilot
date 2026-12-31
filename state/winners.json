@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 15:13 IST",
+ "updated": "2026-12-31 15:13 IST",
  "median_views": 36,
  "n": 12,
  "top": [
@@ -60,12 +60,6 @@
    "published": "2026-12-18 12:30"
   },
   {
-   "title": "Daughter's Voice Note Warned Me of a Knock. Nobody Had Knocked.",
-   "views": 11,
-   "x_median": 0.3,
-   "published": "2026-12-17 12:30"
-  },
-  {
    "title": "I Unplugged My Daughter's Night-Light. The Room Stayed Lit.",
    "views": 13,
    "x_median": 0.4,
@@ -76,6 +70,12 @@
    "views": 19,
    "x_median": 0.5,
    "published": "2026-12-23 12:30"
+  },
+  {
+   "title": "I Turned My Daughter's Shoes Toward Her Bed. Something Wore Them.",
+   "views": 31,
+   "x_median": 0.9,
+   "published": "2026-12-29 12:30"
   }
  ]
 }
