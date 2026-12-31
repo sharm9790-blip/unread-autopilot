@@ -276,7 +276,7 @@ def build(ep, draft=False):
         for i, p in enumerate(ph):
             a = t + lead(sh) + p[0]["start"]
             b = t + lead(sh) + (ph[i + 1][0]["start"] if i + 1 < len(ph) else p[-1]["end"] + 0.3)
-            caps.append((" ".join(w["text"] for w in p).upper(), a, min(b, t + dur), 84, 1400, colour.get(sh.get("speaker"), "white")))
+            caps.append((" ".join(w["text"] for w in p).upper(), a, min(b, t + dur), 84, sh.get("caption_y", 1400), colour.get(sh.get("speaker"), "white")))
         for o in sh.get("overlay", []):  # readable words are always ours, never the AI's
             caps.append((o["text"], t + o["at"], t + dur, o.get("size", 90), o.get("y", 960), o.get("colour", "white")))
     open(f"{tmp}/list.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
@@ -375,7 +375,7 @@ def check(ep, draft, out):
         return float(r.split("mean_volume:")[1].split("dB")[0]) if "mean_volume:" in r else None
 
     rep = {"seconds": round(total, 1), "whole_mean_db": level(0, total), "shots": [
-        {"id": sh["id"], "from": round(t, 2), "to": round(t + d, 2), "voice_db": level(t + lead(sh), t + lead(sh) + ws[-1]["end"]) if ws else None,
+        {"id": sh["id"], "from": round(t, 2), "to": round(t + d, 2), "shot_db": level(t, t + d), "voice_db": level(t + lead(sh), t + lead(sh) + ws[-1]["end"]) if ws else None,
          "air_after_line": round(d - lead(sh) - ws[-1]["end"], 2) if ws else None} for sh, t, d, ws in seq]}
     json.dump(rep, open(f"{ROOT}/{ep}/check/report.json", "w"), indent=1)
 
