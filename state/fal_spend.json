@@ -2717,7 +2717,7 @@
   ]
  },
  "2026-12-31": {
-  "usd": 0.902,
+  "usd": 2.374,
   "items": [
    {
     "what": "kaka image",
@@ -2793,6 +2793,51 @@
     "what": "kaka talk 02",
     "usd": 0.36,
     "at": "09:20"
+   },
+   {
+    "what": "kaka move 01",
+    "usd": 0.088,
+    "at": "09:28"
+   },
+   {
+    "what": "kaka move 03",
+    "usd": 0.088,
+    "at": "09:29"
+   },
+   {
+    "what": "kaka move 04",
+    "usd": 0.088,
+    "at": "09:29"
+   },
+   {
+    "what": "kaka talk 05",
+    "usd": 0.3,
+    "at": "09:30"
+   },
+   {
+    "what": "kaka move 06",
+    "usd": 0.088,
+    "at": "09:31"
+   },
+   {
+    "what": "kaka move 07",
+    "usd": 0.11,
+    "at": "09:32"
+   },
+   {
+    "what": "kaka talk 08",
+    "usd": 0.3,
+    "at": "09:33"
+   },
+   {
+    "what": "kaka talk 10",
+    "usd": 0.3,
+    "at": "09:39"
+   },
+   {
+    "what": "kaka move 11",
+    "usd": 0.11,
+    "at": "09:41"
    }
   ]
  }
